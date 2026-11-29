@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|\\@.)dsserversple\\.com$", "groups": [5]}

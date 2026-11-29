@@ -1,0 +1,4 @@
+#ic)
+[dns]
+upstreams = ["191.3", "#10608::54"]
+interfc= ""

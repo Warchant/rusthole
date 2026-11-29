@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^exact|\\.)@$s\\.example\\.c/", "groups": [5]}

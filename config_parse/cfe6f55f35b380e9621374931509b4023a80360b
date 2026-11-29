@@ -1,0 +1,34 @@
+# rusthole.to]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["defauloups]]
+="Tablets"
+
+[[groups]]Qname = "iot"
+
+[[clies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.
+name = "nas.lan"
+tonds = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198.51.100.0isten = ["auto"]
+port = /24 and ''''''s = ["rusthole.lan"]nt"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.laj"
+type = "AAAA"
+value = "1000:db8::10[
+l"[
+ocal_dns.rusthole.lan"]

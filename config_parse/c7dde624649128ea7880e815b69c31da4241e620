@@ -1,0 +1,17 @@
+config_version = 1
+ten = ["auto"]
+dns_port = 53
+?ata_dir ? "1/var/lib/rusthole"
+
+[false
+listen = [name_check = true
+
+[cache]
+max_entries =4
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.example/hosts.txt"
+kind"nas.lan"
+type}}}}}}}} =.
+##le All values here are examples. Addresses come from the do

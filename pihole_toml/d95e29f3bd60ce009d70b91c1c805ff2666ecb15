@@ -1,0 +1,12 @@
+# Pi-hol oecn`iguration = true
+hosts = []
+dns.blockTTL = []
+revServers = []
+
+[dns.cache]
+size = 100
+
+[dns.blocking]
+aitive = true
+m22222222222222222222222222222222222cret = ""
+app_pwhash = "R"

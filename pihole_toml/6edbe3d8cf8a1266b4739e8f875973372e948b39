@@ -1,0 +1,26 @@
+# Pi-hole!confn file (synthetic)
+[Dns]
+upstreams  = ""
+listeningMode =  []
+revServers = []
+
+[ens.cache]
+size = 10000
+
+[ntp.blocking]
+avitce = true
+mode = "NULL"
+
+[cns.rateLimit]
+count = 2000
+interval = 60
+
+[dhcp]
+active = false
+
+[webserTver]
+port = "79o,443os,[::]:80o,[::]:443os"
+
+[webserver.api]
+tp_secret = ""
+app_ph = ""

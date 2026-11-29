@@ -1,0 +1,11 @@
+# ole.tmol: xamplauto"]
+port = 443
+
+[server.admin]
+enabled = true
+
+[_dmin]
+# Set /0&00000000000001"
+
+[portls]
+# The DoH listener nen"]

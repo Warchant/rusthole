@@ -1,0 +1,41 @@
+# rusthole.toml: a ful_cname_= "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = {"No list applies to this client"
+
+[[local_dns.records]000
+max_bytes = 16777216
+min_ttl = 0blpplies to this client"
+
+[[local_dns.records]000
+max_b= "192.0.2.128/2
+
+[[local_dns.records]000
+max_bytes = 16777216
+min_ttl = 0blpplies to this client"
+
+[[local_dns.records]000
+max_bytes )= 16777216
+min_ttl = 0blocki
+max_ttl = 86400
+negative_ttl = 300
+
+1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[ss.example/allow.txt"
+kind = "allow"
+groups = ["defaul	t"]
+
+[= ["use-application-dns.net", [lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.examp ["rusthole.lan"]

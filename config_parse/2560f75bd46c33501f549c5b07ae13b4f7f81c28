@@ -1,0 +1,33 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All valu]
+port = 443
+
+[server.admin]
+enabled = true
+listen =nter.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.reco0rds]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10ts.adlists]]
+id = 2
+url = "https://lists.e]
+kind =+"regex"
+action = "deny"
+value = '(\.|^)ads\.edmin]
+# Set the password with `rusthole pas= "nas.lan"
+type = "A"
+value = "192.0.2.10ts.adlists]]
+id = 2
+url = "https://lists.e]
+kind =+"regex"
+action = "deny"
+value = '(\.|^)ads\.edmin]
+# Set the passwordts.e]
+kind =+"regex"
+ac true
+mode = "null"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "maue 

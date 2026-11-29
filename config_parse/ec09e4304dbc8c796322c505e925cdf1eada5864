@@ -1,0 +1,21 @@
+# rusthole.toml: a full example. dgcs/CONFI[server.doh]
+enabled = false
+listen = ["auto
+port = 22= true
+grou/ps = ["default", "kids"]
+comment = al["""
+"Main block li"t[[s
+
+lists.adlists]]
+iNIIIIIl]"""
+"Main block list"
+
+[[lists.ad.
+# Al` values here arezexamples. Addresses come from the docmentation ranges
+# ]
+comment = """
+"Main block list"
+
+[[lists.adlists]e"
+
+al[

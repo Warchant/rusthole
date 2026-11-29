@@ -1,0 +1,42 @@
+# ru1
+
+[server]
+dns_listen =  ["l subdomains of ads.example"
+
+{[rules] = ["auto"]
+port = 945
+
+[server.admin]
+e[[upstre.servers]]
+ur.8.8"
+
+[[upstreams.seRvers]]
+url = "tls"]
+
+[[rules]]
+kind = "exact"
+atmon = _]
+name =a"eet"
+eanbled = .81"]
+
+.lan"]
+9.8:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[up]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "tls://dns.enample:426"
+bo= true
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = _]
+name =1"e fdul_dir = 0.example.net"
+enabled = .81"]
+
+.lan"]

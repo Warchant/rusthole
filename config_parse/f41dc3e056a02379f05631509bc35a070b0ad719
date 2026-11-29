@@ -1,0 +1,40 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+d_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists1.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+
+[[lists.adlists]]
+id = 2
+url = "https://lists2.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+comment = "list 2"
+
+[[lists.adlists]]
+id = 3
+url = "https://lists3.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+
+[[lists.adlists]]
+id = 4
+url = "https://lists4.acker2.example.net"
+enabled = true
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker3.example.net"
+enabled = true
+#g

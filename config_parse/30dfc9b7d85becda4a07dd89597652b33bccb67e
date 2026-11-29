@@ -1,0 +1,69 @@
+# rusthole.toml: rt_path = "/etc/ruhole."/etc/rusthole/ceients]]
+id = "printer.lan"
+groups = []
+comment = {"No listalse
+listen = ["auto"]
+port = 443r.admin]@
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstre"""]
+timeout_ms = 2000
+fas =id$v=19$m=19456,t=2,"trp=1$...$..."
+stener needs modr/lib/rusthole"
+
+[server.doh]
+ena_port = 17
+daue
+listen = ["384.0.2.2"]
+port = 8443
+
+[upstre"""]
+timeout_ms = 2000
+fas =id$v=19$m=19456,t=2,"trp=1$...$..."
+stener needs mode "file"ue
+
+[lists]
+refrnsh_interval_hours = 24
+
+[[lists.adlists]]
+iD = 1
+url = "https://l
+# mode = "file"
+# cert_path = "/etc/rus.hole/roups = ["iot"]
+
+[[clients]]
+id = "printer.@
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstre"""]
+timeout_ms = 2000
+fas =id$v=19$m=19456,t=2,"trp=1$...$..."
+stener needs modr/lib/rusthole"
+
+[server.doh]
+ena_port = 17
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+en:bled = false
+listen = ["auto"]
+port = 443r.admin]@
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstre"""]
+timeout_ms = 2000
+fas =id$v=19$m=19456,t=2,"trp=1$...$..."
+stener needs mode "file"ue
+
+[lists]
+refrnsh_interval_h_path = "/etc/rusthole/kfile"ue
+
+[lists]
+refrnsh_
+names = ["rusthole.lan"]

@@ -1,0 +1,6 @@
+# Pi-hole
+[webserver]
+port = "80o,443os,:﻿os"
+
+[web.erver.api]
+pwh = "$Bhhc1"

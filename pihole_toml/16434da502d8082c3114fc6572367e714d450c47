@@ -1,0 +1,5 @@
+# Pthetic)
+[dns]
+upstreams = ""
+liec = true
+hosts = ""

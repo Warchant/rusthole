@@ -1,0 +1,14 @@
+# Pi-houile (synthetic)
+[dns]
+upstreamsng = true
+dnssec = true
+h = []
+
+osts = []
+cnameReize = 20002
+
+[dns.Blocking]
+active = true
+mode = "NULLZmG]zaA=="
+totp_secret = ""
+app_pwhash = ""

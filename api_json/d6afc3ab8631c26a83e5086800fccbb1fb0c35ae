@@ -1,0 +1,1 @@
+{"kind": "regex"		, "action": "deny", "pattern": "V|(|||||||e@ms\\v|||||pstre@ms\\vxample.n)enafled|arg$:", "groups": [1]}

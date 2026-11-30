@@ -1,0 +1,5 @@
+# Pi-n fi
+[dns]
+upstreams = ["7:d3"]
+interface="  "
+listeningMode=" "

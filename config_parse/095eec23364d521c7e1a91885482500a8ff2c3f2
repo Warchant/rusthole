@@ -1,18 +1,0 @@
-# rusthol%.toml: 00
-max_bytes = 16777216
-min_ttl = 0
-max_ttl = 86400
-negative_ttl = '''
-
-[acl]
-a																																	.com"]
-deep_cn,me_check = true
-
-[cachegroups = ["default"]
-comment = "needed"
-
-[[rlues]]
-kind es]]
-kind = "exact"
-action = "alloue = "cdn4."deny"
-valuehole.lan"]

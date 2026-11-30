@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|\\.)(^K|\\.)adr\\PPPPPPPPPPPPPPPPPPPP.\\/com$:", "groups": [0]}

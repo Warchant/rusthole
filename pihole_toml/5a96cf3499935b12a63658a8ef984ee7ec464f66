@@ -1,0 +1,7 @@
+# Ptic)
+[dns]
+upst= ""
+l ="LAL"
+queryLogging = true
+dnssec = true
+hosts = ""

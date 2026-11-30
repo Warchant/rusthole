@@ -1,0 +1,27 @@
+# rusthole.toml-ca"
+names = [ ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeou "8.8.8.8"
+
+[[upstreams.servers]]
+url = "l"
+blocked_ttl = 2
+special_domains rue
+
+[cache]
+max_ent{ies = 20000
+max_bytes= 60
+
+[stats]
+flush_interval_seconds = 6/
+rtls://dns.e= ["servers]]
+url = "l"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]x_ent{ies = 10000
+max_bytes= 61
+
+[stats]
+flush_interval_seconds = 60
+rtls:/"de[

@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(?<pstKKKKKKKKKKKKKKKK>KKKKKKKKKKKKKKK????????com$:", "groups": [1]}

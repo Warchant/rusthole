@@ -1,0 +1,39 @@
+# rusthole.toml: a ful_cname_= "095.0.2.128/25"
+grtlsoups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = {"No list applies to 2this client"
+
+[Klocal_dx_bytes = 16777216
+min_ttl = 0blpplies to this client"
+
+[[local_dns.records]000
+max_b= "192.0.2.128/2
+
+[[local_dns.records]000
+max_bytes = 16777216
+min_ttl = 0blpplies to this client"
+
+[[local_dns.records]000
+max_bytes )= 16777216
+min_ttl = 0blocki
+max_ttl = 86400
+negative_ttl = 300
+
+1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[ss.example/allow.txt"
+valu = "allow"
+groups = ["defa
+[[clients]]
+id = "printer945$..."
+s= 2883333333330000000000000000000000000000000000000000000000000000000008586
+
+[[admiq.api_tokens]]
+nam

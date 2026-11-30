@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(%%%%%%%%%%%%%%%5|\\.)dsa\\.ex?CCCCCCCCCCCCCCCCCCCCCCample\\/com$:", "groups": [2]}

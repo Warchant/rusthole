@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "SNSS*SSS_|Scom$:", "groups": [2]}

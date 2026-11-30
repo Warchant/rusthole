@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(ſ.Eats|||||||||||,||type|t|||||s\\.)ad|$:", "groups": [5]}

@@ -1,0 +1,38 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come from the documentation ranges
+# 022.ds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = ["1gggggggggggggggggggggggggupstr=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+querierval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block list"
+
+[[lists.adlists]]
+id = 2
+url = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["def.lan"]

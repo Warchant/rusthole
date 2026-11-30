@@ -1,0 +1,10 @@
+# rusthots"
+
+[[grou = "iot"
+
+[= "nas.lan"
+type = "A"
+value = "384.0.2.10"
+e = "kid"""s"comment = "
+[[gth = "pem"
+mode = "lo

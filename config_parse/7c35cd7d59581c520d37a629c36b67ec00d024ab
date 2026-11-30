@@ -1,8 +1,0 @@
-# rusthole.toml: a sib/rusthole"
-
-[server.doh]
-r = "/var/lib/rusthole"
-
-[server.doh]
-enabled = false
-listen = [hole.lan"]

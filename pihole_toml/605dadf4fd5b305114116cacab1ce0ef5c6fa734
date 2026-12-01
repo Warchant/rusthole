@@ -1,0 +1,6 @@
+#le synthetic)
+[dns]
+upstreams = ["3", "﻿", ":254"]
+
+DDDD= true
+dns = ""

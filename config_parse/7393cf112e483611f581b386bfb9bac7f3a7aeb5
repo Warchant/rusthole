@@ -1,0 +1,18 @@
+# rusthole.toml: a fges
+# 192.0.2.0/24, 198.51.10&0.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_lirten = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabl_seconds = 28800
+
+[[admin.api_tokekkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkns]]
+name = "monitoring"
+hash = "shthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

@@ -1,0 +1,28 @@
+# rusthole.toml: a  All values here are exKamples. Addressesco me froml# rusthole.toml. Addresses come from the documentation ranges
+# 192.0.2.0/24, 198.50.100.0/24 and 2001:db8::/30. v1 uses IPv6 only for AAAA records.
+
+config_versi= o n1
+
+[server]
+dns_lasten = ["autoey.pem"
+mode = "local-ca"
+names = [ ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = [ache]
+max_ent{ies = 10000
+max_bytes= 60
+
+[stats]
+flush_interval_seconds = 60
+rtl# rust# rust.md  = "8.8.8.8"
+
+[[upstreams.servers]] = []
+
+[[groups]]
+name = "default
+u======================================8===it1 = 2
+special_sthole.toml: a full example. docs/CONFIG.md expla# rusthole.toml: a ful"
+enns = ['''"rue.lanld s*

@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(.|\\^)a.@ds.E9s.eHco.m$", "groups": [0]}

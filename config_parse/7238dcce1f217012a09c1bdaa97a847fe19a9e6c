@@ -1,0 +1,271 @@
+e
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_diver.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 225
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib./rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upst" or "local-thole"
+
+[server.doh]
+ena_port = 53[[l................................................................................................................................................................................................................................ocal_dns.records]]
+name = "nas.lan"
+type = "A"
+v "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_ftimeoutorwarding]]
+cidr = "192.0.2.0/24"
+server 192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[l................8::/and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_vthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 225
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_diver.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 225
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upst" or "local-thole"
+
+[server.doh]
+ena_port = 53[[l.......................................................................................................................
+data_diver.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 225
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/vaoh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[servtimeoutorwarding]]
+cidr = "192.0.2.0/24"
+server 192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[l................8::/and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_vthole"
+
+[server.doh]
+enabled = f#
+mrt = 0ddddda e]
+port! = 0dal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 225
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_diver.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.en = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/dds_utovar/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen 192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+f = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = fal{e
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+por_lo veZ= t = 8443
+
+[

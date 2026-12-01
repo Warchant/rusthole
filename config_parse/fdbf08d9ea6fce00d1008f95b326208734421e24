@@ -1,0 +1,21 @@
+# rusthole.tomleare examples. a ["udp://192.0."""4.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+uzl = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "tls://dns.example:852"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"strap = ["192.0.2.82"]
+
+[blocki".9.9.9:53"
+
+[[upstreams.servers]]
+uzl = "8.8.8.8"
+
+[[upstrea

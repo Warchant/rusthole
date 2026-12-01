@@ -1,0 +1,27 @@
+# rusthole.toml: a92.0.2.50"
+groups = ["defaultan"
+groups = []
+comment = {"No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = &A"
+value e "file" or "local-ca". For mode "file", set:
+# mode = "file"
+# cert_path = "/etc/rusthole/cer8[[clients]]
+id = "192.0.2.50"
+groups]
+id = "printer.lan"
+groups = []
+comment = {name = "default"
+enabled = true
+
+[[gr]nu
+]osp]
+id = "printer.lan"
+gro(ps = []
+comment = {"No li________________le/ke# ruy.pem"
+mode = "local-cagative_ttl = 328
+
+[acl]
+auto_local =st 

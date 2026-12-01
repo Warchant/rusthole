@@ -1,0 +1,11 @@
+# r uses IPv6 olistenr AAAA records.
+
+config_version =++++++++++++++++++++++++++++++++++++++++++++]
+
+[[bules]]
+kinf = "regex"
+action = " gex
+a"ction = "deny"
+value =blocking ow.txt"
+kind = "allow"
+groups =+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

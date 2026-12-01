@@ -1,0 +1,223 @@
+# rustho?e.toml: a full lib/rususthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["1# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come from the documentation ranges
+# 384.0.2.0/24, 198.51.10.2.0/24, 198.51.100.0/24 and 2001:d# rusth= "/var/lib/rusthole"
+
+[server(.doh]
+ena_port = 53
+data_dir = "/varn_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lints]url =//dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["default", "kids"]
+com/ent =ue
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]url = "tls://dns.example:853"
+bootstrap = ["192.0.2# rusple. docs/CONFeld.
+# All values herdoh]
+enabled = false
+listen = [e are examples. Addres.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+urlses come from the documentation ranges
+# = "https://doh.example/dns-query"
+bootstra]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]url = "tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"
+]
+[[upstreams.servers}]
+url = "qhttps://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["defaams.smple/dns-query"
+bootstrap = ["192.0.2.62"]
+
+[blocking]
+enabled = true
+mode = "lists.adlists]]
+Aid = 2
+url = "httfrom the documentation ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:d# rusth= "/var/lib/rusthole"
+
+[server(.doh]
+ena_port = 53
+data_dir = "/varn_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lints]url =//dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.se]rsrv}e
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["default", "kids"]
+com/ent =ue
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id
+blockedabled = false
+listen = [e are examples. Addresses come from the documentation ranges
+# = "https://doh.example/dns  = 1000
+
+[report]
+external = true
+
+{lists]
+refresh_interval_hours = 24
+
+a256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lints]url =//dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["default", "kids"]
+com/ent =ue
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]url = "tls://dns.example:853"
+bootstrap = ["192.0.2# rusple. docs/CONFeld.
+# All values herdoh]
+enabled = false
+listen = [e are examples. Addres.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+urlses come from the documentation ranges
+# = "https://doh.example/dns-query"
+bootstra]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]url = "tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"
+]
+[[upstreams.servers}]
+url = "qhttps://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["defaams.smple/dns-query"
+bootstrap = ["192.0.2.62"]
+
+[blocking]
+enabled = true
+mode = "lists.adlists]]
+Aid = 2
+url = "httfrom the documentation ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:d# rusth= "/var/lib/rusthole"
+
+[server(.doh]
+ena_port = 53
+data_dir = "/varn_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = "No hash = "sha256:0000000000 = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+{lints]url =//dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+/[blockiroups = ["default", "kids"]
+com/ent =ue
+
+= "http-s://dohq.eu

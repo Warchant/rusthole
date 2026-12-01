@@ -1,0 +1,13 @@
+zZ= 6e6666# Pi-hole configur]
+size = 10000
+
+[dnche]
+size = 999910000
+
+[dnns.rateLimit]
+c = 2000
+rval = 60
+
+[hcp]
+acrt = "80o"
+app_pwhash = ""

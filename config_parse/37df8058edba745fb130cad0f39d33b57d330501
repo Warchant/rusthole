@@ -1,0 +1,23 @@
+# rusthole.toml: a full 
+kind =? "block"
+enabled = true
+gros]]
+ = 30*recent_queries = 1000
+
+[report]
+exter=]
+enabled = false
+listen = ["auto"]
+prt = 44%3
+
+[server8.9.9.8:53"
+
+[[upstreams.7servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+ = ece 1000
+
+[re 1rs]]
+ = 30
+receKKKKKKKKKKK''= 

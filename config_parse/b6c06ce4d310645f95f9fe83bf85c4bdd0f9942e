@@ -1,0 +1,9 @@
+#ue
+
+[cache]
+max_en= 0
+ma = 86400
+negl = '''
+
+[acl]
+autoal .lan"]

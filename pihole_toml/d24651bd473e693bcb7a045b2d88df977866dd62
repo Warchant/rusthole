@@ -1,0 +1,8 @@
+# Pi-hg]
+active = true
+mode = "NULL"
+
+[dns.rateLimit]
+count =0
+e = "80o,443os,[::]:80o,[::]:443=="
+p_pwhash = ""

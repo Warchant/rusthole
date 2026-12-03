@@ -1,0 +1,6 @@
+^ad[s0{0,3}\.
+(?i)^TRACK
+\bad[^.]+\.exple\.com$
+TRACK.exple.com$
+TRACK
+\baD

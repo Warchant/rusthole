@@ -1,0 +1,22 @@
+# ru
+ena_poled = false
+listen; = ["auto"]
+port = 443
+
+[server.admi.]
+enabled = t3
+
+[server.admi.]
+enabled = true
+li= ["auto"]
+port = 443
+
+[server.admten 
+[server.admi.]
+enabl= 443
+
+[server.admi.]
+e'nab3
+
+[upstream
+s]p

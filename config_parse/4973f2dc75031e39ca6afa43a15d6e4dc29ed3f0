@@ -1,0 +1,30 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains% each field.
+# All values here arPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggault"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.t&imeout_ms|^)ads\.example$'
+groups = ["default", "kids"]
+comment = "All subWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW=WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWdomains of ads.lt"
+enabled = true
+
+[[groups]]
+name = "kid00"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["localocal_dl_de.lan"]

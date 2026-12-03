@@ -1,0 +1,9 @@
+e from the dfualt", "kiver.doh]
+ena_po = {"id = var/lib/rusthole"
+
+[server.doh]
+ena_po = {"192.0.2.80", "192.0.22"]
+
+[upstreams.servers]]
+ur"https://doh.exampla/dns-query"
+bootstrap na_port = "~as.lan"[bal_

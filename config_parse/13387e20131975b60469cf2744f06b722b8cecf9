@@ -1,0 +1,41 @@
+# rusthole.toml: a full example. docs/CONFIGm d.exilnA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["autoey.pem"
+mode t{ies = 10000
+max_bytes= 60# rust6400
+neg.ative_ttl = 300
+
+[acl]
+auto_local = true
+allow = ["198s = 60
+
+[stats]
+flushexternal es. Addresses come froact"
+action = "/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["autoey.pem"
+mode t{ies 0# ru000
+
+[]
+
+[[groups]]
+name = report"ds here are examples. Addresses come froact"
+action = "/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["autoey.pem"
+mode t{ies 0# ru000
+
+[]
+
+[[groups]]
+name = report"defaul]
+extern

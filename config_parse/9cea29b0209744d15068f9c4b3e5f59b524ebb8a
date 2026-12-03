@@ -1,0 +1,177 @@
+# rusthole.toml: a ful"udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+uRl = "l"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mascom"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.ent{ies w"
+value = "cdn.s = ["use-application-drl = : a full exmns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+maxode = "naut_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "l"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "malib/rust8::/32. v1 uses IPv6 only for AAAA recor[[upstreams.servers]]
+url = "udp://8.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "l"
+blo "cdn.s = ["use-application-dns.net", "mask.iclo{{{{{{{{{{{{w"sk.icloud.com", "mask-h2eep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mat{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days = 30
+recent_q
+enabled =198.51.100.0/24 and 2001:db8::om"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days = 30
+recent_q
+enabled =198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[le"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 442
+
+[server.admin]
+enabled = true
+listen =nter.lan"
+groups"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+dgep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days "udp://9.9.9.9:53"servers]]
+url = "l"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mask.icloud.com", "mask-h1.icloud.com"]
+deep_cnamccehe_k = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_gname_check = true_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.iclo{{{{{{{{{{{{w"sk.icloud.com", "mask-h2eep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mat{ies w"sk.heck = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mat{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+n = ["auto"]
+nt{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days = 30
+recent_q
+enabled =198.51.100.0/24 and 2001:db8::om"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"sk.icloud.com", "mask-h1.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days = 30
+recent_q
+enabled =198.5ltu"eries = 0999
+
+[]
+
+[[groups]]
+name = report"defaul]
+extern

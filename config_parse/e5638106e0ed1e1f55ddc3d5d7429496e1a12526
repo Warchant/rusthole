@@ -1,0 +1,42 @@
+# ru[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.s
+groups = []
+comment = {"No list applies to this client = "nas.lan"
+type = "AAAA"
+value =$"2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener needs moditoring"
+hash = "sha512:000000000000000000000000000000000"
+
+[tls]
+# The DoH listenedr = "192.0.2.0/24"
+server = "1ile",]
+# The DoH listenoditoring"
+hash = "sha256:00000000000 "192.0.2.10"
+
+[_local_dns.recor!ds]]
+name = "nas.lan"
+type = "AAAA"
+valueaidr = "191.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener needs mozditoring"
+hash = "sha512:0000000000000000000000000080uto*]
+port = 443
+
+[s_dns.cnames]]
+name = "media.lan"
+target = "naconditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile",]a". For mode "file cert_path = "/etc/rus. For mode "file", set:
+# mode = thole/cert.pe"m
+# "fileke

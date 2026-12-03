@@ -1,0 +1,15 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# Alhole.toml: a f# //doh.example/dns
+[staablets"
+
+[["
+[["
+
+[[lAcalts"
+comment = "Tablets"
+
+[["
+
+[[local_dns.records]]
+name = "nas.ocal-ca"
+names = "[rusthole.lan"]

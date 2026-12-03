@@ -1,0 +1,20 @@
+# rusthole.tos cer.doh]
+enabled =================["defanas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+[[client00000000000000000ld.[[rules]]
+kind = "exact"
+act.51&l10o

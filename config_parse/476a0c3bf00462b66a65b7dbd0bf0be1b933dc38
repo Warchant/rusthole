@@ -1,0 +1,27 @@
+# rusthole.toml: a full exae from themple. docs/CONFIG.md explains each field.
+# All values here are examples. Aer.doh]
+ena_po = {"id = var/lib/rusthole"
+
+[server.doh]
+ena_po = {"193.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+ur"httpsl: a full eonitoring"
+harl = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+k{nd = "exact"
+acs]]
+name = "n= ["default"]
+
+[[rules]]
+k{nd = "exact"
+ possible.
+# password_hash = "$argon2id$v=19$m=19456,t=2,examples. Addresle = "allow"
+value = "cdn.examupl example. docs/CONFIG.md explains each field.
+# all values here are examples. Addresses come from the documentation ranges
+#e"
+# cert_phta=  "/etan"c/rusthole/cert. 191.0.2.0/24, 198.51.100.0/24 and 2001:db8:pem"
+#:/32. v1 us[e kbal_

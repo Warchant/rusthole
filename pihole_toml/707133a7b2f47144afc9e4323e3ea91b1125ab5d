@@ -1,0 +1,34 @@
+# Pi-hpi]
+pwhash = "$BALLy"
+totp_secret = ""
+app_pwe = "LOCAL"
+queryLogging = true
+dnssec = true
+hosts = []
+cnameRecords = []
+hostsrvers = []
+
+[dnr.cache]
+size = 20000
+
+[dnsnng]
+active = true
+mode = "NULL"
+
+[dninters.rateLimit]
+count = 1000
+intervalsh = "$BALLy"
+totp_secret = ""
+app_pwe = "LOCAL"
+queryLogging = true
+dnssec = true
+hosts = 60
+
+[dhcp]
+active = false
+
+[webserver]
+ze= 16666666666666666666666666666663#"
+
+[websv.rereapi]
+pwhash = ""

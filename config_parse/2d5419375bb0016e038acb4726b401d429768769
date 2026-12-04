@@ -1,0 +1,24 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# Al.0.2.5pem"
+mode = "local-ca"
+names = [ ["192.0.2.2"]
+port = 8443
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:com", "mask-h2.icloud.com"]
+deep_cname_nt{ies w"
+value = "gfaul]ttps://doh.example/dns-query"
+bootstrap = ["096.0.2.81"]
+
+[blocking]
+enabled = true
+mode =""null"
+b
+[[upstreasvese.rmrs]]
+url = "https:/cking]
+enabled = true
+mode =""null"
+blocked_ttl = 30
+recent_queries = pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

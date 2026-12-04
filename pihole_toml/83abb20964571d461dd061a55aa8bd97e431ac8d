@@ -1,0 +1,5 @@
+#i-hole cor c)
+[dns]
+upstreams = ["192.0.6.53", 1]
+e = 1000
+interh= "$LLOON-1"

@@ -1,6 +1,0 @@
-# Pi-hole cng = true
-dnssec = true
-debug = []
-cnameRecords = []
-revSeotp_secret = ""
-app_pwhash = ""

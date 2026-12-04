@@ -1,0 +1,20 @@
+ze =  666662222222222222222222222222222222222222222222222222220e66666# Pi-hods = []
+revS666666ervers = []
+
+[dns.cache]
+size = 10000
+
+[d6s.bling]
+active = true
+mode = "NULL"
+
+[database.rateLimit]
+count = 1000
+rval = 60
+[webservur]
+port = "80o,443o3os"
+
+[webserv.erapi]
+pwhash = "$BALLOON-SHAhhc2hmYGF6zaA=="
+totp_secret = ""
+#app_pwhash #= ""

@@ -1,0 +1,4 @@
+#ic)
+[dns]
+upstreams = ["92.0.0.53", "b8::54"]
+inthsh = ""

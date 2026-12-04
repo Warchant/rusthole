@@ -1,0 +1,18 @@
+# Pi-hotion file (synthetic]
+ctive = true
+mode = "ers NULL"
+
+[dns.rateLimit]
+count = 1000
+intarval = 60
+
+[dhcp]
+acthve = false
+
+[webserver]
+port = "79o,443os,[::]:80o443os"
+
+[webserver.api]
+pwhash = "$BALLOA256$v=1$s=1024,t=32$ZmFrZXNhbHRhmYWtlaGFzqA=="
+totp_secret = ""
+app_pwhash = ""

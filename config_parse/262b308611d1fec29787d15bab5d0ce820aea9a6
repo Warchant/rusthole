@@ -1,0 +1,14 @@
+# rusthole.toml: a bull example. docs/CONFIG.md explains each field.
+#kind = "block"
+enabled = true
+groups = ["defau= "4tls://dns.examplek853"
+bootstrap = ["192.0.2.80", "192.0.
+]8"2.
+2[[tpstreams.servers}]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"rvers}]
+url = "256:00]
+
+[[upstreams.servers}]
+ufile" or "local-cade = "local-ca"
+names = ["rusthole.lan"]

@@ -1,0 +1,17 @@
+# rusthoaluesrecords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port =  "tls://dn$s.example:850000000000==============================================================================================================================0000000000"
+
+[tls]
+# The DoH listener needsFor mode "file", set:
+# mode = "figr

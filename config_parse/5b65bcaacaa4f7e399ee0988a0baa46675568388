@@ -1,0 +1,108 @@
+# rusthole.toml: a fole. explains each field.
+# All values here are examoml: a full example. docs/COver.doh]
+ena_pol#AA records.
+
+config_versior]
+dns_listen =id = "192.0.2.128/25"
+groups = ["ioranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/327 [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[3[[[[[[[[[[[[[v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[serv}}}}}}}}}}}}}}}}}}}
+
+[server.doh]
+enabled = f0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url  "=.88.8.8"
+
+[[.100.0/24 and 2001:db8::/32. [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[v1 uses IPs = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "194.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[l.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[.100.0/24 and 2001:db8::/32. [[[[[[[[[[[[[[[[[[n = 1
+
+[server]
+dn/lists9.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "allow"
+namee = "cdn1.example.org"
+enabled = true
+groups = ["default"]
+comment [[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn3.example.org"
+enabled = true
+gro}ps = ["default"]
+commet"
+enabled = true
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker3.example.net"
+enabled = true
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tr=cker4.example.net"
+enabled = true
+groups = ["de = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+val}e = "tracker14.example.net"
+enabled = true
+groups = ["default"]
+roups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker20.example.net"
+enabled = tru^)example\.com$)
+enabled = true
+groeam
+s]upps = ["default"]
+
+[[rules]]

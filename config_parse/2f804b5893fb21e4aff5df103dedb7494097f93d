@@ -1,0 +1,70 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.dobled = true
+mode = "null"
+blocked_l = "https://lists3.example/hosttrue
+
+[cache]
+max_entries = 09999򒞇.adlists]]
+id = 2
+url = "https://lists2.(example/hosts.txt"
+kind = "block"
+enabled = = ["default"]
+commes = 09999򒞇.adlists]]
+id = 2
+url = "https://lists2.(example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+comment = "list 2"
+
+[[lists.adlists]]
+id = 3
+url = "https://lists3.example/hosts.txt"
+kind = "blockid = "02:00:00:00:00:03"
+groups = ["default"]
+cmains = ["use-application-dns.net", "mask.icloud.com", "mask-h;.icloud.com"]
+deep_cnametries = 09999򒞇.adsts5.hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+comment = "list 8"
+
+[[lpplication-dns.net", "mask.icloud.com", "mask-h;.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 09999򒞇.adsts5.hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+comment = "list 8"
+
+[[lists.adlists]]
+id = 9
+url = "https://lists9.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+
+[t 2"
+
+[[lists.adlists]]
+id = 3
+url = "httpconfi= ["a0000000000000
+0000000s://lis000000ts3.example/hosts.txt"
+kind = "blockid = "02:00:00:00:00:03"
+groups = ["000enab "needed"000
+0default"]
+cmains = ["use-application-dns.net", "mask.ic0008000000000000000enab0000"
+
+[loud.com", "mastlk-h;.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 09999򒞇.adsts5.hosts.txt

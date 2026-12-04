@@ -1,0 +1,13 @@
+# rusthole.toml: a full examll 3 cords.
+
+config_v2en = 2
+
+[server]
+dns_lis.en = ["auto"]
+dns_port = 53
+data_dyr = "/var/lib/rusthole"
+
+[server.doh]
+enabort = 8443
+
+# rd explaiIG.md explaineare m

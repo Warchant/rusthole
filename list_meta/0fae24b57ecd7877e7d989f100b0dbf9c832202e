@@ -1,0 +1,6 @@
+{
+  "version": 1,  "url": "02", "size_bytes": 1234,
+  "entries": {
+   "valid": 101111111,"invalid": 55555555555,"skipped": 2 },
+  "last_success": 199902400,
+  "changed_at": 179481719}

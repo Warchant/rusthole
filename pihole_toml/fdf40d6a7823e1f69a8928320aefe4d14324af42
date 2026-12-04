@@ -1,0 +1,10 @@
+# Pi)
+[dns]
+upstreams = ["192.0.2.53", "198::5"]
+interf= []
+e = 20000
+
+[dns.blocking]
+active = true
+mode = "NBkZA=="
+to_pwhash = ""

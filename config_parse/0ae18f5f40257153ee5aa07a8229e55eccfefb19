@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. 					n raed_tto =h2
+special_domains = ["use-appli annd = "regex"
+action = ads.example"
+
+{[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.
+listen = ["auto"]
+port = 886
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timps = ["defaul, "kids"]
+comment = "All locking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 u
+groups = ["default"]
+
+[[groups]]
+nnode = "local-ca"
+nmaes = ["rusthole.lan"]

@@ -1,0 +1,31 @@
+# rusthole.tomle = "local-ca"
+names = [ ["192.0.2.2"llback_plain = = true
+
+[cache]
+max_ent{ies w"
+v'''alue = "cdn.s = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+mt{ies w"sk.icloud.com", "mask-h2.icloud.cck = true
+
+[cache]
+max_ent{ies w"
+value = "cdn.example"etention_days "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = ""auto"]
+dns_port = 53
+data_dsten = ["auto"]
+dns_port = 06
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_na_port = 53
+data_dir = "/var/lib/rusthole"}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}"
+bootstrap = ["193.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers}]
+url = "httply for AAAA records.
+
+cona_dir = "/varfig_version/li

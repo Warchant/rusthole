@@ -1,0 +1,41 @@
+# rusthole.toml: a full e["192.0.2.80"02..,2.982"]
+
+[[ups.example/dns-query"
+bootstrap = ["192.
+[[upstreams.servers]]
+url = "8.8""".8.8"
+
+[[upstreams.s
+groups = []
+comment = {"No list applies to this client = "nas.lan"
+type = "AAAA"
+v"nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwar?ding]]
+cidr = "192.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener ne "2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "na00
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener needs moditoring"
+hash = "sha511:000000listen = "na00
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener needs moditoring"
+hash = "sha511:000000listen = ["auto"]
+$da_r i["auto"]
+$da_r iZdta= 53
+data_dir = "/var/l000000000000000loc# The FoH listener needs mode "file" or "local-ca". For mode "file", set:
+# mode = "file"
+# cert_path = "/etc/rus. For mode "file", set:
+# mode = thole/cert.pe"m
+# "fileke

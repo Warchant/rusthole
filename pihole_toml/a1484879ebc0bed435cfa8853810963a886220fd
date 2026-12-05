@@ -1,0 +1,5 @@
+#le synthetic)
+[dns]
+upstreams = ["38.0..54", "2001:dhcpdb8::53", "﻿::254"]
+
+U0DDss= ""

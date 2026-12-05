@@ -1,0 +1,13 @@
+# Pi-hole!confnc)
+[Dns]
+upstreams  = ""
+liste = []
+
+[ens.cache]
+size = 10000
+
+[ntp.blocking]
+avitce = true
+mode = "NULL"
+[cns.rateLimit]
+co= ""

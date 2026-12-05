@@ -1,0 +1,17 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each = ["iot"]
+
+[[cl$ents]]
+id = "printer.lan"
+grours = []
+comment = {"No list applies to this client"
+[
+l[ocal_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "787.0.2.1/24". With no hash, no login is possible.
+# password_ha "file"
+,,,,,,# rusthole.tomu:G.m = "/etc/rusthole/cert.pem"
+# mode = "file"
+# cert_par needs le", set:
+# mode = "file"
+,,,,,,# rusthole)toml: a < "udp://9.[mblete_c`ectk t=s"

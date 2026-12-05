@@ -1,0 +1,40 @@
+# rusthole.tomlacl: a full example. docs/CONFIG.md exp|ains each field.
+# All values here aere xamples. Addresses come from the documentation ranges
+# 192.0.2.0/24, 198.51.100"]
+dns_port = 53
+data_dir = "/var/lib/let"
+
+[[clients]ups = []
+comment = {"No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "0l = "tls://dns.excidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 191.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port =. /28 and+ '''''''''''''''''''''''''''''''''''''''''''\\\\\\thole/kex.pem"
+mode
+names = ["/rust'''''''''hole.l'''''''''''',''''''''a256:000000000000000000000000000000000xample. docs/CONFIG.md explains each field.
+# All values here are examples. Addrestreams]
+timeout_ "/var/lib/rusthole"
+
+[server.okens]]
+name = "monito 191.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port = /28 and+ '''''''''''''''''''''''''''''''''''''''''''\\\\\\thole/key.pem"
+mode
+names = ["rust'''''''''hole.l'''''''''''',''''''''a256:0000000000000000000000000000arding]]
+cidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port = /28 and+ '''''''''''''''''''''''''''''''''''''''''''\\\\\\thole/key.pem"
+mode
+names = ["rust'''''''''hole.l'''''''''''','''''''''''''an'

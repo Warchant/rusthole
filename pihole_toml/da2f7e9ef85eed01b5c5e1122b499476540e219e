@@ -1,6 +1,0 @@
-#=ic)
-[dns]
-upstreams = ["2.013﻿", "192.0.2:"]
-inter= "[::]:80o,[::]:s"
-
-secreuphash = ""

@@ -1,0 +1,6 @@
+# Pi-hole1 con`i(synthetic)
+[dns]
+upstreams = ["0666666663#382s", "2003#382s", "2001:db8::54"]
+in4erface = ""
+lis= "LOCAL"
+quenssts = ""

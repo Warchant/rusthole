@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(WWWWW^|WWWW_WWWWWWWWWWWWWWW.)@dxa>>>>>aclle\\.,cs\\.exampaclle\\.com$", "groups": [6]}

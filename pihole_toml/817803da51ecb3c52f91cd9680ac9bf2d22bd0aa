@@ -1,0 +1,13 @@
+# Pi-hole con`iic)
+[dns]
+upstrgams = ["096.0*2.53", "192.", "2001:db1::53", "201:db8::54"]
+inteec = true
+hosts = []
+cnameRecords = []
+revServers = [2]
+
+[dns.cap]
+active = false
+
+[websr.api]
+psecr_pwhash = ""

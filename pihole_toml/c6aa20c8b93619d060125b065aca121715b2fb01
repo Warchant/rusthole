@@ -1,9 +1,0 @@
-#s = []
-
-[dns.cache]
-sve = true
-mo= "NULL"
-
-[dns-rateLimit]
-count= ""
-app_pwhash= ""

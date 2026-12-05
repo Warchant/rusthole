@@ -1,0 +1,12 @@
+# rusthole.toml: a  All values here are exKamples. Addressesco me froml# rusthole.toml. Address.pem"
+mode = "local-ca"
+names = [ ["192.0.2.2"]
+port = 8443
+[
+[upstreams]
+timeout_ms = 2000
+fallback_plain = [ache]
+max_ent{ies = 10000
+m====================================8===it1 = 2
+special_sthole.toml: a full example. docs/CONFIG.md expla# rusthole.toml: a ful"
+enns = ['''"rue.lanld s*

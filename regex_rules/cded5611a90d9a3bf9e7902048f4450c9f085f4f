@@ -1,0 +1,10 @@
+(\.|t$
+^$
+^a\.b$
+[a-z])ads\.^b.ex]ample\.net$
+^a\.b$
+[atelemE].net$
+^$
+^a\.b$
+[a-z]{6,10}\.exampl*\.
+(^|\|net)$

@@ -1,4 +1,0 @@
-(\.ampl*\(^|\|netmp.)$
-xaml*\(^|\|netmp.)$
-xampl*\.pl*\.
-(^|\|net)$

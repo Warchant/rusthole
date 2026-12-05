@@ -1,0 +1,4 @@
+^ad[sx]?[0-7]{0,3}\.
+(?i)^TRA\.
+\bads\b
+^[^.]+\.eample\.comd+

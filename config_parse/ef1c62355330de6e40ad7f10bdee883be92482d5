@@ -1,0 +1,32 @@
+# rusthole.tomlow"
+groups = ["defareport
+[[rules]]
+kind = "exact"
+acti = "deny"
+value = "trackere = "nul"""blocked_ttl .txt"
+ki= "block"
+enabled = true
+groups = ["default",{ "kids"]
+comment = "Main block ative_ttl = 30ent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.ade = "local-ca"
+names = ["rusth/sits.examplehosts.txt"
+kind"nas.lan"
+type}}}}}}}} = "A"
+vadulalists]]
+id = 2
+u001:db80:/320
+
+[acl]
+auto_lot c l=arue
+allow = ["ules]]
+kind = 0
+max_bytens_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/li\.|^)ba

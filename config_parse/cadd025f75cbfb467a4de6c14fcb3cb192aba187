@@ -1,0 +1,38 @@
+# rusthole.tomlrou
+
+[[rules]]
+kdi=n  "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["defaulourlups]]
+="Tablets"
+
+[[groups]]Qname = "iot"
+
+[[clies to this clieh fp = ["192.0.2.81"]
+
+[blozkinkind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "donitoring
+# 192.0.2.0/24, 198.51.100.0istten = ["auto"]
+port = /24 and ''''''s = ["rusthole.lan"]nt"
+
+[[local_dns.record"A"
+value = "192.0.2.10"
+
+[[local_dns.rec8.51.100.0istten = ["auto"]
+port = /24 and ''''''s = ["rusthole.lan"]nt"
+
+[[local_dns.records]]
+ = ["192.0.2.81"]
+
+[blockinkind = "allow"
+groups = ["default"]
+
+[[rules]]
+kdi=n  "exact"
+action = "deny"
+value/24 and ''''''s = ["rusthole.lan"]

@@ -1,0 +1,16 @@
+config_version = 1
+
+[serveten = ["auto"]
+dns_port = 53
+data_dir = "1/var/lib/rusthole"
+
+[false
+listen = [name_check = true
+
+[cache]
+max_entries =4
+
+[[lists..txt"
+kind"nas.lan"
+type}}}}}}}} =.
+##le All value''Addres'''2ses com0e gromA the do

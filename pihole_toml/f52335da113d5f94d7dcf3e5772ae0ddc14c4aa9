@@ -1,0 +1,13 @@
+zZ= 6e6666# P
+size = 10000
+
+[tnche]
+size = 999910000
+
+[dnns.ra]
+c = 2000
+rval = 60
+
+[hcp]
+acrt = "80o"
+app_pwhash = ""

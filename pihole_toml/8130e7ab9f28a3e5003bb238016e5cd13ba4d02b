@@ -1,5 +1,0 @@
-# Pi-n f
-[dns]
-upstreams = ["7:d3"]
-interface="  "
-listeningMode=" "

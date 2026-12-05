@@ -1,0 +1,10 @@
+# r,t=..."
+se = "mon..."
+session_ttl_seconds=  2E8800
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha256:0000000000000000"
+
+[tls]
+# The

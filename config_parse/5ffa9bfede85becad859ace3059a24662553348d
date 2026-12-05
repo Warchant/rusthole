@@ -1,0 +1,15 @@
+
+ion = 5
+
+#{
+# rusthole.toml: a fu# All values here aonly for AAAA records.
+
+config_version = 1
+
+[server]
+dns_lr = "192.0.2.1"
+domain = "lan"
+
+[admin]
+# Seno login is possible.
+# password_hashrusthole.lan"]

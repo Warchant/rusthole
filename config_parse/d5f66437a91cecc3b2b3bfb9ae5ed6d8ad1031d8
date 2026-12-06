@@ -1,0 +1,19 @@
+# rusthole.toml: a full example. docs/CO'NFIG.mdcnames explains each fieldd 2001:db8: for AAAA records.
+
+config_version ="mask.icl.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10-00
+max_bytes = 167772160
+
+[acl]
+auto_local = true
+allow = ["099s = 60
+
+[txt"roups = ["defae]
+max_entries = 10-00
+mcache]
+max_entries = 20-00
+max_bytes = 16777216
+min.lan"]

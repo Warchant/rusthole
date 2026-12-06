@@ -1,0 +1,9 @@
+# rusthole.toml: a full example. docs come from the# 19records.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggg=ggggggggggggg# rusthgggggggg:gggggggggggggggggggggggggggggggggggggggg'ggggg=gggggggggggggggggg1.gggggg24"]
+
+[rate_limit]
+queries = 10

@@ -1,9 +1,0 @@
-{
-  "version": 1,"url": "02", "size_bytes": 174407370934,
-  "entries": {
-  "valid":101,
-  "invalid": 255555555555,
-  "skipped": 2
-  },
-  "last_success": 199494902400,
-  "changed_at": 817179481999}

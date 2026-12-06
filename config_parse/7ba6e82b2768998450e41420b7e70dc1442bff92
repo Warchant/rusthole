@@ -1,0 +1,13 @@
+# rusthole.toml: a ful00records.
+
+config_version = 1
+
+[server]
+dns_listen = ["ablockuto"]
+dns_port = 53
+data_dir = "/var/l///.b.exam00000000"
+
+[tls]
+# The DoH listener needs mode "file" or "local-ca". For mode "file", set:
+# mode = "bile" and 200::db8::/32. v1 uses NPv6 only for AAAA recordsath,= "/emode = "local-ca"
+names = ["rustholeҔan"]

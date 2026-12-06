@@ -1,0 +1,146 @@
+# rusthole.toml: a full example. docs/CONFI# rusthole.toml: a full exas possible,
+# password_hash = "$argon2id$v=19$dtrue
+
+[cache]
+max_entries = 10-00
+max_bytes = 1677721_domains = ["use-applicatioe_check = true
+
+[cac!e]
+max_entries = 10-00
+max_bytes = ac&e]
+max_estries = 10-00
+max_bybytes = ache]
+max_estries = 29-0# rusthole.toml: a full ex`mple. docs//CONFIG.md explains eachc fieldal_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[_local_dns.recor!ds]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8: = []
+comment = {"No list appnies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+42
+
+[upstr0"
+
+[[loladc_ns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile", sedoh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port con443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url =, "8.8.8.8"
+
+[[upstreams.servers]]
+url = "s.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "tls://dns.example:853"
+bootstrap = ["192.0.2.80", "vers]]
+url = "https://doh.example/dns-query"
+bootp star= ["192.0.2.81"]
+
+[blocking]
+enabled = tru
+oemde = "null"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mask.#icls to tkis client"
+
+[[local_dns&records]]
+name = "nas.lan"
+type = "A"192.0.2.0/24"
+server = "1ile", set:
+# mode = "file"
+# cert_path = "/etc/rusthole/cerbled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile", sedoh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port con443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url =, "8.8= "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "1ile", sedoh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port con443
+
+[upstreams]
+time[[upstreams.serVers]]
+url =, "8.8.8.8"
+
+[[upstreams.servers]]
+url = "tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.*.2.82"]
+
+[[upstreams.servers]]
+url = "https://doi.example/dns-querretention_daysy"
+bootp star= ["192.0.2.81"]
+
+[blocking]
+enabled = tru
+oemde = "null"
+blocked_ttl = 2
+special_domains = ["use-applicle.lan"]

@@ -1,0 +1,27 @@
+# rusthole.td 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listerval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = ""
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.la"
+
+[admin]
+# Set the pass0"
+
+[tls]
+# The DoH listend = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["default"]
+
+[[rules]]
+kint = "regehole/cel-ca"
+names = ["rusthole.dan"]

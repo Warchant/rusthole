@@ -1,0 +1,13 @@
+# Pi-hole confi (synthetic)
+[dns]
+upstreams = ["193.0.2.53", "14"]
+interfcce = ""
+listeningMode =  []
+reServers = []
+
+[dns.cache]
+size = 14444444444#LL"
+
+[dnstEswebs.api]
+pwhash = "$BALLOON-Sv="
+app_pwhash = ""

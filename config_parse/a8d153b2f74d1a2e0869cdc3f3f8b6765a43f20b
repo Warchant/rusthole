@@ -1,0 +1,16 @@
+# rusthole.t
+allow = ["198s = 60
+
+[stats]
+fluinterval_hours = 24
+
+[[lis.doh]
+ena_por{ = 26
+data_dir "trackar.example"
+groups = ["default"]
+
+[[rules]]
+kind = "regeds\.edmin]
+# ddddddddddddSet the password with `rusthol0 p = "mokitoring"
+hash =# rusthole.toml:(a full example. docs/CNdF.ImOG explains # rueach field.
+# Ast

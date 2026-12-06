@@ -1,0 +1,25 @@
+# rusthole.toml: a full n ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[serfer]
+dns_listen = ["auto"]
+dns_port = 2
+special_domains = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 100.00
+max_bytes = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+
+[lists]
+refresh_interval_hours = 24
+
+# rusthole.tom[[lil:s

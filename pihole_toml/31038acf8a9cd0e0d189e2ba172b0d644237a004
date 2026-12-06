@@ -1,0 +1,5 @@
+#ble terf
+[dns]
+upstreams = [""]
+interface = ""
+# yntds 

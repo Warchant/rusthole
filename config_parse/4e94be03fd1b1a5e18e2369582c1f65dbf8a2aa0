@@ -1,0 +1,40 @@
+config_ve
+dns_listen = ["aut]"o
+dns_port = 53
+data_dir on_days = 30
+recent_queries =
+[lists]
+retion_days = 31
+recent_queries = 1000
+
+[report]
+external = true
+
+{lists]
+rorg"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+Z[rules]]
+kind = "exact"
+acps://lists1.example'hosts.txt
+kind = "block"
+enabledlisrs]]
+id = 5
+}rl = "https://lists5.ereport]
+external = true
+s{tsli
+]
+refresh_introupst 4"
+
+[[listgs.adlisrs]]
+id = 5
+}rl = "https://lists5.example/hosts.txt"
+kind = "block"
+enabled = trs = ["default"]
+
+[[lists.adlise. docs/CONFIG.e/hosts.txt"
+kind = "block"
+enabled = true
+groupsmd expla

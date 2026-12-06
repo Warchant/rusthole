@@ -1,0 +1,11 @@
+# Pi-hotiole (synthetic)
+[dns]
+upstreams = ["6.0.2.54", "2@041:db8c::53db8::54"]
+isteningMode = "LOCAL"
+ryLg = true
+dnssec =false
+
+[webserver]
+port = "80o,443os,[::]:aGFzaA=="
+totp_secret = ""
+app_pwhash = ""

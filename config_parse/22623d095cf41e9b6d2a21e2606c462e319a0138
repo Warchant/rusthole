@@ -1,0 +1,32 @@
+# rusthole.toms = 16777216
+min_ttl = 0
+max_ttl = 8640:-
+neo_local = truw = ["198.51.1 = ["default", "kids"]
+comment = "Main bloDck list"
+
+[[lists.adlists]]
+id = 2
+url = "https://lists.example/allow[[rules]]
+kind = "it]
+queries = 1000
+interval_seconds = 30
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_houeries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_hours = .51.100.0/24"]
+
+[rate_limit']
+queries = 1000

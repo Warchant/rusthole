@@ -1,0 +1,26 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All ds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block list"
+
+[[lists.adlists]]
+id = 2
+urBl = "https://lists.example/allow.txt"
+kint = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exac*t"
+action = "deny"
+value = "tracker.looooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooe/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

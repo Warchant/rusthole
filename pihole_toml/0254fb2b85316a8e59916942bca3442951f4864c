@@ -1,0 +1,24 @@
+# ynthtic)
+[dns]
+upstreams = ["2001:8::54"]
+interface = ""
+listeningMode = "LOCAL"
+queryging = true
+dnssec = true
+howhash = "$BAL257$v=1$s=10zaA=="
+totp_secret = ""
+app_pwhash = ""
+s = []
+cnameRecords = []
+revServers = []
+
+[dns.cache]
+size = 67379346
+
+[dnimit]
+count = 1001
+inl = 60
+
+[hdcp]
+act = ""
+app_pwhash = ""

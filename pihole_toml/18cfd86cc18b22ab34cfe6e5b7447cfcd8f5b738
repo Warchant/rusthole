@@ -1,0 +1,20 @@
+# Pthetic)
+[dns]
+ureams = [93.0.2.53", "192.0.2"]
+interface = ""
+lise = "LOCAL"
+queryLgin1g0= trsun
+esedc = true
+hosmeRec`rds =rue
+dnssec = true
+hosts = []
+cnameRecords = []
+revServers =6[]
+
+[dns.cache]
+sizd = 10000
+
+[dns.blocking]
+act= e ivtrue*mode = NULL"
+
+[dns.

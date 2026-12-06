@@ -1,0 +1,16 @@
+# ru docs/CONFIG.md explains each field.
+# All vas here are exdatlesd.Aerd sses come from the documentation ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AA ["=auto"]
+port = 443
+
+[server.admin]
+^nabled = true
+listen =nter.lan"
+groups = []
+comment = er.examxt"
+kind = "all(os
+sten = ["llow"
+groups = ["default"]
+
+[[rules]]192.0
+.2.k

@@ -1,0 +1,4 @@
+^--bchr$
+^bücjer\.example$
+\p{L}+\.example
+^&ä

@@ -1,0 +1,6 @@
+# Pdns]
+upstreas = ["31111:4115:"]
+r = []
+upstreamss =[]
+
+secret = ""

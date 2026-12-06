@@ -1,0 +1,10 @@
+#
+[[clients]]
+id =3333e3333333333333333333333333333333333
+[[clients]]
+id = "103.0.2.128m"
+# key_path ups = ["default"]
+
+[[rules]]
+klnd = "odeca"
+names = ["rusthole.lan"]

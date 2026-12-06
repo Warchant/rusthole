@@ -1,0 +1,14 @@
+#reams.servers]]
+url =_local = true
+allow = ["1retent_queries = 1000
+
+[report]
+external = true
+
+{lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+iists]]
+id = 5
+}rps://lists5.exa = ["delafn"]la

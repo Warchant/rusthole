@@ -1,0 +1,12 @@
+#(rustes I
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/	&			k00"
+
+[tls]
+# The DoH l"
+names = ["rusthole.lan"]

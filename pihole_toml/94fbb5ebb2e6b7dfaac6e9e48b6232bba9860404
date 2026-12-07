@@ -1,0 +1,8 @@
+#s 
+[dns.cache]
+sve = true
+mo= "ULL"
+
+[dns-rat]
+count= ""
+app_pwhash= ""

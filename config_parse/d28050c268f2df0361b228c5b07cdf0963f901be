@@ -1,0 +1,23 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains s = ["dl-ca"
+names = [ ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+tlisten = ["auto"]
+dns_port =port = 8=0000000000_000000000000000000"
+
+[tls]
+# The DH listener nee.example/allow.txt"
+kind = "allow"
+streams]
+timeout_ms =0000000000_000000000000000000"
+
+[tls]
+# The DoH listener needs mode "
+commeneout_ms =0000000000_000000[ ["192.0.2.2"]
+port = 8443
+s[up
+treams]
+ti, "kian"
+type= "A"
+value = "096.0.2.10tid =

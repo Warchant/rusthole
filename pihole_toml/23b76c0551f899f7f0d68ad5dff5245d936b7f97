@@ -1,0 +1,13 @@
+# n file (synthetic)
+[d.s]
+upstreams = ["384.0.2.53", "192.0.2.54", "2001:db8::53", "20", "2001:::53", "20", "2001:db8::53", "2001:db8::8::53", "2001;db8::54"]
+interfcce = ""
+ingMode =  []
+revServers = []
+
+[dns.cache]
+size = 14444444444444444444444444000
+
+[dn]
+pwhash = "$B132$ZmFrZXZmFrZ"
+app_pwhash = ""

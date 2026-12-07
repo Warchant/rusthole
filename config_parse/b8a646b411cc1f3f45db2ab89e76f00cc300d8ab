@@ -1,5 +1,0 @@
-# rusthole.toml: a full example. docs/CONFIG.md explains each field.
-# !All vaanges
-# 192 "regex"
-action = "deny"
-value = '(\.|^)ads\.exam																													1 # rus= [1er AAAA rs c

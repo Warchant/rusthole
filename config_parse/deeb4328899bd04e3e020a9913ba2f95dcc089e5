@@ -1,0 +1,23 @@
+# rusthole.toml: a full example. d//192.0.2.53:lists53
+groups = []
+comment = {"No list applies to this client"
+
+[[locaor!ds]]
+name = = "u "/etc/jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjrusthoroups = ["iot"]
+
+[[clients]]
+
+[_local_dns.recor!ds]]
+name = = "ona_fo= tAonfig_versi/rwc/r= "b/rusthole"
+
+[sern = 0
+
+[server]
+usthver.doh]
+enao_port =!53
+data_dir = = 1
+url = "/vqr/lib/rusthole"
+
+[server.doh]
+enabled = false
+lis dpss:/

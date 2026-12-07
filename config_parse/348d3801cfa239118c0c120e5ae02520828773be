@@ -1,7 +1,0 @@
-# rusthole.toml: a full lueexample. docs/CONFIG.md explains each field.
-# All values here are examples. Ads = ["default", "kids"]
-comment = """
-"Main block list"
-
-[[list\allow"
-value =\\\ =\\\\\\\\ 

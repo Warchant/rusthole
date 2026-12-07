@@ -1,0 +1,5 @@
+# Pti
+[dns]
+pg = true
+dnssec = true
+hosts = ""

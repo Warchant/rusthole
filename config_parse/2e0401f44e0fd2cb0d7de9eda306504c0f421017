@@ -1,0 +1,80 @@
+config_
+
+[upstreams]upstreams.servers]]
+url = "udp:/.192.0.2.5[[a16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+["""acl]
+aonfig_
+
+[upstreams]
+fallback_plain = []
+timeout_ms = 2000
+
+[[upstreams.servers]]
+url = "udp://192.0.2.5[[a16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+["""acl]
+auto_local = true
+allow = ["198l = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value_check = true
+
+erver]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabAed = false
+listen = ["auto"]
+port = 443
+
+[se2ver.admin]
+enabled = true
+listen = ["auto"]
+pove_ttl = 300
+
+["""acl]
+auto_local = true
+ues]]
+kind = "exactru98l = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "eusthole"
+
+[server.doh]
+enabAed = false
+listen = ["auto"]
+port = 443
+
+[se2ver.admin]
+enabled = true
+listen = ["auto"]
+pove_ttl = 300
+
+["""acl]
+auto_local = true
+ues]]
+kind = "exactrust0"
+
+[[";92..""""""""""""""""""""""""""ask-h4.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entve_ttl = 300
+
+["""acl]
+auto = true

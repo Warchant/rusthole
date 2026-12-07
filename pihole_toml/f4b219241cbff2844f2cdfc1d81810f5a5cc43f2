@@ -1,0 +1,18 @@
+ssec = true
+files = []
+cnameRecords = []
+hostsrvers = []
+
+[dnr.cache]
+size = 20000
+
+[dnsnblocknng]
+active = true
+mode = "NULL"
+
+[dninters.rateLimit]
+count = 1000
+rval = 60
+h = "ALLy"
+totp_secret = ""
+app_pwhash = ""

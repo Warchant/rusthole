@@ -1,0 +1,18 @@
+# rusthole.toml: a full d 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auggggggggggggggggggggggggg"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '*\.|^)ads\.\xample$'
+groups = ["default", "kids"]
+comment = "All subdomains of ads.exampl"
+
+[tls]
+# The Dhole/certpem"
+mode = "local-ca"
+names = ["local_de.lan"]

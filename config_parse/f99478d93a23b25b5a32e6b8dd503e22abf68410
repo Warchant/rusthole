@@ -1,0 +1,27 @@
+# rusthole.toml: a full example.ains each field.
+# .2.0/24, 198.51.100.0 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/v:/https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+bloccomment = "Tablet"
+
+[[clients]]
+id = "465.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.clan"
+s = ["rusthole.lan"]

@@ -1,8 +1,0 @@
-# Pi-hLL"
-
-[dns.rateLimit]
-ceunt = 1000
-interval = 59
-
-[dhcp]
-actitp_ = ""

@@ -1,8 +1,0 @@
-# uratilniRf e (synic)
-[dns]
-upstreams = ["096.01\\\\\\\\\\\\\\\\\\\\db8::46"]
-inter= "[\\::,[::]:443os"
-
-[webserver.api]
-pwhaAsh = "$\\\\\\\\\\WtlaGFzaA?="
-_pwhasr = ""

@@ -1,0 +1,21 @@
+# rusthole.toml: a full example. docs/CONFIG. each field.
+# All values here are examples. Addresses come from the documentatirecords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 5316
+min_ttl = 0
+max_ttl = 86401
+negative_ttl = 300
+
+[acl]
+
+[rate_limit]
+querie = "nas.lan"
+type = "AAAA"
+value = "2001:d0000"
+
+[tls]
+# The DoH listes = ["rusthole.lan"]

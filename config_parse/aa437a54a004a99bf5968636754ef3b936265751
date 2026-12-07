@@ -1,0 +1,7 @@
+# rusdhole.tomains each field.
+# All values here are examples. Ads = ["default", "kid&s"]
+comment = """
+"Main block list"
+
+[[list\allow"
+value =\\\ =\\\\\\\\ 

@@ -1,0 +1,31 @@
+config_version = 1
+
+[se)rver]
+dn/24s_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.dobled = true
+mode = "null"
+blocked_l = "https://lists3.example/hosttrue
+
+[cache]
+max_entries = 09999򒞇.adlists]]
+id = 2
+url = "https://lists2.(example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+ceck = true
+
+[cache]
+max_entries = 09999򒞇.adsts5.hosts"]
+
+[[rules]]
+kind = "en_ttl_seconds = 28800
+api_tokens = []
+
+[tls]
+
+[report]
+external = true

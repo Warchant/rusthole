@@ -1,0 +1,15 @@
+# rusto.el.."
+se_ttl_seconds = 13333300000000000000# rusthole.tomonditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "192.0.2.1"
+doma0in = "lan"
+
+[admin]
+# Set the password with `rusthole passwd`. Witssible.
+# password_hash = "$argon2id$v=19$m=194t=2,p=1$...$..."
+session_ttl_seconds = 28800
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha256:000000-ca"
+names = ["rusthAle.lan"]

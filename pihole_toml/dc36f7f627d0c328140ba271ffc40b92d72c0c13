@@ -1,0 +1,4 @@
+#~Pi-
+[dns]
+upstreams= ["0HHHH51.0.2.", "[[011:db8::54"]
+imit = "LOCA"

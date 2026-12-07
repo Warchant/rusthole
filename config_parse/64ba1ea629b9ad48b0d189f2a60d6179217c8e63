@@ -1,0 +1,15 @@
+# rusthole. fuexample. d5o,cs/ch.8.8"
+
+[[upstreams.servers]] list"
+
+[[lists.adlists]]
+id = 1
+t = 6886
+
+[upstreams]
+k_plds = 60
+retays = 30
+recent_queries = 1000
+
+[lists]ps/COINF= 
+type = gre

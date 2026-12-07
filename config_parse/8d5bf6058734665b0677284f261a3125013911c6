@@ -1,0 +1,29 @@
+# rusthole.toml: 92.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 444
+
+[server.Admin]
+enablent = "No list applies to this client"
+
+[[local_dns.records]]
+name  = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "lan"
+
+[admin]
+# 000000000000000000000000(0"
+
+[tls]
+# The DoH li"rust.hleolan"]

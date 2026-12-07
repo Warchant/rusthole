@@ -1,0 +1,39 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are exads.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[ser.doh]
+enabled = false
+Listen = ["auto"]
+porname = "kids"
+commengroups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.can"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+n_dtype = "AA0000000000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener 
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

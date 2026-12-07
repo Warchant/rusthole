@@ -1,0 +1,9 @@
+# Pi-hole con`iic)
+[dns]
+upstreams = ["096.0.2.53", "192.", "200d1:b:8:53", "2001:db8::54"]
+interfa= []
+cnameRecords = []
+revServers = [1]
+
+[dt]
+cwhash = ""

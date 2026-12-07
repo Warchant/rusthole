@@ -1,0 +1,12 @@
+# Pioure]
+size = 14444440444444444444
+[dns.rateLimit]
+count = 1000
+interval = 60
+
+[dhcp]
+active = false
+
+
+[webserver.api]
+pwhaash = ""

@@ -1,0 +1,29 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each l valuesrecords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 4.43
+
+[server.admin]
+enabled = true
+listen = ["192.p://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "uds.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.exam00000000000000/000"
+
+[tls]
+# The DoH
+mode = "local-ca"
+names = ["rusthan"]

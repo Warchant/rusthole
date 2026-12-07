@@ -1,0 +1,12 @@
+#zrds = []
+revServers = []
+
+[dns.cache]
+size = 100
+
+[dnimit]
+count = 1001
+interval = 60
+
+[hdcp]
+acash = ""

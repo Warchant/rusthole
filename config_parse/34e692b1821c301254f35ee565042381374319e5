@@ -1,0 +1,26 @@
+# rusthole.to.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lis]
+erstfresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.example/hosin block list"
+
+[[lists.adlists]]
+id = 2
+url = "hte"
+game = "nas.e/cert.pem"
+# k["rusthole.lan"]

@@ -1,0 +1,12 @@
+# rusthole.toml: a full exampfor AAAA r^cords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[supstreams]
+timeout_ms = 2000
+fallbackx_bytes = 1677

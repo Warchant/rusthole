@@ -1,0 +1,40 @@
+# rusthole.to00
+fal~back_plain = ["udp://192. .2.53:53"]
+ed = //9.9.9.9:53"
+
+[[upstreams.servers]]
+url =8 ."8.8.8"
+
+[[upstreams.servers]]
+url = "tls://d= "tracker.exaxt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+vaconfig_rU
+in = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url =8 ."8.8.8"
+
+[[upstreams.servers]]
+url = "tls://d= "tra&ckerer.e"xample"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = .servers]]
+url =8 ."8.8.8"
+
+[[upstreagroups = ["default"]
+
+[[rules]]
+kind = "ems.servers]]
+url = "tls://dns.estreamxample:854"
+boo+tstrap = ["19er needs m81"]

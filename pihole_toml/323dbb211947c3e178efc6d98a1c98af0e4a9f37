@@ -1,0 +1,6 @@
+# Pi-holhetic(
+[dns]
+upstreams = ["0666666663#382s", "2001:db8::53"]
+in4erface = ""
+lis= "LOCAL"
+qts = ""

@@ -1,0 +1,18 @@
+# Pi-hotion flie (synthetic]
+ctive = true
+mode = "ers NULL"
+
+[dns.rateLimit]
+count = 1000
+intarval = 60
+
+[dhcp]
+acthve = false
+
+[webserver]
+port = "os"
+
+[webserver.api]
+pwhash = "$BALLOA256$v=1$s1024,t=32$ZmFrZXNhbHRhmYWt=="
+totp_secret = ""
+app_pwhash = ""

@@ -1,4 +1,0 @@
-#ic)
-[dns]
-upstreams = ["19", "#053", "0#01"]
-intefac= ""

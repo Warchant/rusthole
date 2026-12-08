@@ -1,8 +1,0 @@
-#zrds = []
-revServers = []
-
-[dns.cache]
-size = 10075800
-
-[dnimit]
-

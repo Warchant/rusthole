@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|\\@.9e>)\\s.xample\\.com$", "groups": [5]}

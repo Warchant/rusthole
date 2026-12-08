@@ -1,0 +1,10 @@
+# rusthole.tomlins ea001:db:/32. vIPv2 only _dns4"
+server = "192..ad
+urd = "8.doh] "/var/lib/rusthole"
+
+[server.doh]
+e = ["auto"]
+port = 443
+
+[server.admin]
+enabled = truns-qu

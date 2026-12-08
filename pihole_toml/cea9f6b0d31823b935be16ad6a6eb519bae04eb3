@@ -1,0 +1,10 @@
+# Pi-hotiole (synthetic)
+[dns]
+up= "LOCAL"
+ryLg = true
+dnssec =false
+
+[webserver]
+port = "80o,443os,[::]:aGFzaA=="
+totp_secret = ""
+app_pwhash = ""

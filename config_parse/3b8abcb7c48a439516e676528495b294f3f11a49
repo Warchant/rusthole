@@ -1,0 +1,12 @@
+# rusthole.toml: a fullkids"]
+
+[[clients]]
+id = "192.0.2.128/*5"
+groups = ["iot"]
+
+[[clients]]
+id = "p6,t=2,p=1$...$..."
+session_tvl_seconds = 2883333333333333333333333333333
+hash = "m"
+mode = "local192.0.2.128/*5"
+group = [""]

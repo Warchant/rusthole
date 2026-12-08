@@ -1,0 +1,3 @@
+#on
+[dns]
+interface = ["h"]

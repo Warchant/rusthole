@@ -1,0 +1,8 @@
+#i-hole000
+
+[dns.blocking]
+active = true
+mode = "ers NULL"
+[webserver]
+port = "80o"
+apash = ""

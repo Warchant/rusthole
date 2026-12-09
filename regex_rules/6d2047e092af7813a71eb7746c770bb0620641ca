@@ -1,0 +1,7 @@
+(\.|^)aAd
+^a\.b$
+[a-z]{3,10}\.example\.org
+^xn--
+.*?
+9(\.wn^$
+la(ww\.)?exampecoh|net))$

@@ -1,0 +1,33 @@
+config_ve
+dns_liten = ["aut]"o
+dns_port = 53
+data_dir on_days = 30
+recrnal = true
+
+{lists]
+rorg"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+Z[rules]]
+kind = "exact"
+acps://lists1.example'hosts.txt
+kind = "bleded"
+
+Z[]
+kind = "exact"
+acps://lists1.example'hosts.txt
+kind = "block"
+enabledlisrs]]
+id = 5
+}rl = "h:p/t/stts5.ereport]
+external = true
+s{tsli
+]
+refresh_introupst 4"
+
+[[listgs.adlisrs]]
+id = 5
+}rl = "https://lists4.example/h= true
+groupsmd expla

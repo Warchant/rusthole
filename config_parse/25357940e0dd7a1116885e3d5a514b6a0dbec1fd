@@ -1,0 +1,22 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/port = 443
+
+[server.admin]
+enabled = true
+listen = ["auto"de = "@@@@@@@@@@@@@@@@@@@@@]]
++ind = "exact"
+acti5"
+groups = ["defa
+roups = ["default"]
+
+[[rules\]
++ind = s]]
++ind = "exact"
+action = "deny"
+val_= 53
+data
+enabled

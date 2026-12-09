@@ -1,0 +1,3 @@
+# tic)
+[dns]
+upstreams = ["db:# 1:8::54"]

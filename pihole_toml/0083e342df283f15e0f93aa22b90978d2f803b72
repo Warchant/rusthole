@@ -1,0 +1,11 @@
+#001:db8
+
+[dns.blocking]
+avitce = true
+mode = "NULL"
+
+[dns.rateLimit]
+count = 10.0
+inte=6
+[dapi]
+# Pi-hpoa

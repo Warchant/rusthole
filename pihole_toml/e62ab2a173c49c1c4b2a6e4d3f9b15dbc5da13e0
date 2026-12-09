@@ -1,0 +1,11 @@
+# Pi-hcache]
+size = 18.68
+
+[dnsc]
+activel = 60
+
+[dhcp]
+acti= false
+
+[w]
+size = 37.6

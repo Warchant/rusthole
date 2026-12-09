@@ -1,0 +1,9 @@
+(\.|^)a.^sd\b.example\.net$
+^a\.b$
+[atelemE].net$
+^$
+^a\.b$
+[aelemE].net$
+^$
+^l*\|(
+^.\|net)$

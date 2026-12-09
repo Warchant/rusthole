@@ -1,0 +1,3 @@
+#i-hole cor c)
+[dns]
+upstreams = ["53", 1]

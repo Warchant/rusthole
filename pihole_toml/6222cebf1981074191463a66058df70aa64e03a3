@@ -1,0 +1,8 @@
+# Pi-hole con`iic)
+[dns]
+upstreams = ["b8::54"]
+inters = []
+revServers = [1]
+
+[dt]
+cwhash = ""

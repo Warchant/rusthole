@@ -1,0 +1,5 @@
+##
+[webserver.api]
+pwhash = "$BAL-="
+totp_secret = ""
+app_pwhash = ""

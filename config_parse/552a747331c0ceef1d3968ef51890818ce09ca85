@@ -1,0 +1,16 @@
+#ds = 60
+
+[stats]
+flush_interval_secrnal = true
+
+[lis]
+erstfresh_interval_hours = 24
+
+[[lists.adlists]]
+i= "https://lists.example/hosin block list"
+
+[[lists.adlists]]
+id = 2
+url = "hte"
+game = "nas.e/cert.pem"
+# k["rusthole.lan"]

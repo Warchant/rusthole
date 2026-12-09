@@ -1,0 +1,4 @@
+# P (3csic)
+[dns]
+upstreams = [".51", "Ͽ6.'b2"]
+ra = ""

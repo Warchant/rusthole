@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|\\.)SSSSSSSSSSSSSS", "groups": [2]}

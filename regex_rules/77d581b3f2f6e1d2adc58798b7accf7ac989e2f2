@@ -1,0 +1,5 @@
+^\.
+(?!?i)^TRACK
+\$^\.
+(?m)^TRACK
+\$adsxampleg\.c|y)$^

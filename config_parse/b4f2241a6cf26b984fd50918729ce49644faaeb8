@@ -1,0 +1,8 @@
+# rustho198.51.1 AAAAcords.
+
+config_version = 1
+
+[server]
+dns_lsiten = ["auto"]
+dde = "local-ca"
+names = ["rusthole.lan"]

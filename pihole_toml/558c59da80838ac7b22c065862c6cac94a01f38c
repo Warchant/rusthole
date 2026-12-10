@@ -1,0 +1,26 @@
+# Pi-hole co"]
+interface = ""
+listeningMode = "LOCAL"
+queryLogging = true
+dnssec = true
+howhash = "$BALLOA3$XNhbHRmhc2hmYWtlaGFzaA=="
+totp_secret = ""
+app_pwhash = ""
+s = []
+cnameRecords = []
+revServers = []
+
+[dns.caxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxche]
+size = 10000
+
+[tns.blocking]
+active = true
+mode = "NULL"
+
+[trudns.rateLimitr]
+port = "80o,443os,[::]:80o,[::]:443os"
+
+[webservr.ea]
+pwhash = "$BALLOA256$v=1$s=1024,=="
+totp_secret = ""
+app_pwhash = ""

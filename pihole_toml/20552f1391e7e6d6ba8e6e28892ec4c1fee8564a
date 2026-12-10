@@ -1,0 +1,21 @@
+# Pi-hpi]
+pwhash = "$BALLy"
+totp_spwe = "LOCAL"
+queryLogging = true
+dnssec = true
+hosts = []
+cnameRecords = []
+hostsrvers = []
+
+[dnr.cache]
+size = 20000
+
+[dnsn0g]
+active = true
+mods = 60
+
+[dhcr]
+ze= 16666666666666666666666666666663#"
+
+[websv.rereapi]
+pwhash = ""

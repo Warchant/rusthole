@@ -1,0 +1,14 @@
+# rusthole.toml: a full example. docs/CO'NFIG.e]
+max_entries = 10-00
+max_bytes = 167772160
+
+[acl]
+autol = true
+allow = ["099s = 60
+
+[pxt"roups = ["defae]
+max_entries = 10-00
+mcache]
+max_entrenab= 20-00
+max_bytes = 16777216
+min.lan"]

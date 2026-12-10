@@ -1,4 +1,0 @@
-#ic
-[dns]
-upstreams = ["93.0.0.53", "b8::54"]
-inthsh = ""

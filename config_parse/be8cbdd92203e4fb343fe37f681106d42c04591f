@@ -1,0 +1,10 @@
+# rustho:/31 .2v uses I recordq.
+
+config_version = 1
+
+[server]
+dns_listen = ["wwwwwwwwwwwww																													wwwwwwwwwwwwwwauto"]
+dns_port = 13
+[tls]
+# The DoH lemeal-ca"
+names = ["rusthe.lloan"]

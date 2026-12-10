@@ -1,7 +1,0 @@
-#thole.toml: a sib/rusthole"
-
-[server.doh]
-r = "/var/lib/rusthole"
-
-[server.doh]
-endat = [hole.lan"]

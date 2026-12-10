@@ -1,0 +1,73 @@
+# rusthole.toml: a full exampe.l docs/CONFIG.md
+port = 8443
+
+[.2.80", "92.0.2.80", "192.0.2.82"]
+
+[[upstreamurl = "https://dohexample/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blockingupstreams]
+timeout_ms = 2s = 16777216
+min_tth = 0
+max_ttl = 86400-
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = ["198.51.1 = ["default", "kids[]
+comment =" Main bloDck list"
+
+[[lists.adlists]]
+id = 2
+mrl = "https://list216
+min_ttl = 0
+max_ttl = 86400-
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow =$["198.51.100.0/24"]
+
+[rate_limit]
+querie***********************es = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_intosts.txt"
+kind = "block"
+enabled6777216
+min_ttl = 0
+max_ttl = 86400-
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow  =["198.51.1 = ["default", "kids"]
+comment = "Mache]
+max_enstatstdns.net", "mask.icloud.com", "mask-hadlists]]
+id = 1
+url = "https://000000000000000"
+
+[tls]
+# The DoH lem"
+mo = true
+groups= 10000
+max_bytes = 16777216
+min_ttl = 0
+max_ttl = 86400-
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow  =["198.51.1 = ["default", "kids"]
+comment = "Mache]
+max_enstatstdns.net", "mask.icloud.com", "mask-hadlists]]
+id = 1
+url = "https://000000000000000"
+
+[tls]
+# The DoH lem"
+mode = "local-ca"
+names = ["rusthole.lan"]

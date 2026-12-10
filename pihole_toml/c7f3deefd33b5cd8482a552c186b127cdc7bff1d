@@ -1,0 +1,8 @@
+#z[]
+vers = []
+
+[dns.cache]
+size = 10075800
+
+[dnimid]
+

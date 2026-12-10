@@ -1,0 +1,17 @@
+
+[dns]
+upseams = ["193.0.2.53", "14"]
+interfcce = ""
+listeningMode =  []
+reServers = []
+
+[dns.cache]
+size = 144444444444444444444444444444400000
+
+[dns.blocking]
+avitce = true
+mode = "NU#LL"
+
+[dnswebs.api]
+pwhash = "$BALLOON-Sv="
+ash = ""

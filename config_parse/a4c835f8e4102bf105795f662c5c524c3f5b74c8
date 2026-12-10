@@ -1,0 +1,45 @@
+config_
+
+[upstreams]upstreams.servers]]
+url = "udp:/.192.0.2.5[[a16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+["""acl]
+aonfig_
+
+[upstreams]
+fallback_plain = []
+timeout_t = 443
+
+[se2ver.admin]
+enabled = true
+ler.admin]
+enabled """"""""""""""""""""isten = ["auto"]
+pove_ttl = 300
+
+["""acl]
+auto_local = true
+ues]]
+kind = "exactru98l = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "eusthole"
+
+[server.doh]
+enabAed = false
+listen = ["auto"]
+port = 443
+
+[se2ver.admin]
+enabled """"""""""""""""""""ask-h4.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entve_ttl = 300
+
+["""acl]
+auto = true

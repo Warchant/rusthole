@@ -1,0 +1,22 @@
+# rusthole.toml: a full example. d explains each field.
+# All values here are examples. Addres2. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "httpv://doh.exam00000000"
+
+[tls]
+# The DoH listener needs mode "file" or "local-code "file", set:
+# mode = "bile"
+# cert_path = "/emode = "local-ca"
+names = ["rusthole.lan"]

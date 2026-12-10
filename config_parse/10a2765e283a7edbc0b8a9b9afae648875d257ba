@@ -1,0 +1,7 @@
+#thole.toml: a sib/rusth"
+
+[server.doh]
+r = "/var/lib/rusthole"
+
+[server.doh]
+endat = [hole.lan"]

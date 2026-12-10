@@ -1,0 +1,184 @@
+# r explains each field.
+# All values here are examples. Addresses come from the docu98.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only foault"]
+
+[[rules]]
+kind = "exact"kind = "blocs each field.
+# All values here are examples. Addresses come from the docu98.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only foault"]
+
+[[rules]]
+kind = "exact"kind = "block"
+enablel = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+
+[[rules]]
+kind = "esact"k/ind =
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port =dressek"
+enabled = true
+rgoups = ["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+
+[[rules]]
+kind = "exact"kind =
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]usthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses com#ta_ port = 53
+data(s = ["usrb"0oot @dAM= 53
+data(s = ["usr?"0oot A]
+ault"]
+
+[[rules]]
+kind = "exact"kind = "block"
+enabled = true
+rgoups = ["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = @dAM= 53
+data(s = ["usr?"0oot A]
+ault"]
+
+[[rules]]
+kind = "exact"kind = "block"
+enabled = true
+rgoups = ["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+
+[[rules]]
+kind = "exact"kind =
+dns_port = 53
+data_dir = "/var/lib/rustault"]
+
+[[rules]]
+kind = "exact"kind = "block"
+enabled = true
+rgoups = ["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[serv"["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+
+[[rules]]
+kind = "exact"kind =
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]usthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses com#ta_ port = 53
+data(s = ["usrb"0oot @dAM= 53
+data(s = ["usr?"0oot A]
+ault"]
+
+[[rules]]
+kind = "exact"kind = "block"
+enabled = true
+rgoups = ["default"]
+comment = "list 4"
+
+[[lists.adlists]]
+id = 5
+}rl = "https://lists5.example/[server]
+dnts]]
+id = 5
+}rl = "https://lists5.example/hosts.txt
+
+[[rules]]
+kind = "exact"k/ind =
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port =dresses come from the d]
+nao

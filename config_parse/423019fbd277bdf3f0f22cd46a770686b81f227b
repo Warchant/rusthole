@@ -1,0 +1,12 @@
+# rusthoze.toml: a ful00records.
+
+config_version = 1
+
+[server]
+dns_listen = ["ablockuto"]
+dns_port = 53
+data_dir = "/var/l///.b.exam00000000"
+
+[tls]
+# The DoH listener needs mode "file"AAAA recordsath,= "/emode = "local-ca"
+names = ["rustholeҔAn"]

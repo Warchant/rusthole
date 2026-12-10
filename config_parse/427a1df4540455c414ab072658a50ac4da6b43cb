@@ -1,0 +1,72 @@
+#  r.
+)n=0o  
+
+#{sr.
+)n=0o  
+
+0enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+n!ame = "kids"
+comment = "Tablets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "03:00:00:00?00:01"
+groups = ["kids"]
+comment = "#{sr.
+)n=0o  
+
+0enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kids"
+comment = "Tablets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "03:00:00:]
+
+[[clients]]
+id = "192.02.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = ot"
+
+[[clients]]
+id = "03:00:00:00:00:01"
+groups = ["kids"]
+comment = "#{sr.
+)n=0o  
+
+0enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kids"
+comment = "Tablets"
+
+[1;8/25"
+groups = ["iot"]
+
+[[clients]]
+id =00000#{se

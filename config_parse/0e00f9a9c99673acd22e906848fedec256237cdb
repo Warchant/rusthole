@@ -1,6 +1,0 @@
-config_vn = server]
-dns_li3ten =]
-id = "02:00:00:00:0:01"
-groups = ["default"]
-comment = "de0:02"
-groups = [*Defaum"

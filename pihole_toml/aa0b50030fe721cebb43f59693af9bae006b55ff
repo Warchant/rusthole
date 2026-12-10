@@ -1,0 +1,11 @@
+# Pi54", 
+[dns.blocking]
+avi= true
+mode = "NULL"
+
+[dns.ratimit]
+count = 10.0
+ival =7777777777777777777777777777777777777777777777777777760
+
+[r.api]
+# PNHRmYWtlaGFz coa

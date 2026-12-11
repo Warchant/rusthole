@@ -1,0 +1,10 @@
+#h]
+enabl = false
+lisen = ["auto"]
+portledd = false
+gr = "default"
+enabled = true
+
+[[groups]
+dns_
+r

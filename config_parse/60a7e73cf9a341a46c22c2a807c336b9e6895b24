@@ -1,0 +1,39 @@
+# run = "allow"
+value ={{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{ "cdn.example"
+ensten = ["auto"]
+port = 221
+
+[server.admin]
+enabled
+[[rules]]
+kin= "exact"
+action = "allow"
+value ={{{{{{{{{{{{{{{{{{{{{{{{{{{{{~{{{{{ "cdn.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kids"
+comment = "Ta = true
+li@sten = ["386.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "pr/cert.pem"
+# key5"
+groups = ["default"]
+cthole/key.pem"
+mode = "local-ca"
+names = ["rusthol.lan"]

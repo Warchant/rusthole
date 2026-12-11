@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains eachPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir  = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp:/192.0.2.80", "192.0.ggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interries = 1000
+
+[report]
+external = ["rust0hole.lan"]

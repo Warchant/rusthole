@@ -1,0 +1,9 @@
+# rustholm the# 192.0.2.0/24, 11.15.cords.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggg=ggggggaysggg#gggg# rusthgggggggggggggggggggggggggggggggggggggggggggggggg'ggggg=gggggggggggggggggg<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<2.100.0/24"]
+
+[rate_limit]
+queries = 10

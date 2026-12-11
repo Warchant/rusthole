@@ -1,0 +1,18 @@
+# rll example. docs/CONFocal = true
+allow = ["099s = 60
+
+[stats]
+flush_int.000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[{upstreams.serv
+r]e]suroups = ["default"]
+,[[rules]]
+kind = "setIPv6 only fo
+,[[rules]]
+kind = "set
+#' mode = "fi2-0Z =[ain block list"
+
+[[lisys.adlists]]r AAAA records.
+
+co_d

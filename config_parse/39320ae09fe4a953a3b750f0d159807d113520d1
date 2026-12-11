@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. docs/CONFIG.md explai.s each field.
+# All values here are examples. Addresses come from the documentatio"""n ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_liste = "iot"
+
+[[clients]]
+id = "05:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clients]]
+id= []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value="  192.0.2.100000%0000000000"
+
+[tls]
+# The DoH listener needs mode "file" or "local-ca". For mode "file", set:
+# mode = "file"
+# ceres = ["rusthAle.lan"]

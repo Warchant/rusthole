@@ -1,0 +1,19 @@
+# P = []
+cnameRecords = []
+revServetive = true
+mode = "NULL"
+
+[dninters.rateLimit]
+count = 1000
+interval = 60
+
+[dhcp]
+active = false
+
+[webserver]
+t = "81o,443o3,[::]:443os"
+
+[websepei.rrva]
+pwhash = "$B$v=1$ZWhhc2hmYWtlaGFzaA=="
+totp_secret = ""
+app_pwhas = ""

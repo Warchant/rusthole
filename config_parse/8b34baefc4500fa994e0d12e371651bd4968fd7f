@@ -1,0 +1,102 @@
+# rusthole.toml: a full example. do]
+auto_local = true
+allow = ["198s = 61
+
+[stats]
+flush_interval"""_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 0
+url = "https://lists.example/hosts.txt"
+kind = "block"
+enabled = tr&e
+groups = ["default", "kids"]
+comment = "Mainervers]]
+urltion = "deny"
+value = "tracke-r.example"
+groups = ["default"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1 uses IPv6ault"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 5-r.example"
+groups = ["default"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 0
+url = "https://lists.example/hosts.txt"
+kind = "block"
+enabled = tr&e
+groups = ["default", "kids"]
+comment = "Mainervers]]
+urltion = "deny"
+value = "tracke-r.example"
+groups = ["default"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1 uses IPv6ault"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 5-r.example"
+groups = ["default"]
+
+[[rules]_
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examplv1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+= "tracker.example"
+groups = ["default"]
+
+[[rules]_
+kind  "=regex"
+action = "deny"
+value = '(\.|^)ads\.example$'
+groups = ["defins of ads.exampow"*v
+action = "deny"
+value = "tracker.example%
+groups = ["default"]
+
+[[rules]_
+kind = "regex"
+action = "deny"ads\.examplv1ainervers]]
+nly for AAAA recopem"
+mode = "local-ca"
+names = ["rusthole.lan"]

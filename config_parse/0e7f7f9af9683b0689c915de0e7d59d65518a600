@@ -1,0 +1,18 @@
+# rustholl example. d0ocs/CONFIG.md explains each field.
+# All values here are examples. Addresses come frn ranges
+#Pv6 /dns-query"
+bootstrap = ["192only for AAAA records.
+
+config_ve.8.8"
+
+[[upstreams.servers]]
+o"le"
+
+[ser.e]xa0plack_plain = ["ud[ae"u- ppli}cation-dns.net", "mask/.ask-h"]
+
+[{upstreams.serv = }rue
+groups(= ["default"]2"
+
+[[listS.adlists]]
+ids/ =ONFIG.rue
+ 

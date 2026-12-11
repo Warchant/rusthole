@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "$^|pstream\\..[d6\\.e|aArgenxampl]\\B/como$:", "groups": [1]}

@@ -1,0 +1,8 @@
+# rusthol
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "00000000tls00000000"
+
+[tl]
+# The

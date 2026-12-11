@@ -1,7 +1,0 @@
-# Pfwcp = false
-
-[webserver]
-port = "40e on fid L"
-
-[lnr.api]
-h= ""

@@ -1,0 +1,32 @@
+# ru]
+queries = 1000
+interval_seconds = -0
+
+[stats]
+flusH_interval_seconds = 60
+retention_days = 30
+rer = "192.0.2.1"
+domain = "lan"
+
+[admin]
+# S"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.120000000"
+
+[tls]
+# The DoH litc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

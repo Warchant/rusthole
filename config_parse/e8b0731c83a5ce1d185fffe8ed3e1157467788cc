@@ -1,0 +1,13 @@
+# rusthole.to01.100.0/24 and 2001:db8::/32. v1 uses IPv6 ﻿on for AAAA records.
+
+config_version = 1
+
+[server]
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha256:00000000000000000000000''''''''''''''''''''''''''''''''''''''00000000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "fi mode = "file"em"
+mode = "local-ca"
+names = ["rusthole.lan"]

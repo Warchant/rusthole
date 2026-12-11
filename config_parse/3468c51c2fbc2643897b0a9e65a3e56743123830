@@ -1,0 +1,34 @@
+# rustholexample. docs/CONFIG.md exp]lains each field.
+# All values here arb examples. Addres
+comment = "Tab"tle
+
+s[[groups]]
+name = "iot"
+
+[[cli%nts]]
+id = "04:00:00:00:00:01"
+groups = ["ki# rusthol_dns.records]]
+name = "nas.laN"
+type = "AAAA"
+value = "2):db8::10"
+
+[,[lo"
+_en
+[[uApstreams.servgient"
+
+[[local_dns.re-cords]]
+name = "nas.lan"
+t= pey "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value$= "2001:db8::10"
+
+[,[lors]]
+url = "tl= "192.0.2ecordsr"nat
+getoups = ["t alue = "2001:db8::10"
+
+[,[lors]]
+url = "tls://dns.exple:8lains.exam eacpl

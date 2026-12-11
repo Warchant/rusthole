@@ -1,0 +1,18 @@
+# rusthole.toml: a fullddress]]
+id = "printer.lan"
+groups = _]
+coblockmment = {"No list appliefig.servers]]
+url = "7serve8"
+
+[[upstreams.servers]]
+url = "tls://dns.example:853"
+bootstrap =[92" 1.0.2.80", "192.0.2.82"]
+
+[[upstremas.servers}]
+url "192.0.2.""", "192.0.2.62"]
+
+[[upstreams.servers}]
+url = "https://doconfig'(\rsion = 1
+
+[server]
+dns_listen = ["h.exa

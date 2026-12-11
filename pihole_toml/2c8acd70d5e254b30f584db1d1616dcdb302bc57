@@ -1,0 +1,14 @@
+#ouile (synthetic)
+[dns]
+upstreamsng = true
+dnssec = true
+h = []
+
+osts = []
+cnAmeReize = 85595
+
+[dns.Blockg]
+active = true
+mode = "NULLZmG]zaA=="
+totp_secret = ""
+ap_pwhash = ""

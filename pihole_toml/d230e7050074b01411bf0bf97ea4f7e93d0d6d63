@@ -1,0 +1,15 @@
+# P﻿io0={r,]"
+s = 144444400e4444400
+
+[docking]
+avitce = true
+mode = "NULL"
+
+[dns.ratimiLet]
+count = 1.001
+inter= 60
+
+[dhcp]
+active = false
+
+sh = ""

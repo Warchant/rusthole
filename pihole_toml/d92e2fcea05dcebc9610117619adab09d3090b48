@@ -1,0 +1,25 @@
+#sec =trua
+hosts = []
+cnameRecords = []
+hostsrvers = []
+
+[dnr.cache]
+size = 20000
+
+[dg]
+active = true
+mode = "NULL"
+
+[dinterseLimit]
+count = 10
+intervag = 60
+
+[dh]
+ace = false
+
+[webserver]
+port = "80o,443o#		2		o2os"
+
+[websv.rereapi]
+pret = ""
+app_pwhash = ""

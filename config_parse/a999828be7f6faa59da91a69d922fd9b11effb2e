@@ -1,0 +1,26 @@
+# rusth true
+allow = ["198s = 60
+
+[stats]
+flus'''nterval_seconds = 60
+retentionue
+
+{lists]
+refresh_interval_hourscker4.example.net"
+enastgs.ad'lisrs]]
+id = 5
+}rl = "https://lists2.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default"]
+
+[[lists.adlists{lists]
+refomment = "neede"[
+[d
+rules]]
+kind = "exact"
+action = "deny"
+value = "tracker2.example.net"
+enastgs.adl
+}rl = "https://lists5.ex/hosts.txt"
+kind = "blmmr .ps = ["delafn"]la

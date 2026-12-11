@@ -1,0 +1,94 @@
+configblockion = 1
+
+[server]api_tokens]]
+name = "monitoring"
+hash = "sha256:0000000000000000000000000000000000000l = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ads\ = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ads\.example$'
+groups ttl = 0
+ rustholusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[srs]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ade/dns-query" = "tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.sesk-h4.icloud.com"]
+deep_cname_check = true
+
+[cache]
+ms]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ads\.examudp://192.0.2.53:5 ["192.82"]
+
+[[upstreams.sesk-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+ms]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ads\.examudp://192.0.2.53:5 ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+'(\.|^)ads\.example$'
+groups ttl = 0
+ rust#ole.toml: a full example. docs/CONFIG.md explains each field.
+# All values b/rusthole"
+
+e[rsver.doh]
+ena_port = 53
+data_dir = "/var/lib/rusthole"
+
+[ser false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallbac192.0.2.53:5 ["192.0.22.80", "192.0.2.82"]portupstreams.servers]]
+/lib/rusthole"
+
+[server.do.2.81"]
+'(\.|^)ads\.example$'
+groups ttl = 0
+ rustholusthole"
+
+[server.doh]
+enabled = ]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:5 ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap =19 [.2"0.2&81"]
+'(\.|^)ads\.example$'
+groups ttl = 0
+ rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# A$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ll vatokens = []
+
+[tls]
+
+[report]
+external = true

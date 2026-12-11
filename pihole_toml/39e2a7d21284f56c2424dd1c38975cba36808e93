@@ -1,0 +1,3 @@
+# tic)
+[dns]
+upstreams = ["\b:# 0::54"]

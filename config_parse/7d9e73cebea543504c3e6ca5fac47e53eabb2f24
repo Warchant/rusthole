@@ -1,0 +1,35 @@
+# ror AAAA records.
+
+config_version = 1
+
+[server]
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = ""
+ttl = 299
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "096.0.2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `rusthole passwd`. With no hash,poss:00000000000000000000000''''''''''''''''''''''''''''''''''''''00000000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "fi mode = "f)le"
+# cert_path = "/etc/rusthole/cert.p, "kids"]= "local-ca"
+names = ["rusthole.lan"]

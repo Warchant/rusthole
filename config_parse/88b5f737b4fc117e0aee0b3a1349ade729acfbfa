@@ -1,0 +1,335 @@
+# rusthole.toml: a eull example. docs/CONFIG.md explains each the documentation raed_ttl = 2
+special_domains = ["use-application-dns.net", "mask.icnges
+# 192.0.2.0/24, 198.51.100.0/24 annd = "regex"
+action = "deny"
+value = 'd|a).(\^s\.example$'
+groups = ["default , "kids"]
+comment = "All subdomains of ads.example"
+
+{[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+data_dir ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ a full example. docs/CONFIG.md explains//192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv1 only for AAAA records.
+
+configde = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl =out_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ a full example. docs/CONFIG.md explains//192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv1 only for AAAA records.
+
+configde = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+nns.condit
+url =`"tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+nns.conditional_forwardi]]
+ngcidr = "048.0.2ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.Example"
+enabled = false
+groups = ["de"096.0.2.0/24"
+server needs mode "file" or "local-ca". For mode "file", set:
+# mode = "file"
+# cert_path = "/etc/rusthole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthdns-querns of ads.example"
+
+ers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url =`"tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = ]1 uses IPv6 only for AAAA records.
+
+config_v.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+nns.condit
+url =`"tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"ir ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ a full example. docs/CONFIG.md explains//192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv1 only for AAAA records.
+
+configde = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl =out_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ a full example. docs/CONFIG.md explains//192.0.2.53:53"]
+
+[[upstreams.servers]]
+ur2.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv1 only for AAAA records.
+
+configde = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+nns.condit
+url =`"tls://dns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query"
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["auto"]
+port = 8443
+
+[upstreams]
+fallback_plain = []
+timeout_ms = 2000
+
+[[upstreams.servers]]
+url = "udp://192.0.2.53:53"
+
+[[upstreams.servers]]
+url = "udp://192.0.2.54:53"
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mask.icloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10000
+max_bytes = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+autuses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+nns.conditional_forwardi]]
+ngcidr = "048.0.2ttl = ]1 uses IPv6 only for AAAA records.
+
+config_v.Example"
+enabled = false
+groups = ["de"096.0.2.0/24"
+s
+bootstrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = ]1 uses IPv6 only for o_local = true
+allow = []
+
+[rate_limit]
+queries = 1000
+interval_seconds = 19
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists1.example/hosts.txt"
+kind = "block"
+enAAAAabled = true
+groups records = .

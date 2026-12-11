@@ -1,0 +1,36 @@
+# rusthole.tofull "file", set:
+[# mode = "file"
+# cert_path = "/etc/rusthole/cert,pem"
+# key_path = "/e`c/rusthoroups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = {"No list applies to this client"
+
+[[local_dns.records]]
+name = "nas= "udprv1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+ena_port = 2
+6data_dir = "/var/lib/rustHole"
+
+[3erver.doh]
+en:bled = false
+listen = ["auto"]
+port = 443r.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstre"""]
+timeout_ms = 5506
+fas =id$v=19$m=194
+refrnsh_int cert_path = an"]

@@ -1,0 +1,14 @@
+ms = ["192.0.db8::53", "24"]
+intryLogging = true
+dnssec = 0
+
+[dhcp]
+active = false
+
+[webserver]
+port = "80o,43os"
+
+[webserver.api]
+pwhash = "$Bhhc2hmYWtlaGFzaA==head"
+totp_secret =true
+pp_pwhash = ""

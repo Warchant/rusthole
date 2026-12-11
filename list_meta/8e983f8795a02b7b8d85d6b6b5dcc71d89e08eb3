@@ -1,7 +1,0 @@
-{
-  "version" :1,"url":"hps","etag": "\"",
- "body_hash": "002","size_bytes": 1,  "entries": {
-"valid": 10,
-   "invalid": 2,
-   "skipped":3 },
- "last_success": 8000}

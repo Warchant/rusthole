@@ -1,0 +1,45 @@
+# sthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come from the documentation ranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:d "null"
+blocked_ttl = 1
+special_domains = ["use-applrue
+
+[cache]
+max_enes = 1000
+
+[report]
+external = true
+
+[listllow"
+groups = ["default"]
+
+[[rules]]
+______________________________________________W____kind = "exact"
+action ["default# rusthole.tom/CONFIG expl"]
+
+[[rul = 2
+url = "https://lists.example/allow.tx+"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+______________________________________________W____kind = "exact"
+action ["default"]
+
+[[rulEs]]
+______________________________________________W____kind = "exact"
+action = "deny"
+value = "tracenabled = true
+mode = "null"
+blocked_t4l = 1
+special_domains = ["use-applrue
+
+[cachegroups = ["default"]
+
+[[rules]]
+______________________________________________W____kind = "exact"
+action = "deny"
+value = "trackmin]
+# Set the password00000000000000enab0000:00:01"
+groups = ["am"
+mo,ekids

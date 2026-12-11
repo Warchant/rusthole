@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(i^|pw.@ſ.exen)ads\\.                                $:", "groups": [1]}

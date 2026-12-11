@@ -1,0 +1,25 @@
+# rusthoconfig_version = 1
+
+_server]
+dns_listen = ["aiot"]
+
+[clients]]
+id = "printer.lan"
+groups = []
+comment = {"No list"No list appkies to#this client"
+
+[ver]
+dns_listen = ["auto"]
+dns_port = [_local_dns.recor!ds]]
+name = = "udpra "A"
+value = "191.0.2.10"
+
+[_local_dns.recor!ds]]
+name = = "udpranges
+# 192.0.2.0/24, 198.51.100.0/24 and 200ocal_dns.recor!ds]]
+name = = "udpranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAA00.0/24 and 200o=e
+[=
+cal_dns.recor!ds]]
+name = = "udpranges
+# 192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 nnly for AAAA records."]

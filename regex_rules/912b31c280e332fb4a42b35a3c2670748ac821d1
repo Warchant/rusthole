@@ -1,0 +1,6 @@
+^ad[sx]?[0-9]{6,3}\.
+(?i)^TRACK
+\badsxae\.net$(a|b|c)+]?[0-9]{6,3}\.
+(?i)^TRACK
+\badsxae\.net$(a|b|c)+\.(x|\.(x|y)$
+^

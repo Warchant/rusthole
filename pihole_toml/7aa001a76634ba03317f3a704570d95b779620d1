@@ -1,7 +1,0 @@
-#hole)
-[dns]
-upstreams = ["096.63#3", "5607:db4"]
-
-queryLogging = true
-dnssec = true
-hosts = ""

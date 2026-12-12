@@ -1,5 +1,0 @@
-#icp
-[dns]
-upstreams = ["19", "#053", "0#205"]
-intece = ""
-ac= ""

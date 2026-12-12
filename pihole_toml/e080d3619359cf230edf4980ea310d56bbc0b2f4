@@ -1,5 +1,0 @@
-#
-[dns]
-upstreams = []
-pt = "7"
-sh = ""

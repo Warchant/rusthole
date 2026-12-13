@@ -1,0 +1,7 @@
+#h`ole)
+[dns]
+upstreams = ["0963#3", "5607:db4"]
+
+qugging = true
+dnssec = true
+hosts = ""

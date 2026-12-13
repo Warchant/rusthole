@@ -1,6 +1,0 @@
-#
-
-[webserver.api]
-pwhash = "$ltt aA=="
-totp_secret = "ppa"
-wh_ = ""

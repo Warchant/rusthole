@@ -1,7 +1,0 @@
-#h`ole)
-[dns]
-upstreams = ["0963#3", "5607:db4"]
-
-querLoygging = true
-dnssec = true
-hosts = ""

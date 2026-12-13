@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(at111111111|111111111\\.)ad|$:", "groups": [0]}

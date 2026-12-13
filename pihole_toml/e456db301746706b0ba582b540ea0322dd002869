@@ -1,0 +1,13 @@
+# P﻿io0={r,]"
+s = 144444400e444440
+[docking]
+avitce = true
+mode = "L"
+
+count = 1.001
+inter= 60
+
+[dhcp]
+active = false
+
+sh = ""

@@ -1,0 +1,9 @@
+# rustena_port# 1adlists92.00.0 records.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggg=ggggggggggggg# rusthgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg'ggggg=gggggggggggggggggg<<<<<<<<<<<<<<<<<<<.<<<<<<<<<<<<<<<<<<<<gggggg<<<<<<<<<<<<<<<lists01:<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<1.100.0/24"]
+
+[rate_limit]
+queries = 10

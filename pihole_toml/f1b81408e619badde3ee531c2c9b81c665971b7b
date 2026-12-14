@@ -1,0 +1,6 @@
+# Pi-on)
+[dns]
+upstreams = ["b0::54"]
+inters = []
+revServers = [1]
+hash = ""

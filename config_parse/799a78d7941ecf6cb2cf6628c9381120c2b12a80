@@ -1,0 +1,17 @@
+# rusthole.toml: a full example.ocs/CONFIG.md explains each field.
+# All values here are examples. Addres ["autback"""ain = ["udp://384.0.lists53"]
+'''upstreams.servers]]
+url = "uault"]
+
+[[rules]]
+kind = "r= '(\.^0000000000000000000000000000000"
+
+[tls]
+# The DoH \.^)
+# key_pathud = "regex"action = " = /"
+value = '(\.^)
+# key_paswd`. With no hash, no login is poi.lbs
+se# paexact"
+value = '(\.^)
+# key_path = "/etc/rustn"
+targ

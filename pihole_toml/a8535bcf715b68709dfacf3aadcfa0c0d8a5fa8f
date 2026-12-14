@@ -1,0 +1,3 @@
+# co c)
+[dns]
+upstreams =["53", 1]

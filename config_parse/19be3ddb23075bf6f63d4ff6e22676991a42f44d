@@ -1,0 +1,28 @@
+82"]
+
+[[ups.example/dns-query"
+bootstrap = ["192.
+[[upstreams.servers]]
+url = "8.8""".8.8"
+
+[[upstreams.s
+groups = []
+comment = {"No list applies to this client = "nas.lan"
+type = "AAAA"
+v"nas.lan"
+ttl # r1"]
+""""""""" s.conditional_forwar?ding]]
+cidr = "981.0.2.0/24"
+server = "1ile",]
+# The DoH lhstener ne "2001:db8::10"
+
+[[local_dns.cnaees]]
+name = "media.la"n
+target = "na00
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0ds  =-5766666666666.2.0/24"
+server = "1ile6",]
+# The DoH lhstener needs moditoring"
+hash = "sha511ile",]
+# Th6e DoH lhstener n6e#

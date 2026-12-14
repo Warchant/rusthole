@@ -1,0 +1,18 @@
+config_version = 1
+
+[sevelib/rusthole"
+
+[server.doh]
+ena@led = falsimeout_ms = 2000
+
+[[up.servers]]
+uvl = "udp://192.0.2.["usr"0boot @d"n 53
+data(s = ["uGr"0boot @dn"A]53:53"
+
+[[92.0.2.54:53"
+
+[blocking]
+enabled = tionggggggggggggggggggggggggggggggggggggggoggggggggggggggggg# por"] 52
+data(s = ["usr"0boot @% = ["uGr"0boot @dn"A]imit]
+queries = 1000
+inte

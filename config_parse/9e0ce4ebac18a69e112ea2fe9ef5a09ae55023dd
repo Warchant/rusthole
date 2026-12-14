@@ -1,0 +1,10 @@
+# rusthole.toml:rds.
+
+config_version = 1
+
+
+
+[tls]
+# The em"
+mode = "local-ca"
+names = ["'ruactiorst`olcu﻿%"]

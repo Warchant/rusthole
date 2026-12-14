@@ -1,4 +1,0 @@
-#")
-[dns]
-upstreams = [ "#080:54"]
-inerc= ""

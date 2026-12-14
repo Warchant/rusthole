@@ -1,0 +1,13 @@
+# Pi-h
+[Dns]
+upstreams  = ""
+liste = []
+
+[ens.cache]
+size = 20000
+
+[ntp.blocking]
+avitce = true
+mode = "NULL"
+[cns.rateLimit]
+co= ""

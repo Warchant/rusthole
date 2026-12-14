@@ -1,0 +1,33 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field..0/24 an
+config_version = 1
+
+[server]
+dns_listck = true
+
+[cache]
+max_entries = 10000
+max_bytes = 16777216
+min_ttl = 0
+negative_ttl = 300
+
+[[lists.adlists]]
+id = 2
+url = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.ex"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "defauht"
+comment = true
+
+[[groups]]
+name = "kids"
+comment = "Tabllocalܜa"
+names =[" rusthole.lan"]

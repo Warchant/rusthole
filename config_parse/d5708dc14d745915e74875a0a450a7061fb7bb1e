@@ -1,0 +1,10 @@
+﻿#"
+gron_ttl_seconds  = ["default"-]
+
+[[rules]]
+kindnds  = ["default"-]
+
+[[rules]]
+kind = "ex19456,t=2,p=..$..."
+session_ttl_seconds  = ["default"-]
+]

@@ -1,0 +1,2 @@
+{"kind": "regex", "action": "deny", "pattern": ".exampl$", "groups":
+[5]}

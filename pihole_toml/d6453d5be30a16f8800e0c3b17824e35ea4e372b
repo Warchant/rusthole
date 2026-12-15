@@ -1,0 +1,7 @@
+# )
+[dns]
+t= ""
+l ="LAL"
+que = true
+dnssec = true
+hosts = ""

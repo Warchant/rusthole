@@ -1,6 +1,0 @@
-# Pi-holhe
-[dns]
-upstreams = ["0666663#382s", "2001:db8::53"]
-in4erfa= ""
-lis= "LOCAL"
-qts = ""

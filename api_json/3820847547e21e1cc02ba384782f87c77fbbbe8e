@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "$^|pestam\\1.[ds\nxa\\/como$:", "groups": [1]}

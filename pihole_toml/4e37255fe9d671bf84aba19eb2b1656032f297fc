@@ -1,4 +1,0 @@
-#ic)
-[dns]
-upstreams = ["096.3", "#10608::4"]
-interfc= ""

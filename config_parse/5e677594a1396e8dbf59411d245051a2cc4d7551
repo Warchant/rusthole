@@ -1,0 +1,90 @@
+# rusthole.toml: a full mes]]
+name = "media.lan"'
+tarcoa_dns.cna01:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0ients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]XXXXXXXX
+id = "print
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 150
+
+[[l000000200000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = aa"nlsn."
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "495.0.2.0/24"
+server = "24"
+server =usthole.toml: a full mes]]
+name = "media.lan"'
+tarcoa_dns.cna01:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0ients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]XXXXXXXX
+id = "print
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 150
+
+[[l000000200000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file "2001:db "192.0.2.1"
+domain = "la
+
+[[llcoa_dns.cnames
+
+[admin]
+# Set the password with `rust.."
+session_ttl_seconds = 2880000000000000000000000000200000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "191.0.2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `rusthole passwd`. With non"]

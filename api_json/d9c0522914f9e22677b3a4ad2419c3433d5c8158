@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(^LFDLLLLLLLL|\\.)(jj192m:^/.)ad;\\>\\/com$:", "groups": [2]}

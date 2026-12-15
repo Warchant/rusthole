@@ -1,0 +1,11 @@
+# Pi-hole configue (synthetic)
+[d.s]
+upstreams = ["384.0.2.5::53", "2001:db8::8::53", "20", "3", "2008::54"]
+interfe = ""
+listeningMode =  []
+resl = []
+
+[dns.cache]
+size =44444444444442222200
+mode ="$BALLOON-SHAZXZmFrZ"
+app_pwhash = ""

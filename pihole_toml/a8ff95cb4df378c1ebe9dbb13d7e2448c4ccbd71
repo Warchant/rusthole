@@ -1,8 +1,0 @@
-# Pi-hLL"
-
-[dns.rateLimit]
-
-interval = 59
-
-[dhcp]
-_ = ""

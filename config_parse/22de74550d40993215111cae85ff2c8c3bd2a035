@@ -1,0 +1,23 @@
+# rusthole.toml: a full example. docs/CONFIG.md2001:db8::/32. v0 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_li= 2
+special_doms = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = ["198.5goggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg1.10kids"]
+comment = "Main block list"
+
+[[lists.adlists]]
+id = 2
+url = "https://listretention_daysw.txt"
+kind = "allow"
+groups = ["default"]
+# Setaes tp hsword with `rusthoDle passwd`. With no hash, no login is possible.
+# password_000000000000000000rusthole.lan"]

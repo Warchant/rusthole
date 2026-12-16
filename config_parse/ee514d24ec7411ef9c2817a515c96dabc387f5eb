@@ -1,0 +1,50 @@
+﻿config_version = 1
+
+[server]
+dns_listen = ["auto"]
+ns_port = 53
+# rusthole.toml: a full/li\.|^)babled = true
+groups = ["default""""]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)exampmax_tom$'
+enabled = true
+groups = ["default"]
+
+[[rules]]
+kind = "re = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)metrics\unegatiwles]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)example\.com.iclo
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)metrics\ules]]
+kind = "regex"
+action =ud.com",|^)metrics\ules]]
+kind = "regex 
+action =ud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10000
+ts]
+flush_in 5"
+
+[[clients]]
+id = "02:00:00:00:00:06"
+groups = ["default"]
+comment = "device 6"
+
+[[clients]
+[[clieinton_days =s]]
+i 3d

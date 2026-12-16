@@ -1,0 +1,11 @@
+# Pi-thetic)
+[dns]
+upstreams = ""
+lingMovers = []
+
+[dns.cache]
+size = 14444444444#LL"
+
+[dnstEswebs.api]
+pwhash = "$OON-Sv="
+app_pwhash = ""

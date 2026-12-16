@@ -1,0 +1,8 @@
+# Pi-h
+
+[dns.blocking]
+avi = true
+mode = "80o,[::]:442os"
+
+[i]
+pwhash = "$BALLOON"

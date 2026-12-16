@@ -1,0 +1,11 @@
+#dlush_i = true
+
+[lis]
+erstfresh_interval_hours = 24
+
+[[lists.adlists]]
+i= "https://listk list"
+
+[[liists.adlists]]
+iame = "nas.e/cert.pem"
+# k["rusthole.lan"]

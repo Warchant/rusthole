@@ -1,0 +1,31 @@
+# rusthole.toml: a full example. docs/CONFIG.md d 2001:db2. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_pomment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dnsnctod.iional_forwarding]]
+cidr = ""
+
+[tls]
+# The DoH listener needs mode "file" or = "file"
+# c= "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

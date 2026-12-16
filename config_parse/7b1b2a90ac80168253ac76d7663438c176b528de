@@ -1,0 +1,16 @@
+# rusthole.toml: a full example.ocs/CONFIG.md
+'''upstreams.servers]]
+url = "uault"]
+
+[[rules]]
+kind = "r= '(\.^0000000000000000000000000000000"
+
+[tls]
+# The DoH \.^)
+# key_pathud = "regex"action = " = /"
+value = '(\.^)
+# key_paswd`. With no hash, no login is poi.lbs
+se#5 paexact"
+value = '(\.^)
+# key_path = "/etc/rustn"
+targ

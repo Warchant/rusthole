@@ -1,5 +1,0 @@
-#ble 
-[dns]
-upstreams = [""]
-interface = ""
-# yntds 

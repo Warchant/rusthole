@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(^\\|.a)d\\?.ex?as\\?.ex?amplm$:", "groups": [0]}

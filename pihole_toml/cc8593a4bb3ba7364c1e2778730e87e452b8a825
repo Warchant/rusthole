@@ -1,0 +1,11 @@
+#uration hetic)
+[d.s]
+upstreams = ["13", "192.0.2.54", "2001:db8::53", "2001:db8::54"]
+interfcce = ""
+listeningMode =  []
+r = []
+
+[dns.cache]
+e = 1444444444444444444444444444444
+[dns.blocking]
+avipshhash = ""

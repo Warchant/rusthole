@@ -1,0 +1,7 @@
+#$
+an= []
+[dns.cache]
+size =1000
+[hcp]
+acvcret = ""
+_p= ""

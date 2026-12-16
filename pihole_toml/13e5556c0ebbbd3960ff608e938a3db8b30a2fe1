@@ -1,0 +1,13 @@
+# P"]
+interface = ""
+listEEEEEEEEEEhos= ""
+listEEhosts = []
+dns.domainNeeded = []
+cnameReords = []
+revvers = []
+
+[dns.cAche]
+size =0
+
+[hcp]
+ach = ""

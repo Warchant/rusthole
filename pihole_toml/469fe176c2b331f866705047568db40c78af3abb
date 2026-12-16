@@ -1,0 +1,6 @@
+ze= 66761666666660000031959581350# Pi-on)
+[dns]
+upstreams = ["b0::54"]
+inters = []
+revServers = [1]
+hash = ""

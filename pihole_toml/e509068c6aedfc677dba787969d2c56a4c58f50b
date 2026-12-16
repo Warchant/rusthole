@@ -1,0 +1,4 @@
+#ble 
+[dns]
+upstreams = [""]
+interface = "" 

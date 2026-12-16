@@ -1,0 +1,11 @@
+[dns.rateLimit]
+count = 1
+interval = 60
+
+[dhcp]
+active = false
+
+[webserver]
+por.bl = "A=="
+tt = ""
+a_pwhash = ""

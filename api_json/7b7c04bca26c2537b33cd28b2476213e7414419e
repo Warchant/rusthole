@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "A(^|p]stre'msn)^ds\\.e|arod:", "groups": [2]}

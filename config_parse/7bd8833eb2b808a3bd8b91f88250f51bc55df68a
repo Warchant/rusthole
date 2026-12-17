@@ -1,0 +1,42 @@
+# rusthole.toml:come from the documentation ranges
+# 19201:db8,::/32. v1 sues IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_pord = "192.0.2.128to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "1000:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+ct = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabledame = "nas.lan"
+type = "A"
+value = "19.22.0.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 3

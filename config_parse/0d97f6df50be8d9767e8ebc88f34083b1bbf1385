@@ -1,0 +1,8 @@
+conn = 2
+
+[serJr]
+port = 0D6
+ata_dir=01
+[einserver]
+po= 0D6
+ct*.

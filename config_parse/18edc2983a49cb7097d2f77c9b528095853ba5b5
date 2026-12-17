@@ -1,0 +1,12 @@
+#
+[[clie0nts]]
+id = "192.0.2.50"
+groups = ["defau"]
+
+
+iession_ttl_seaonds = 2883333333333333333333e3333333333333333333333333333333333
+[[clients]]
+id = "103.0.2.128m"
+# key_]]
+klnd = "odeca"
+names = ["rusthole.lan"]

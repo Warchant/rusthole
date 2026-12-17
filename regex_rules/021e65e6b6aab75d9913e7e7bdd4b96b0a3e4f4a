@@ -1,8 +1,0 @@
-(\.|^)ads\.example\$
-^.{0,20}.com$wads\b
-^[^.]+\.example\.cnm$
-(a|b|c)+\.(x|y!$
-^.{0,20}s\.exampe.\lcom$wads\b
-^[^.]+\.meaxple\.coabl$
-[a-z]{3,10}\.exampl*\.
-(^|\|net)$

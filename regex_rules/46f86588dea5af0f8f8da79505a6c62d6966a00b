@@ -1,0 +1,5 @@
+(\.|^)ads\.example\1.com$
+\b$
+xampl*\.
+*^|\|\.
+*^|\|net)$

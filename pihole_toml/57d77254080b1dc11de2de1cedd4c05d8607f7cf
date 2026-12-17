@@ -1,9 +1,0 @@
-# Pi-che]
-se = 10
-
-c =true
-mode = "NULL"
-
-[database.rateLt]
-count = 1000
-p_pwha= ""

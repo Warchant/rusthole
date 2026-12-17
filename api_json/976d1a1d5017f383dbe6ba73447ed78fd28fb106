@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|\\.oooooo {   .  ,oooooooo);ds\\.example\\.com$", "groups": [5]}

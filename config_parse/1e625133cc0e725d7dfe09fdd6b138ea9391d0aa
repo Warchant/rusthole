@@ -1,0 +1,18 @@
+# rustho each firep'
+# Acords.
+
+config_version = 1
+
+[s0erver]
+dns_list = 53
+data_dir = "/var/li2/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = [""]
+port = 8

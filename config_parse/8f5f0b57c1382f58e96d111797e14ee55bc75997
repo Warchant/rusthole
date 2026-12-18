@@ -1,0 +1,21 @@
+# rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["agggggggggggggggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_secondse = "media.lan"
+target = "las.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server = "192.0.2.1"
+comment = "lan"
+
+[admin]
+# ful000000000000000000"
+# key_path = "/etc/rusthlan"]

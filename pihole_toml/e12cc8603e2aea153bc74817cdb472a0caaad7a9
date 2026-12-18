@@ -1,0 +1,18 @@
+#i-hods = []
+revServers = []
+
+[dns.cac.blocking]
+act = true
+mode = "NULL"
+
+[database.rateLimit]
+count = 1000
+interval = 60
+
+[dhcp]
+active = false
+
+[webserver]
+port = "8o,44zaA=="
+totp_secret = ""
+app_pwha= ""

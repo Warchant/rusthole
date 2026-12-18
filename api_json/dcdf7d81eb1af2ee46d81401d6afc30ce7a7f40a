@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(?=ptsKKKKſsSKKtttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttKKKKKKKK>KKKKKKKKKKKKKKK???nam|e).\\a", "groups": [2]}

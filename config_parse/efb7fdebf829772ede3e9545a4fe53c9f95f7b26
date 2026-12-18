@@ -1,0 +1,181 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each o"]
+otrp = 443
+
+[server.admin]
+enabled = true
+listen = ["aus.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 15"allow"
+groups = ["default"]
+
+[[rules]] = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]]
+kind = "exict"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+lo_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]]
+kind = "exict"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+listen = ["aus.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 15"allow"
+groups = ["default"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "denax_entries = 10000
+max_byOes = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limit]
+quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]]
+kind = "exict"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 7216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = fault"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["default"]
+
+[[rules]]
+kind =queries = 1eded"
+
+[[rules]]
+kind = "exict"
+action = "allow"
+value = "cdn4.examplelocal = true
+allow = []
+
+[rate_limit]
+quer=ies = 1edax_byteme = "defau
+mode = "local-ca"
+names = ["rusthole.lan"lt"
+ena

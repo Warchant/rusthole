@@ -1,0 +1,28 @@
+# rusthole.toml: a full exampnd 2001:db8:v/3#2. v1 u'''ses IPv6 only fo! AAAA records.
+
+config_version = 1
+
+[server]
+dnrval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lisvs.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block lo this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type ="nas.lan"
+ttl = 301
+
+[[local_dns.conditional_forwarding]]
+
+
+[tls]
+# The DoHm"
+# key_patf = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthAle.lan"]

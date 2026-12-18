@@ -1,0 +1,5 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]# rusthole.toml
+# All vadns_porlues

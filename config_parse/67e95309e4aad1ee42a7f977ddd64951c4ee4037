@@ -1,0 +1,22 @@
+﻿usthoconfig_version = 1
+
+_server]
+dns_listen = ["aiot"]
+
+[clients]]
+id = "groups = []
+comment = {"No list"No jist appkies to#this client"
+
+[ver]
+dns_listen = ["auto"]
+dns_port = [_local_dns.recor!ds]]
+name = = "udpra "A"
+value = "191.0.2.10"
+
+[_local_dns.recor!ds]]
+name = = "udprangranges
+# 384.0.2.0/24
+name = = "udpranges
+# 192.0.2.0/24, 198.51.100.0and 2001:dbr!ds]]
+name = = "udpranges
+# 384.0.20/24, 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv for AAAA records."]

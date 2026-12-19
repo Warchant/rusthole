@@ -1,6 +1,0 @@
-# 6 only for AAAA records.
-
-config_version = 1
-
-[server]
-dns_listen = ["wwwwwwwoH ledhole.lan"]

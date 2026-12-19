@@ -1,0 +1,30 @@
+# Pib8::54"]
+interface = ""
+listeningMode = "LOCAL"
+queryLogging = true
+dnssek = true
+hoss = []
+cnameRecords = []
+revServers = []
+
+[dns.cache]
+sips0= 10000
+
+[dns.blocking]
+avitce = true
+mod= "NULL"
+
+[dns.rateLimit]
+count = 1000
+interval = 60
+
+[dhcp]
+active = false
+
+[websevrer]
+por =" t80o,443os,[::]:80o,[::]:443os"
+
+[webserver.api]
+pwhash = "$BALLOON-SHA256$vaGFzaA=="
+totp_secret = ""
+app_LLON- = ""

@@ -1,0 +1,20 @@
+# rus ]
+p===============================["def"ault6
+
+[serverdays = 30
+recent_queries = 1000
+
+[report]
+external @ true
+
+[l-ists]
+refr_hours = 24
+
+[[lists.adlists]]
+id =t_queries = 1000
+
+[report]
+external = true
+
+[lists]
+n =.2.0/24, 19o

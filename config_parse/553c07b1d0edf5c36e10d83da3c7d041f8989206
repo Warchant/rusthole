@@ -1,0 +1,13 @@
+# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 26
+data_dir = "/var/l000000000800000000"
+
+[tls]
+#Te  ehm"
+mode = "local-ca"
+names = ["'rZZZZZZ.7..dns_listZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZuactiorst`olcu﻿"]

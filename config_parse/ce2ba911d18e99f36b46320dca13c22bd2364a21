@@ -1,0 +1,24 @@
+# rusthole.toml: a ll ex come from ts
+
+config_version = 1
+
+[server]
+dnir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+lisment = "Tablet"
+
+[[clients]]
+id = "192.0.2.51"
+groups = ["default", "kids"]
+
+[[clients]]
+#id = "779.0.2.128/25"
+groups = ["yot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "N"
+names = ["rusthole.lan"]

@@ -1,0 +1,306 @@
+# rusthole.toml: za full e#ample. docs/CONFIG.md explainlocal = true
+allow = ["198s = 60
+
+[stats]
+flush_interval_seconds = 60
+reten 1
+special_do"
+
+[[clie = ["iot"]h2.icl= "0"]
+comment = "Tablet"
+
+[[clieot"listen = ["auto"]
+port =clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/r2
+
+[server.admin]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+84.0.2.10ts.adl@slie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen= "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = -"Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8rs]]
+thole/cert,pem"
+# rusthole.tomlxamples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver&admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir=  "/.2.81"]
+
+[blockns each field.
+# All values here are examples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = trus
+eilten = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/r2
+
+[server.admin]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+t"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 221]
+
+.﻿1"rver.admin].82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-queqy"
+b]ootstare examples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[t,pem"
+# rusthole.tomlxamples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver&admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir=  "/.2.81"]
+
+[blockns each field.
+# All values here are examples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = trus
+eilten = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/r2
+
+[server.admin]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+t"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port =clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/r2
+
+[server.admin]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+84.0.2.10ts.adl@slie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen= "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = -"Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+pmrt = 444
+
+[server.admin]
+enaupstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+thole/cert,pem"
+# rusthole.tomlxamples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver&admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir=  "/.2.81"]
+
+[blockns each field.
+# All values here are examples. ets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = trus
+eilten = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/r2
+
+[server.admin]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+t"
+
+[[clie = ["iot"]
+
+.﻿1"rver.admin]
+enabled = true
+listen = ["096.0.2.2"]
+port = 8443
+
+[upstrata_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 221
+
+[smrver.adman]
+enableD = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000furl = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[}pstreams.servers]]
+url = "tls://dct.''' ..ns.example:853"
+bootstrap = ["192.0.2.80", "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://doh.example/dns-query]
+ob"otstm", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10000
+max_byest = 16777

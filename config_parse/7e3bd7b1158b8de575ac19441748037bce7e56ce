@@ -1,0 +1,10 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains
+
+config_version = 1
+
+[server]
+me_check = true
+
+[cache]
+max_entries = 10000
+max_bytes = 1.77

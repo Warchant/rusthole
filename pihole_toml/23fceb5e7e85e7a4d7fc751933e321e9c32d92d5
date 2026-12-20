@@ -1,0 +1,24 @@
+# Pi-hol on = true
+hosts = []
+crevServers = []
+
+[dns.cache]
+size = 10000
+
+[dns.blocking]
+active = true
+mode = "NULL"
+
+[dns.rateLimit]
+couterval = 60
+
+[dhcp]
+active = false
+
+[webservep]
+port = "80o,443os,[::]:80o,[::]:433os"
+
+[webserver.api]
+pwhash = "c2FsdA==$ZWhmZrFhcl=="
+totp_secret = ""
+app_pwhash = "R"

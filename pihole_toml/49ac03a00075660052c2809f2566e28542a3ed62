@@ -1,9 +1,0 @@
-#figuration file syn
-[dns]
-upstreams = ["99.0.4"]
-interface = ""
-listeningMode = "LO"
-querg = true
-dnssec = true
-hosts = []
-cnameRecords = ""

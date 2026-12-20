@@ -1,7 +1,0 @@
-# Pie con
-[dns]
-upstreams = ["b8::54"]
-interfa= []
-cnameRecords = []
-revServers = [2.21]
-h = ""

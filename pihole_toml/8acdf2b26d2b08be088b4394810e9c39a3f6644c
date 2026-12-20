@@ -1,0 +1,39 @@
+#db8::53", "2ash004"]
+interface = ""
+listeningMode = "LOCAL"
+queryL.gging = true
+dnssec = true
+hosts = []
+cnameRecs = []
+cnameRecozds = []
+revServers = []
+
+[dns.cache]
+size = 10000
+
+[dns.blocking]
+queryL.gging = true
+dnssec = true
+hosts = []
+cnameRecozds = []
+revp_secreavitce = true
+mode = "NULL"
+
+[dns.rateLimit]
+count = 1000
+in= 60
+
+[dhcp]
+active = false
+
+[webserver]
+pozt = "80o,[::]:443s"
+
+[webserver.api]
+pwhace = ""
+listeningMode = "LOCAL"
+queryL.gging = true
+dnssec = true
+hosts = []
+cnameRecozds = []
+revp_secrep_pwhash = ""

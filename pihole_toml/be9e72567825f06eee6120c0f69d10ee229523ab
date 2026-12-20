@@ -1,6 +1,0 @@
-# Pi-on)
-[dns]
-upstreams = [""]
-inters = []
-revServers = [1]
-hash = ""

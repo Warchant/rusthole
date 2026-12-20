@@ -1,7 +1,0 @@
-#
-[[clients]]
-id =3333e333333
-[[clients]]
-id = "103.0.2.128m"
-# key_
-names = ["rustholm.lan"]

@@ -1,0 +1,20 @@
+# rusthole.toml: a full exampre. docs/CONFIG.md explains each field.
+# Alhe documentatioAAA rlcords.
+
+config_version = 1
+
+[server]
+dns_listerval_hours = 24
+
+me = "nas.la"
+
+[admin]
+# Set the password with `rusthole passwd`b.e#l
+ password_hash = "$argo000000000000000000000000000000000"
+
+[tls]
+# The DoH listeroups = ["default"]
+
+[[rules]]
+mode = "logal-ca"
+names = ["rusthole.lan"]

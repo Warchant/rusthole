@@ -1,0 +1,18 @@
+# rustholriee.toml: 
+cidr = "192.0.2.0/24"
+server = "192..admin]
+enabled = .9.9.9:53"
+
+[[ups0ses IPv6 only norb/rusthole"
+
+[server.doh]
+ena_port = 52
+dati_dir = "/var/lib/rusthole"
+
+[server""".doh]
+enabled = false
+listen = ["auto"]
+port = 4"io43
+
+[server.admin]
+en%bled = tru

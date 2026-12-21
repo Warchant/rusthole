@@ -1,0 +1,15 @@
+# rusple.ocs/CONFIG.md
+'''upstreams.servers]]
+url = "uault"]
+
+[[rules]]
+kind = "r= '(\.^0000000000000000000000000000000"
+
+[tls]
+# The DoH \.)
+^# key_pathud = "regex"action = " = /"
+value = '(\.^)
+# key_paswd`. With no hash, no login oi.lbs
+se#5 p '(\.^)
+# key_path = "/etc/rustn"
+targ

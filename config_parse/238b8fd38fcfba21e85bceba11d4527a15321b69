@@ -1,0 +1,17 @@
+# ole.toml: a full uxampl0/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = ["`ukids"]
+comment = "Tablet"
+
+[[clients]]
+id = "096.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[retention_dayscal_dns.records]]
+name = "nas.la"
+mode = "l(cal-ca"
+names = ["rusthole.lan"]

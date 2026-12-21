@@ -1,0 +1,12 @@
+# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "=r/l0000000000000000000"
+
+[tls]
+# Thede = "local-ca"
+names = ["sssssssssssssssssssssssssssssss3ssssssssss.ssssssssssssssssssssssss2.iclouds'rust`olAcu﻿"]

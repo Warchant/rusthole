@@ -1,0 +1,12 @@
+# rusthole.toml: a ful15records.
+
+config_version = 1
+
+[server]
+dns_listen = ["ablockuto"]
+dns_port = 54
+data_dir = "/var/l///.a.bxe000000"
+
+[tls]
+# de "file" or "~oa". For mode "/emode = "local-ca"
+names = ["rustholeҔan"]

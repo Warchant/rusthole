@@ -1,0 +1,34 @@
+# rusthole.tomlmple. docs/Tablets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:00:00:00port01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clnts]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer9456,t=2,p=1$...$..."
+session_ttl_seconds = 288333333333333333333333333333333333333333333333333333333333333333333333333333333333333333300
+
+[[admin.api_tokens]]
+name = "monitorusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

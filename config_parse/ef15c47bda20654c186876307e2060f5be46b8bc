@@ -1,0 +1,29 @@
+# rustes IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_pomment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.cache0"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 172
+
+[[local_dnsnctod.iional_forwarding]]
+cidr = ""
+
+[tls]
+# The H listener n= "local-ca"
+names = ["rusthole.lan"]

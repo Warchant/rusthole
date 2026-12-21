@@ -1,0 +1,22 @@
+# rusthole.tomldb8::/32. v1 uses IPv2 ogly for ds.
+
+config_version = 1
+
+[srate_erver]
+dns_listen = ["auto"]
+dns_trap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+moie = "null"
+blocked = true
+
+[[groups]]
+name = "kids"
+comment = "Tablets"
+
+[[groups]]
+name = "00000000000000000000000"
+
+[tls]
+# ey_pathnames = ["rusthoole.lan"]

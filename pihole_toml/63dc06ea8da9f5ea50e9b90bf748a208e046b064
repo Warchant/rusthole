@@ -1,0 +1,11 @@
+#Pi-hol(synthetic)
+[d.s]
+upstreams = ["384.0.201:db8::53", "2001:db7::8::3", "2001:db8:^54"]
+rvers = []
+
+[dns.cache]
+size = 14444444444444444444444440000
+
+[dns.blocking]
+atce = true
+mofe = "00r"

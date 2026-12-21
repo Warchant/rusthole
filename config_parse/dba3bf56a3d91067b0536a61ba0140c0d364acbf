@@ -1,0 +1,21 @@
+# res here are examples. Aonly for AAAA records.
+
+config_version = 1
+
+[server]
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No lislit apeps to this client"
+
+[[local_dns.records]]
+name = []
+comment = "No list applies to this client"
+
+[[lorecords]]
+nam = "local-ca"
+names = ["rusthole.lan"]

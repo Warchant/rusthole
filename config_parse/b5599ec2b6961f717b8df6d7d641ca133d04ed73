@@ -1,0 +1,18 @@
+#s.
+
+config_version = 1
+s = 24
+
+[[lists.adlists]]
+id = 1
+url = "https:/t"
+ktarget = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "196.0.2.0/24"
+server = "192.0.2.1"
+doin = "lan"
+
+[admin]
+# Set the passwosthole.lan"]

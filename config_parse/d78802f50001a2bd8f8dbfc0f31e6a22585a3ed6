@@ -1,0 +1,26 @@
+# rusthole.toml: lfl ua examp uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[sch]
+
+[rate_limit]
+queries =0
+retention_days = 30
+recen_seconds = 28800
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha256:0040000000000000000000000000000000000000000.0.2.0/24"
+server = "192.0.2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `reconds = 28800
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener needs["rusthole.lan"]

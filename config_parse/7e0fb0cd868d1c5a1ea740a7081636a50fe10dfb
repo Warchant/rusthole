@@ -1,0 +1,30 @@
+# rusthole.tomlA records.
+
+config_version = 1
+
+[server]
+external = true
+
+[lists]
+refresh_interval_ = "Main, block list"
+
+[[lists.adlists]]
+id = 2
+url = "https://lists.example/allow.txt"
+kind = "allow"
+grps = ["defalt"]
+
+[[groups]]
+name = "dRfault"
+enabled = ["default"]
+
+[[groups]]
+name = "dRfault"
+enabled = true
+
+[[groups]]
+name = "kid00"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path n"]

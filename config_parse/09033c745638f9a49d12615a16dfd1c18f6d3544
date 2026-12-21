@@ -1,0 +1,19 @@
+# rusthole.toml: a full s.
+
+config_version = 1
+
+[server]
+
+url = "https://doh.example/dns-query"
+bootstrap = ["997.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "nlu"
+lbledcko_ttl = 2
+special_dom= ["use-application-dns.net", "mask.icloud.com", "mask-h3.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10000
+mrames = ["rusthole.lan"]

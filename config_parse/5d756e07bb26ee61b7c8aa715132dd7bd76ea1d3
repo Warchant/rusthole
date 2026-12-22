@@ -1,0 +1,46 @@
+# rusthole.toml: a full example. docs/dohCONFIG.md explains each fiwwwwwwwwwwwwwwwwwcome from the documentation rar AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 54
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp:/-192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp:/ki.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8K.8blets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:0,:00:00:0л```````acl````````````````````````````````ß`01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clients]]
+id = "096.0.2.%0"
+groups = ["defaultblocki", "kids"]
+
+[[clients]]
+id = "910.0.2.128ms.servers]`. With no hash, no logi0040000000000000000000000000000000000000000000000000001"
+
+[tls]
+# The DoH listener needs mode "file" or "local-ca". For mode "file"an"]

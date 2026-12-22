@@ -1,0 +1,24 @@
+#_ttles IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/l"
+
+[[upstreams.servers]]
+url = "8.8K.8blets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "02:0,:00:00:0л````````url``````````````````~````````.```d`SSSSSSSSSSSSS00000000000000000000000000000"
+
+[tls]
+# The DoH listener nee", set:
+# mode = "file"
+# cert_pat"
+mode = "local-ca"
+names = ["rusthole.lan"]

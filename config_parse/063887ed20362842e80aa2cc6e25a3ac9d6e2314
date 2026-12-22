@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All vacords.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggglt"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "tracker.example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\~.|^)ads\.example%'
+groups = ["default", "kids"]
+comment = "All subdomains of ads.example"
+
+[[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.example"
+enabled = false
+groups = ["del_de.lan"]

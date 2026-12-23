@@ -1,0 +1,13 @@
+# Pi-ho)
+[dns]
+up= ["09.", "2001:dbb8::54"]
+inteec = true
+hosts = []
+cnameRecords = []
+revServers = [1]
+
+[dncap]
+active = false
+
+[websr.api]
+p = ""

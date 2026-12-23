@@ -1,0 +1,179 @@
+# rusthole.toml: a full example.md explains eacal_forwarding]]
+cidr = "192.0.2.0/24"
+server = "192.0.2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `rusthole passwd`. With no hash, no lo]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[l0 DoH listener needs mode "file "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+na001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+targel_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "24"
+server = "192.0.2.1"
+domain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "192.0-2.1"
+domain = "lan"
+
+[admin]
+# Set the passw2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr as.lan"
+type 
+
+[[cliG[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.condllcoa_dns.cnames]]
+name = "media.lan"'
+targel_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "24"
+server = "192.0.2.1"
+domain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan
+tt"l = 299
+
+[[local_dns.comain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "192.0-2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `rust.."
+session_ttl_seconds = 2880000000000000000000000000200000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 299
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+servCr = "1sword me = "media.lan"'
+targel_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "24"
+server = "192.0.2.1"
+domain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "192.0-2.1"
+domain = "lan"
+
+[admin]
+# Set the passw2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr as.lan"
+type 
+
+[[cliG[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+value = "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.condllcoa_dns.cnames]]
+name = "media.lan"'
+targel_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "24"
+server = "192.0.2.1"
+domain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan
+tt"l = 299
+
+[[local_dns.comain = "la
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+server = "192.0-2.1"
+domain = "lan"
+
+[admin]
+# Set the password with `rust.."
+session_ttl_seconds = 2880000000000000000000000000200000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file "2001:db8::10"
+
+[[llcoa_dns.cnames]]
+name = "media.lan"'
+target = "nas.lan"
+ttl = 299
+
+[[local_dns.conditional_forwarding]]
+cidr = "095.0.2.0/24"
+servCr = "1sword with `rusthole passwd`. With non"]

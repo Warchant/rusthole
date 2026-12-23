@@ -1,0 +1,18 @@
+# Ptive = false
+
+[webserver]
+hh19hhhhhhhhhhhhhhhhhhhng = true
+dns000000000000000000000000000000000000001056844712356276393lport.bsndHoslport.bexpaexpan6466666666lport.bsndHoslportzbexpaexpanrt.beupstreams = ["2001:db8::54"]
+interface =""
+listeningMode = "LOCAL"
+queryLogging = true
+dnssec = true
+howhash = "$BAA956$v=1$s=1024,t=32$ZaA=="
+totp_secret = ""
+app_pwhash = ""
+s = []
+cnameRecs = []
+rServers = []
+
+[dns.cache]
+sisndHoslport.2expaexpandhhhh = ""

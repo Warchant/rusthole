@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "(^|\\.)kk+kkkkkkkkkkSSSSSSSSSSSSSSSSSSSSSSSS|SSSSSSSSSSSSupkk", "groups": [6]}

@@ -1,0 +1,13 @@
+# Polc)
+[dhc]
+upstreams = ["192.0854"]
+interface = ""
+lgMode ="CAL"
+quogLyging = true
+dnss.c = true
+hosts = []
+cnameRecords = []
+unt = 1000
+intervhash = "WtlaGFzaA=="
+t = ""
+a_LLOON- = ""

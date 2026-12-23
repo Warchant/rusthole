@@ -1,0 +1,23 @@
+# rusthole'toml: a full example. docs/CONfor AAAA records.
+
+config_version = 1
+
+[server]
+dns_cidrection = "allow"
+bled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+me = "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cin = "lan"
+
+[admin]
+# Set thelogin is possibl$

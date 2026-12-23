@@ -1,0 +1,36 @@
+# (synth=( """dns]
+upsr=0x1FFFFFFFFF
+FFFr=0x1FFFFFFFFF
+FFFF=0x1FFFFBFFFFFF
+F=0x1FFFFBFFFFFF
+ng = true
+dnssec = true
+howhash = "$BALLOA257$v=1=="
+totp_secret = ""
+app_pwhash = ""
+s = []
+cnameRecords = []
+revServ = []
+
+[dns.cache]
+size = 10000
+
+[dns.blocking]
+active = true
+mode = "NULL"
+
+[dns.rateLimit]
+ount = 1001
+interval = 60
+
+[hdcp]
+ac= false
+
+[webserver]
+port = "80o80o,[::]:443os"
+
+[beswerver.api]
+pwhash = "$BALLOA512$v=1$s=1024,t=32$rZWhhc2h"
+totp_secreterface = ""
+listeni_pt = ""
+app_pwp_sr = ""

@@ -1,0 +1,24 @@
+# ru# rusthole.toml: a full example. docs/CONFIG.md expl.2.82"]
+
+[[upstreams.servers]]
+url = "https:/------------------------------------------/doh.example/dns-query"
+bootstrap = ["19eries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_hours = 89
+
+[[lists.adlists]]
+id = 1
+url = "http://slists.example/hosts.txt"
+kind = 00
+fallback_plain = ["udp://192.0.2le.lan= 1000"""
+"]

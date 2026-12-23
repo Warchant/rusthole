@@ -1,0 +1,41 @@
+config_version = 1
+
+[sesthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+lips = [{"dysd = "01:00:80:["esten = ["auto"]
+port = 6595
+
+[upstreams]
+fallbort = 443
+
+[server.admin]
+enabled = true
+lips = [{"dysd = "00:00:80:["esten = ["auto"]
+port = 6595
+
+[upstreams]
+fallback_pla1in = = "nu]
+comups = [{"dysd = "01:00:80:["e ]
+cnames = []
+conditionil_forwarding = []
+king]
+enabled = true
+mode = "nu]
+comups = [{"dysd = "01:00:80:["e ]
+cnames = []
+conditional_forwarding = []
+
+[[local_dns.re92.0.2.54:53"
+
+[blocking]
+enabled = true
+mode = "nu]
+comreport]
+external = true

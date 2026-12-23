@@ -1,0 +1,24 @@
+# rusthole.toml: a full n ran for AAAA records.
+
+config_version = 1
+
+[serfer]
+dns_listen = ["auto"]
+dns_port = 2
+special_domains = ["use-a.com"]
+deep_cnaZe_check = true
+
+[cache]
+max_entries = 100.00
+max_bytes = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+
+[lists]
+refresh_interval_hours = 24
+
+# rus.tom[[lil:s

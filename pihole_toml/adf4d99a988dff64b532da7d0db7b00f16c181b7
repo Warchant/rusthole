@@ -1,0 +1,4 @@
+#o
+[dns.blocking]
+active = true
+mode = "="

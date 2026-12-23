@@ -1,0 +1,11 @@
+zZ= 6e6666# P
+size = 10000
+
+[e]
+size = 999910000
+
+[dnns.ra]
+c = 2000
+rval =666#
+[hcp]
+acrt = ""

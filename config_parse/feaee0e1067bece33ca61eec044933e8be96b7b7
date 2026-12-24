@@ -1,0 +1,18 @@
+# rusthole.4o100.0/24 and 2001:db8::/32. vlists{ IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24t"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "track%er.example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '22222222222222222222222222222(\???????????????????????~.|^)adsllllllllllllllllllllllllllllllllllllllllllllll\[.example%'
+groups = ["default", "kiddeҗan"]

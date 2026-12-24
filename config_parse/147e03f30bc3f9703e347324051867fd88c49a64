@@ -1,0 +1,6 @@
+# rusthole.to
+config_version = 1
+
+[server]
+dns_listen = []
+# The "nsr = "//l000﻿"n

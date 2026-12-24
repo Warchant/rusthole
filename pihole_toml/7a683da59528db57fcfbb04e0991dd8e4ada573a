@@ -1,0 +1,11 @@
+# Pi-hi
+[dns]
+upstreams = ["14 79:4"]
+ietsts = []
+cnameRecords = []
+revServers = []
+
+[dns.cache]
+sve = true
+mode = ""
+whash = ""

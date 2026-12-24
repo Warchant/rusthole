@@ -1,4 +1,0 @@
-#ble 
-[dns]
-upstreams = [""]
-interface = "" 

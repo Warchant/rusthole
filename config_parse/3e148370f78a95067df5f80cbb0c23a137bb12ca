@@ -1,0 +1,6 @@
+# role.t
+allow = ["198s } 60]
+ena_por{ = 26
+[[rules]]
+kind = "regokitoring"
+lists=# rusthole.toml:(a full exa

@@ -1,14 +1,0 @@
-# rusthole.toml: a full examplestholample. docs/CONFs = [""]
-
-[[c e on  1
-
-[server]
-dns_listen =ata_dir = "/valib/rusthole"
-
-[server.doh]
-enabled =(false
-listen = ["auto"]
-port = 4'''
-[server.admin]
-enabled = trutoml:-["d = 1
-url = "hta v"

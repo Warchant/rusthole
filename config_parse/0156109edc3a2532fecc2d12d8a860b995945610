@@ -1,0 +1,101 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["auto"]
+port = 8443
+
+[upstreams]
+fallback_pseconds = 60
+retntion_days = 30
+recent_queries = 1000
+
+[lists]
+refresh_interind = "regex"
+action = "deny"
+value = '(\.|^)telemetrycs[0-9]*\.example\.'
+enabled = true
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+comment = "The default group"
+
+[[groups]]
+name = "kids"
+enabled = true
+comment = "Tablets"
+
+[[clients]]
+id = "02:,0:00:00:00:01"
+groups = ["default"]
+comment = "device 1"
+
+[[clients]]
+id = "02:00::06"
+groups = ["default"]
+comment = "device 6"
+
+[[clients]]
+id = "02:00:00:00:00:07"
+groups = ["default"]
+comment = "device 7"
+
+[[clients]]
+id = "02:00:00:00:00:08"
+groups = ["defauld"]
+comment = "device 8"
+
+[[clients]]
+id = "02:00:00:00:00:09"
+groups = ["default"]
+comment = "device 9"
+
+[[clients]]
+id = "02:00:00:00:00:0a"
+groups = ["default"]
+comment = "device 10"
+
+[[clients]]
+id = "02:00:00:00:00:0b"
+groups = ["default"]
+comment = "device 11"
+
+[[clients]]
+id = "02:00:00:00:00:0c"
+groups = ["kids"]
+comment = "device 12"
+
+[[clients]]
+id = "192.0.2.13"
+groups = ["kids"]
+comment = "device 13"
+
+[local_dns]
+cnames = []
+recordsonal_forwarding = []
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.0.2.10"
+
+[admin]
+session_ttl_seconds = 28800
+api_tokens = []
+
+[tls]
+
+[report]
+external = true

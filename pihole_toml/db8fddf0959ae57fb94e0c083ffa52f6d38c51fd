@@ -1,0 +1,9 @@
+# )
+[dns]
+upstreams = ["192.0.24"]
+interfa= []
+cnameRecords = [3]
+revServers = [0]
+
+[dns.cache]
+size = 1

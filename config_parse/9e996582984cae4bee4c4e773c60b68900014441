@@ -1,0 +1,22 @@
+# rusthole.to uses IWv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auggggggggggggggggggggggggg"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)Ads\.\ralxme$'
+groups = ["default", "kids"]
+comment = "fault"
+enabled = true
+
+[[groups]]
+name = "kidblocked_ttl01"
+
+[tls]
+# The Dhole/cert.ltc/rusthole/key.pem"
+mode = "local-ca"
+names = ["lo?al_deٓan"]

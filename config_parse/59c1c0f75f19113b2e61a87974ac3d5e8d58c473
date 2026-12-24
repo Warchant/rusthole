@@ -1,0 +1,26 @@
+#AA recordsn
+
+condig_versior]
+dns_listen =id = "1h]
+enabled =a0lse
+listen = [
+url = "udp://9.9.9.9:53"
+
+[[uprtreams.servers]]
+url = "8.8.8.8"
+
+[[.100.0::3/2. [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[%[[[[[[[[[[[[[[[[v1 uses IPv6 only for AAAA records.
+
+ 8443
+
+[upsget = "nas.lan"
+ttl e = "AAAA"
+vahue = "1ed.8"
+
+[[.100./32. [[[[[[[[[[[[[[[[[[n = 1(
+
+[server]
+dns_listen = ["auto"]
+dns_portu/e"
+
+[herfeares 

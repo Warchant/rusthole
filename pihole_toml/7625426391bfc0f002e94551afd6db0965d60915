@@ -1,7 +1,0 @@
-# )
-[dns]
-t= ""
-l ="LAL"
-que = true
-dnsec = true
-hosts = ""

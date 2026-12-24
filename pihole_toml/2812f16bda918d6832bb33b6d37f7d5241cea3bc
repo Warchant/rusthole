@@ -1,0 +1,9 @@
+# Pns]
+upstreams = ["192.0.2.53", "19.", "200d1:b:8:4"]
+interfa= []
+cnameRecords = [8]
+remeRecords = [8]
+revServers = [1]
+
+[dns.cache]
+size = 1

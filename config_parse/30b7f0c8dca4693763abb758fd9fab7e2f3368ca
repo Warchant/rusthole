@@ -1,0 +1,16 @@
+
+ion = 5
+
+#{
+# ru
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 54
+data_dir = "/4"
+server = "192.0.2.1"
+domain = "lan"
+
+[admin]
+# Seno login is poss_hashrusthole.lan"]

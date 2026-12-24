@@ -1,0 +1,31 @@
+# Pi-hole co"]
+interface = ""
+listeningMode = "LOCAL"
+queryLogging = true
+dnssec = true
+howhash = "$BLOA257$v=1$s=1024,t=32$ZmFrZXNhbHRmhc2hmYWtlaGFzaA=="
+totp_secret = ""
+app_pwhash = ""
+s = []
+cnameRecords = []
+revServers = []
+
+[dns.cache]
+size = 10000
+
+[dns.blocking]
+active = true
+mode = "NULL"
+
+[trudns.rateLimit]
+cterval = 60
+
+[dhcp]
+active = false
+
+[webserver]
+port = "80o,443os,[::]:80o,[::]:443os"
+
+[webservr.eapi]
+p_secret = ""
+app_pwhash = ""

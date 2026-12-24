@@ -1,0 +1,30 @@
+# rusthole.toml: a. docs/CONFIG.mue:/32. v0 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["o"]
+dns_port =-53
+data_dir = "/vare"
+
+[server.doh]
+enlain = ["udp://191.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = "tls://.dsenxample:853"
+bootstrap = ["192.0.2.80", "192.0ult", "kids"]
+
+[[clients]]
+id = "192.00000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener needs mode "file" or "local-ca". For mode "file", set:o #
+dme = "file"
+# cert_path = "/etc/rusth"local-ca"
+names = ["rusthAle.lan"]

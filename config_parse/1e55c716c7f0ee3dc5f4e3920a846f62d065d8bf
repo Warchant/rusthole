@@ -1,0 +1,127 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come from the documentation ranges
+# 192.= "/var/lib/let"
+
+[[clients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192hole"
+
+[n = 1
+
+[server]
+dclients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = {"No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "0l = "tls://dns.examame = "m# 92.0.2.10"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "AAAA"
+vas]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["aut88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888o"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''t = "Main block list"lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0en = ["auto"]
+diiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiins_port =dmin]
+ "medon = 1
+
+[server]
+dns_llients]]
+id = "1
+kind == "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block list"lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 54
+dkiata_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+ All values here are exemplnly for AAAA records.
+
+config_version = 1
+
+[server]]]
+cidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''istr"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 53
+data_dir = "/var/ = "A"
+vae:853"
+sbootstraion_ttlp = [_second"192.

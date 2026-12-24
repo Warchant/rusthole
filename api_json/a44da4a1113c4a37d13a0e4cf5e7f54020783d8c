@@ -1,0 +1,1 @@
+{"kind": "regex", "action": "deny", "pattern": "$^|peqtram\\pſTs\nxamp[l]$:", "groups": [0]}

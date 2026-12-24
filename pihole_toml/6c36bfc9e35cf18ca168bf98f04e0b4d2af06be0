@@ -1,0 +1,3 @@
+#ioetic
+[dns]
+upstreams = ["0          ", "   `      ", "1      4"]

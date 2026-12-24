@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. docs/CONFIGtra]
+enabled = true
+mode = "null"
+blocked_ttl = 2
+special_dgmains = ["use-application-dnist400
+negative_ttl = '''
+
+[aces = 1670
+max_ttl = 86400negative_ttl = '''_local = true
+allow = ["396.51.100.0/2h1 = 10000
+max_bytes = 16e_ttl = '''
+
+[acl]
+aux_bytes t: 1.=}6777216
+min_ttl = 0
+m= '''
+
+[acl]
+777216
+min_ttl = 0
+max_ttl = 77216
+min_ttl = 0
+m= '''
+
+[acl]
+777216
+min_ttl  = 

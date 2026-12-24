@@ -1,7 +1,0 @@
-# .Le]
-misc = -1001
-
-[dns.blocking]
-count = 1009
-int = ""
-ap= ""

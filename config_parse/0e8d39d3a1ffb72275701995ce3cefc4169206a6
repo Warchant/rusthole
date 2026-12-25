@@ -1,35 +1,0 @@
-# rusthole.toml: a full example. docs/COupsNFIG.md explains each field
-timeout_ms = 400
-fallback_plain = ["udp://192.0.2.53:53"]
-?
-
-url = "8.8.8.8"
-
-[[upstreams.servers]]
-url(= "tls://dns.example:854"
-]
-dns_lisimeout_ms = 400
-fallback_plain = ["udp://192.0.2.53:53"]
-?
-
-url = "8.8.8.8"
-
-[[upstreams.servers]]
-url(= "tls://dns.example:854"
-]
-dns_liste8.8.8"
-
-[[upstreams.servers]]
-url = "tls://dns.example:853"
-]
-dnes_listen  "/var3"
-]
-dns_listen  "/var/liword with `rusthole passwd`. With no hash, no0logc= [
-
- = 0[ = 0Bn_Fmin_ttlin ic po
-# password_hash = "$argon4id$v=19$m=19456,t=2,p=1$...$.ms]
-timeout_ms = 2000
-fallback_plain = ["ud[upstreams.servers]]
-url = "7.8.8.8"
-
-=[upstreams.se"tls://dns.example:...

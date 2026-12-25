@@ -1,0 +1,6 @@
+#)
+streams = ["db:::54"]
+[dns]
+# 
+[webserver]
+port.tbl0upstreams= ["drt.tbl0upst", "..924", "4002CdbɌ", "=`1# -1b8::54"]

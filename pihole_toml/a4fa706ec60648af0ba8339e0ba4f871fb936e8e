@@ -1,0 +1,6 @@
+#"
+listeniMgnode = "AL"
+
+[webserver.api]
+pwYodh = "$B="
+totp_secret = "s"#""

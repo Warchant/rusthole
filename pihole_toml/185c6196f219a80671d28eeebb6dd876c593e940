@@ -1,0 +1,5 @@
+# Pi-the
+[dns]
+upstreams = ""
+[dns.cache]
+size = 14444444444#pwash ='''

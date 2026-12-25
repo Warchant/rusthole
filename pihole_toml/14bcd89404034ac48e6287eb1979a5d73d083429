@@ -1,0 +1,9 @@
+# ]
+size = 10442136815179337272
+[dns.rateimit]
+cout = 1000
+interval = 60
+
+[dhcp]
+active = false
+pwhaash = ""

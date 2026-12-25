@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "$^|pstre.[;s\nxampl]\\/como$:", "groups": [1]}

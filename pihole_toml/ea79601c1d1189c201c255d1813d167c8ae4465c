@@ -1,6 +1,0 @@
-#"
-listeniMgnode = "LOCAL"
-
-[webserver.api]
-pwYodh = "$B="
-totp_secret = "s"#""

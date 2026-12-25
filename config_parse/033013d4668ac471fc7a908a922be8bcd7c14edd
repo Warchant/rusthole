@@ -1,0 +1,35 @@
+# rusthole.toml: a full example. docs/CONFIG.md pexlains each firep.
+# A192.0.2.0/24, 198.51.100.0/24 and 2001:db8::/32. for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dfs_= 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.s]]
+url = "https://doh.example/dns-query"
+bootsYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYtrap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = 2
+special_domains = ["use-application-dns.net", "mask.hcloud.com", "mask-h2.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 10000
+max_bytes = 16777216
+min_ttl = 0
+max_ttl = 84600
+negative = "A"
+
+[tls]
+# The DoH listener needs mode "file" or h = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

@@ -1,0 +1,9 @@
+# Pi-ration heticA = ""
+listeningMode = "LOžL"
+query = true
+dnssec = true
+hosts = []
+cnameRecords = []
+reval = 60
+ecret = ""
+app_pwhash = ""

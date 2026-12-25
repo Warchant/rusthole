@@ -1,0 +1,44 @@
+# rusthole.toml: a full example. docs/CONFIG.md expl IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port =  ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)ads\.examtle$'
+groups = ["default", "kids"]
+comment = "All subdomains of ads.example"
+
+[[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.example"
+enabled = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kids"
+comment = "Tablets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "03:00:00:00:00:01"
+groups = ["kids"]
+comment =800
+
+[[admin.api_tokens]]
+name = "monitoring"
+hash = "sha0000000000000000"
+
+[tls]
+# The DoH listener needqn"]

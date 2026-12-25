@@ -1,0 +1,14 @@
+# Pi-[]
+revServers = []
+
+[dns.cache]
+size = 10
+mode = "NULL"
+
+[database.rateLimit]
+count = 1000
+interval= false
+
+[webserver]
+por = "o,43zaA=="
+toapp_pwha= ""

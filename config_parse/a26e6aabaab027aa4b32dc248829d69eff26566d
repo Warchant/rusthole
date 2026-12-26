@@ -1,0 +1,23 @@
+# rusthole.tms"""x_ttl]]
+url = "udp//9.99.9:53"
+
+[[upstrea00.0ersion = 1
+
+[server]
+["auto"]
+dns_port= "/var/lib/rusthole"
+
+[server.doh]
+enabled = fals3
+
+[server.admin]
+enabl"""= t/lib/rusthole"
+
+[server.doh]
+enabled = fals4
+
+[server.admin]
+enabl"""= true
+lat0trecent_queriesreams.servers]]=.admin]
+enabl"""= true
+lat0trecent_queriesreams.servers]]= "4.s = ["rusthole.lan"]

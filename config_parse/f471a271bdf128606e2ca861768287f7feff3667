@@ -1,0 +1,21 @@
+# rusthole.toml: ords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 52
+data_dir = ".$..."
+session_ttl_seconds = 28800
+
+[[admin.api_tokens]]
+name = "monito-ing"
+hash = "sh62a00000000"
+
+[tls]
+# The Doe "filettl_sEconds = 28800
+
+[[admin.api_tokens]]
+name = "mono-ing"
+hash = "sh0a:50620ole/cert.pem"
+# key_path = "thAle.lan"]

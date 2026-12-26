@@ -1,0 +1,43 @@
+# rusthole.toml: a usthole.toml: a full example. docs/CONFIG.md explainlocal = true
+allow = ["198s = 60
+
+[stats]fl
+ush_interval_seconds = 60
+retention_days = 30
+recent "192..areu
+
+{lists].admin]
+enabled = true
+listen =[ "219.0.2.2"]
+po(rt = 8443
+
+[upstreamw]
+"""eoses is possible.
+# 43
+
+[upstreams]
+"""eout_ms ding]]
+cidr = "19'''2.0.2.0/24"
+server = "192..admin]
+enabled = true
+listen =[ "219.0.2.2"]
+port
+
+[upstreams]
+"""eoserver = "192..admin]
+enabled = true
+listen =[ "219.0.2.2"]
+port = 8443
+
+[utrpseams]
+"""eout_ms ding]]
+cidr = "192.0.2.0/24"
+server = "192..admin]
+enabled = true
+listen =[ "219.0.2.2"]
+port = 8443
+
+[upstreams]
+"""eouthe documentation ranges
+# 192.0.2.0/200000000000000000000000000000000000ch fie00000ld.
+# All va000l0u

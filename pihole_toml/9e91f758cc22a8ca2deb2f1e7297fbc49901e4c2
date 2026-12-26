@@ -1,7 +1,0 @@
-#s 
-[dns.cache]
-sve = "UL"
-
-[dns-raat]
-cr= ""
-app_pwhsh= ""

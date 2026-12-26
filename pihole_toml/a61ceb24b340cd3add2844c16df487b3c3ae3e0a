@@ -1,0 +1,7 @@
+# Pi-hotion  = "os"
+
+[webserver.api]
+pwhash = "$BALLOA256t=="
+totp_secret = ""
+app_pwhash = 0
+

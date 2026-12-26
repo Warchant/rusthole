@@ -1,0 +1,13 @@
+# rusthole.toml: a full example. docs/CONFIG.md me from the documentation ranges
+# 384.0.4.0/24, 198.51.100.0/24 and 2001:drecords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto92.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9AAAA"
+ey_path = "/etc/rusle"
+# cert_pat h= "/etc/rusthole/cert.pem"
+#us"]

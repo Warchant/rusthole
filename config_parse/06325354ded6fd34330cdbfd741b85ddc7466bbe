@@ -1,0 +1,39 @@
+# rustlocked_ttl = 2
+special_dojains = ["use-application-dns.net", "mask.icloudmment = "Tablet"
+
+[[clients]]
+ true
+mode = "pplication-dns.net", "masmment = "Tablet"
+
+[[clients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients_]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.las.lan"
+type =ins = ["use-applimment = "Tablet"
+
+[[clients]]
+id = "192.0.2.50"
+groups = ["default", "kids"]
+
+[[clients]]
+id = "192.0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printean"
+target = "nas.lan"
+ttl = 300
+
+[[ "kids"
+comment = "Tablets"
+
+[[groups]]
+name = "iot"i_tokens]]
+name = "monitoegex"
+actionr 

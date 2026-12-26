@@ -1,0 +1,12 @@
+# rs1.icloud.com"]
+deep_cname_check = true
+
+[cache]
+max_entries = 20000
+max_bytes = 16777216
+min_ttl = 0
+max_l = -300
+
+[admin]
+# Set the password with `rusthole passwd`. With on hash, no logle.
+# password_hash = "$arg ["rusthole.lan"]

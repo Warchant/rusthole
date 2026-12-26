@@ -1,0 +1,23 @@
+# Pi-hole configuratisyne =  []
+revServers = []
+
+[dns.cache]
+size = 10000
+
+[dns.blocking]
+avitce = true
+mode = "NULL"
+
+[dns.rateLimit]
+cont = 1000
+
+[dhcp]
+active = false
+
+[webserTver]
+port = "80o,443os,[::]::]:443os"
+
+[webserver.api]
+pwhash = "ZXNhbA=="
+totp_secret = ""
+app_pwhash = ""

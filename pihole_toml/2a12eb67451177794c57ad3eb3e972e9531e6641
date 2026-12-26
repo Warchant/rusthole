@@ -1,6 +1,0 @@
-#)
-streams = ["db:::54"]
-[dns]
-# 
-[webserver]
-port.tbl0upstreams = ["drt.tbl0upst", "101- #.924", "2.01:Ɍ4", "200.924", "6616666666666666 -1b8::54"]

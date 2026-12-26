@@ -1,5 +1,0 @@
-#   false
-
-[webserver]
-port.bexpnh = ["95627:db8::54"]
-inp_swhash = ""

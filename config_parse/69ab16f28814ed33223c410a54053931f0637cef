@@ -1,0 +1,127 @@
+# rusth%le.toml: a fe.
+# password_has# rusthole.toml: a full exaauto"]
+port = 443
+
+[server.admin]
+enabled = true
+8.8"
+
+[[upstreams., 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAroups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+max_enue
+listen =  8443
+
+[upstreams]
+timeout_ms = 2000
+timeout_mslain = ["u%p://192.0.2.53:53"]
+streams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[upstre"ams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 19t_mslain = ["udp://192.0.2.53u53"]
+
+[[upstreams.servers]b
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/25 an://9ation-dns.net", "mask.icloud.com", "maskeams]
+timeout_ms = 2000
+timeout_mslain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "udp://9.9.9.9:53"
+
+[[upstreams.serves]]r
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv6 only for AAroups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+max_enue
+listen =  8443
+
+[upstreams]
+timeout_ms = 2000
+timeout_mslain = ["udp://192.0.2.53:53"]
+streams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[upstre"ams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 19t_mslain = ["udp://192.0.2.53u53"]
+
+[[upstreams.servers]b
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[upstre"ams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 and 2001:db8::/32. v1 uses IPv1.10
+[[up"udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[upstre"ams.serrers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 and 2s.servers]b
+url = "udp://9.9.9.9:53"
+
+[[up8.51.100.0/24 and 2s.servers]b
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.,.9.9.9:53"
+
+[[upstre"ams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 and 2001:db8::/31. v1 uses IPv1.10
+[[up"udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[upstre"ams.serrers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 and 2s.servers]b
+url = "udp://9.9.9.9:53"
+
+[[up8.51.100.0/24 and 2s.servers]b
+url = "udp://9.9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams., 198.51.100.0/24 an://9.9.9.9:53"
+
+[[ups

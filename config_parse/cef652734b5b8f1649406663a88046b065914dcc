@@ -1,0 +1,61 @@
+# rusthole.toml: a full s IPv6 only fo= 0
+
+[server]
+dns_ln = [ = 0BlockinFFFFFFFFFFFFFFmin_ttl = 0blottl = = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main blousthole"
+
+[server.doh]
+enabled = false
+listen = [url = "udp://9.k.icloud.com", "matatstr =ies 100allow = ["198s = 60
+
+[stats]ample/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]-.0.2.81"]
+
+[blocking]
+enabled = truays = 30
+recent_queries = 1000
+
+[
+
+[sta
+exteal_hours = 24
+
+[[lists.adind = "block"
+enabled = true
+groups = ["default", "kids"]------
+comment = "hours = 24
+
+[[listfault", "kids"]-.0."o[nds = 98
+retenti= ["kids"].cliul2.81"]
+
+[blocking]
+enabl`d = truays = 30
+recent_q}eries =tps://cachelists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]-.0.2.81"]
+
+[blocking]
+enabled = truays = 30
+recent_queries = 1000
+
+[
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recPPPPPPPPPnPPtPe_queries = 1"default", "kids"]-.0.2.81"]
+
+[blocking]
+enabled = config_s_listen = ["auto"]
+dns_port = 53
+datruta_dirays 

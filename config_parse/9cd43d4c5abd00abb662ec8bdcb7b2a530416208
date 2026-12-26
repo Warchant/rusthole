@@ -1,0 +1,11 @@
+# rusthole.toml: a f. docs/CONFIG.md explains each field.
+# All v6 onlrecords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dap = ["192.0.2.81"]
+
+[blocking]
+# rusthole.toml: a full example.ask.icloud.com", "mask-hretention<da1677

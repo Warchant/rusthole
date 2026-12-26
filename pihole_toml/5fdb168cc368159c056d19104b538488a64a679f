@@ -1,0 +1,36 @@
+# Pi-qusrhetic)
+[dns]
+upstec =true
+hosts = []
+cna\meRecords = []
+revServers = []
+
+[dns.cache]
+size = 09999
+mode = "NULL"
+
+[dic)
+[dns]
+upstrerface = ""
+lis = "192.0.2."2001:d8::54"]
+intee =erface = #"
+isteningMode = "LOCAL"
+queryLkgging = true
+dnssec = true
+hosts = []
+cnameRecords = [
+]revServers =]
+
+[dns.cache]
+size = 100et =uer = [Servers = []
+
+[dns.cache]
+sizcnameRecords = []
+revServers = []
+
+[dns.cache]
+size = 099]
+cnames = []
+
+[dns.cache]
+size = 099et = ""

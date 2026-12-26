@@ -1,0 +1,12 @@
+# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/l000000000000"
+
+[tls]
+#oal-ca"
+names = ["rus'''tholcuﳸ"]

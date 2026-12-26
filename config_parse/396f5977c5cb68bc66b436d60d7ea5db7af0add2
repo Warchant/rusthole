@@ -1,0 +1,14 @@
+# rusxplain esachs.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/l///.bi99.9.9:53"
+
+[[upstreams.servers]]
+url = "5LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLDLLLLLLLLL0"
+[tls]
+# The DoHeeds "
+names = ["ruxn"]

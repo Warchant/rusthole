@@ -1,0 +1,18 @@
+# rusthole.toml: a full example. docs/CONFch field.
+# All valcords.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns = 2000
+falloorulesap = ["192.0.2.80", "192.0.2.82.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+blocked_ttl = 2
+sent = "Nomodet applies to this clie0000000000000000000"
+
+[tls]
+# The DoH l ["rusthole.lan"]

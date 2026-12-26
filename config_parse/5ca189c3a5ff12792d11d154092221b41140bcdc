@@ -1,0 +1,41 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each fieldPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dernal = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+url = "https://lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block list"
+
+[[lists.adlists]]
+id = 2
+url = "https://lists.example/allow.txt"
+kind = "allow"
+groups = ["default"]
+
+[[rules]]
+kips = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "Aid"
+value = "192.0.2.10"
+
+[[local_dns.records]]
+name = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names = ["rusthole.lan"]

@@ -1,25 +1,0 @@
-# rusthole.toml: a full example. docs/COupsNFIG.md explains each ftreams.servers]]
-url(= "tls://dns.example:854"
-]
-dns_lisimeout_ms = 400
-fallback_plain = ["udp://192.0.2.53:53"]
-?
-
-url = "8.8.8.8"
-
-[[upstreams.servers]]
-url(= "tls://dns.example:854"
-]
-dns_liste8.8.8"
-
-[[upstreams.servers]]
-url = "tls://dns.example:853"
-]
-dnes_listen  "/var3"
-]
-dns_listen  "/var/liword with `rusthole passwd`. With no hash, no0logc= [
-
- = 0[ = 0Bnck_plain = ["ud[upstreams.servers]]
-url = "7.8.8.8"
-
-=[upstreams.se"tls://dns.example:...

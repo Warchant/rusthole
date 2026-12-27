@@ -1,0 +1,18 @@
+# rusthole.tos come"from the documentatnly for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var"
+
+[[clients]]
+id = "02:0,:00:00:0л````````url``````````````````~````````.```d`SSSSSSSSSSSSSSSSSSSSSSSSSSSaSSSSa256:00000000000.0||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||.||||||||||||||||||||||||||||||||0000000000000000000000000000000000000000000.0000000"
+
+[tls]
+# The DoH listener nee", set:
+# mode = "fIle"
+# cert_pat"
+mode = "local-ca"
+names = ["rusthole.lan"]

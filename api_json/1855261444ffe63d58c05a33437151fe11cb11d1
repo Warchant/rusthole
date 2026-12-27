@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(^|pstreams\\n)^dsgro;ads.eupsg$:", "groups": [2]}

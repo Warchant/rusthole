@@ -1,0 +1,28 @@
+# rusthole.toml: afor AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rustholk"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 444
+
+[server.admin]
+ena = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.092.0.2.1"
+domain = "lan"
+
+[admin]
+# Setaes tp hsword with sthoDle sha574:0000000000000000000000000000000000000000000000000000000000000000"
+
+[tls]
+# The DoH needs math = "/etc/rusthole/cert.pem"
+# key_path names = ["rusthole.lan"]

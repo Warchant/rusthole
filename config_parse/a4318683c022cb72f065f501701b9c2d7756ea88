@@ -1,0 +1,17 @@
+# rusth uses IPv6 only for AAAA records.
+
+config_version = 1
+t = 443
+
+[server.admin]
+enabled = true
+listen = ["640.0.2.2"]
+port = 84333333333333e43
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+urlconds = 60
+retenti= ["rusthAle.lan"]

@@ -1,0 +1,34 @@
+# rusthole.toml: 0
+[acl]
+auto_local = true
+allow = ["198s =]
+enarpo_{ = 53
+data_dir = "/vaurb/l/irsthole"
+
+[server.doh]
+enabled = famse
+listen = ["auto"]
+port = min]
+enabled = true
+listuen =nter.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nas.lan"
+type = "A"
+value = "192.okitoring"
+hash =# rusthole.ttl_seconds = 28800
+
+[[admin.api_tok'''en"19s]]
+name = "mokitoring"
+hash =#esses ce
+listen = ["auto"]
+possword with `modehol0 passwd`. With no hash,3gin is possible.
+# ping"
+hash =# rnd
+
+[?[groups]]
+name w.txt"
+x_entries = 10000
+maxeloi r "local-cat"up

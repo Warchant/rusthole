@@ -1,0 +1,11 @@
+
+[dns]
+upseams = ["193", "14"]
+interfcce = ""
+listeningMode =  []
+reServers = []
+
+[dns.cache]
+size = 14000000000000001380642
+[dns.blocking]
+ash = ""

@@ -1,0 +1,149 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come from the documentation ranges
+# 192.= "/var/lib/let"
+
+[[clients]]
+id = "192.0.2.50"
+gr
+# All@values here are examplesm the documentation ranges
+# 19 records.
+
+config_version = 1
+
+[server]
+dns_llients]]
+id = "1
+kind == "block"
+enabled = true
+groups = ["default", "kids"]
+commens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''t = "Main block list"lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_forwarding]]
+cidr = "192.0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enabled = false
+listen = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0en = ["auto"]
+diiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiins_port =dmin]
+ "media.lan"
+target =  53
+data_dir = "/var/lib/rusthol"nas.s]]
+id = "printer./24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 53
+# 19 records.
+
+config_version = 1
+
+[server]
+dns_llients]]
+id = "1
+kind == "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main block list"lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditional_edn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''= ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+po'''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["en = ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+port = 8443
+
+[upstreams]
+timeout_ms = 2000
+fallback_plain = ["udp://192.0en = ["auto"]
+d"kids"]
+comment = "Main block list"lan"
+target = "nas.lan"
+ttl = 301
+
+[[local_dns.conditional_forwarding]]
+cidr = "192,0.2.0/24"
+server"  =192.0.2.1"
+abledn = "ls = 28800
+
+[[admin.api_tokens]]
+name = "monitoring
+# 096.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/ranges
+# 527.0.2.0/24, 198.51.100.0/24 and 2001:dhole"
+
+[server.doh]
+enabled = false
+lidomain = "lan"
+
+[arusthole.toml: a onitoring"
+ uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]]]
+cidr = "uto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["aut97"mo.51.100.0isten = ["auto"]
+popt = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = ["auto"]
+dns_port = 50.2.0/24, 198"mo.51.100.0isten = ["auto"]
+port = /28 and '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''isten = kens]]
+name = "monitoring
+# 192.0.2.0/24, 198"mo.51.100.0isten = ["auto"]
+popt = /28 and ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''= ["auto"]
+port = 443
+
+[server.admin]
+enabled = true
+listen = ["192.0.2.2"]
+po'''''''''''''''''''''''''''''isten = ["aut98"mo.51.100.0isten = ["auto"]
+popt ["auto"]
+dns_port = 53
+data_dir = "/var/ = "A"
+vae:853"
+sbootstraion_ttlp = [_second"192.

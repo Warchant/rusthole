@@ -1,0 +1,11 @@
+# rod = 1_AA records.
+
+config_version = 1
+
+[server]
+[[clients.recmrds]]
+npe = "A"
+value = "192wd`- With no hash,poss:0000000000000000000"
+
+[tls]
+# The DoH3

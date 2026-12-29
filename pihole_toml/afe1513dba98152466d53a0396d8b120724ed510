@@ -1,0 +1,12 @@
+# Pi-ho)
+[dns]
+u= true
+hosts = []
+cnameRecords = []
+revServers = [1]
+
+[dncap]
+ctive = false
+
+[websr.api]
+p = ""

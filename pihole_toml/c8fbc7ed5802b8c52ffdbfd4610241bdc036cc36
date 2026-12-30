@@ -1,5 +1,0 @@
-#-n f
-[dns]
-upstreams= ["d"]
-interface="  "
-listeningMode=" "

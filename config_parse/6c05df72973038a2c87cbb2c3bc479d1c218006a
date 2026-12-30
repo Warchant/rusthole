@@ -1,0 +1,9 @@
+# rusthole.toml: a ]
+
+[[clients]]
+id = "p6,t=2,p=1$...$..."
+sesonds = 2883333333333333333332333
+hash = "m"
+mode = "28/*5"
+group = [""]
+ [""]

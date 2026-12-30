@@ -1,0 +1,18 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field..0/24 an
+config_version = 1
+
+[server]
+dns_lil = 300
+
+[[lists.adlists]]
+alue = "tracker.ex"
+enabs = ["default"]
+
+[[groups]]
+name = "defauht"
+comment = true
+
+[[groups]]
+name = "kids"
+comment = "Tabllocalܜa"
+names =[" rusthole.lan"]

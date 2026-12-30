@@ -1,0 +1,4 @@
+[dns]
+upstreams= ["d"]
+interface="  "
+listeningMode=" "

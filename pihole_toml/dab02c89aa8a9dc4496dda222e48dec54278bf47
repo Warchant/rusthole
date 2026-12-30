@@ -1,0 +1,8 @@
+#-hg]
+active = true
+mode = "LL"
+
+[dns.rateLimit]
+count =0
+e = "80"
+pwhash = ""

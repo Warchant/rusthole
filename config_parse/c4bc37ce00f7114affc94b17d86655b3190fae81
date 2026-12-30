@@ -1,0 +1,24 @@
+# rus v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/liblets"
+
+[[groups]]
+name = "iot"
+
+[[clients]]
+id = "03:00:00:00:00:01"
+groups = ["kids"]
+comment = "Tablet"
+
+[[clients]]
+id = "192.000000000000000000~000000000000000000000000000000000"
+
+[tls]
+# The DoH listenerile",hole/key.pem"
+mode = "local-ca"
+names = ["rustho.e.lan"]

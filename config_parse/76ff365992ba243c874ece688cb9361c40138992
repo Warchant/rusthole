@@ -1,9 +1,0 @@
-# 3 cords.
-
-n = 2
-
-[server]
-dns_ldns_port = 53
-databort = 8442
-
-# rd  m

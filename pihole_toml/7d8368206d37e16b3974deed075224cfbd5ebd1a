@@ -1,0 +1,10 @@
+# Pi-ho)
+[dns]
+u= true
+hosts = []
+cnameRecords = []
+revServers = [1]
+
+
+[api]
+p = ""

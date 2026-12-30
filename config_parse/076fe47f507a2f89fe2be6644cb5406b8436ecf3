@@ -1,0 +1,43 @@
+config_version = 1
+
+[server]
+dns_listen =  por"] 53
+data(s = ["usr"0boot @dn" 53
+data(s = ["uGr"0boot @dn"A]
+ggg= 2000
+
+[[upstreams.servers]]
+url = "udp://192.0.2.["usr"0bootval_hours = 48
+
+[[list0.adl86400
+negative_ttl = 150
+
+[acl]
+auto_local = true
+allow = ["198.5ggggggggggggggggg por"] 53
+data(s = ["usr"0boot @dn" 53
+data(s = ["uGr"0boot @dn"A]
+ggggggggggggggggggggggggggg5.100.0/24"]
+[
+rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queggggggg# por"] 53
+data(s = ["usr"0boot @dn" 53
+data(s = ["uGr"0boot @dn"A]
+ggggggggggggggggggggggggggg5.100.0/2sts.t"""""cacl]
+auto_local = true
+allow = ["gggggggggggggggggggggggggggg# por"] 53
+data(s = ["usr"0boot @dn" 53
+data(s = ["uGr"0boot @dn"A]gggggggggggggggggggggggggg5.100.0/24"]
+[rate_limitenh_interval_hours = 24
+
+[[lists.ad""""1Q50
+
+[acl]
+auto_local = true
+""

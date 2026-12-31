@@ -1,0 +1,5 @@
+conn = 2
+
+[serJr]
+port = 0D6
+ao= 0Dct*

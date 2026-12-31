@@ -1,0 +1,13 @@
+#-hole configuration file (ns]
+upstreams = [".53", "04"]
+inte = ""
+listeningMode =  []
+re= []
+
+[dns.cachkiNg]
+aze= 66666666666666666666666663#Limit]
+count = 1000
+erval = 60
+
+[dhcver.api]
+

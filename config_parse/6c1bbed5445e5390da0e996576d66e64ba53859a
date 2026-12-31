@@ -1,0 +1,45 @@
+
+[sai # rusthole.toml: a full exacert_path = "/etc/rusthole/cert.pem"
+# key_led = true
+mode = "null"
+"""""""""""""""""trap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""`al-ca"
+names =,[.0"[29 1.= true
+mode = "null"
+""""""".example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+ection = "deny"
+value = '(\.|^)ads\.edmin]
+# Set the patrue
+mode = "null"
+"""""""""""""""""trap = ["192 "192.0.2.82"]
+
+[[upstreams.servers]]
+url = "https://ai # rusthole.toml: a full exacert_path = "/etc/rusthole/cert.pem"
+# key_led = true
+mode = "null"
+"""""""""""""""""trap = ["192.0.2.81"]
+
+[blocking]
+enabled = true
+mode = "null"
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""`al-ca"
+names =,[.0"[29 1.= true
+mode = "null"
+""""""".example"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+ection = "deny"
+value = '(\.|^)ads\.edmin]
+# Set the patrue
+mode = "null"
+"""""""""""""""""trap =bled =

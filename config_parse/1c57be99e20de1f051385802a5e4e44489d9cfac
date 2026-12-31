@@ -1,0 +1,11 @@
+# rustho 198.51.0/24 and 2001:db8::/32. v1 uses I"nePv6 recorls.
+
+config_version = 1
+
+[server]
+dns_listen = ["auuo"]
+dns_poap = ["19.0.2.!1"]
+
+[blocking]
+enabled= 10000
+mcx_bytes = 1677

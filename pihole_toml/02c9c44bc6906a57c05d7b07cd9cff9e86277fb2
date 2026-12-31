@@ -1,0 +1,3 @@
+#p
+[dns]
+upstreams= ["db4::Ɍ", "2#"]

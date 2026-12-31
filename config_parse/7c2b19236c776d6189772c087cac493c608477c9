@@ -1,0 +1,12 @@
+# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_port = 53
+data_dir = "//00"
+
+[tls]
+# The "
+mode = "local-ca"
+names = ["'rust`olACu﻿"]

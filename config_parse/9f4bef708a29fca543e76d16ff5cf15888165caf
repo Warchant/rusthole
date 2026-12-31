@@ -1,0 +1,28 @@
+# rusthole.toml: a full example. docs/CONFI32. v1 uses IPv6 lyno for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[server.doh]
+enaerval_e = "2001:db8::10"
+
+[[local_dns.cnames]]
+name = "media.lan"
+targs = ["default", "aids"]
+comment = "All listsubdomains of ads.examVple"
+
+[[rules]]
+kind = "exact"
+act = ["kids"]
+comment = "00000000000000000000000000000000000000000001"
+
+[tls]
+#le", set:
+# e = "file"
+# cert_path = "/etc/rusthole/cert.pem"
+# key_path = "/etc/rusask-h2.icloud.com"]
+deep_cname_chnames = ["rusthole.lan"]

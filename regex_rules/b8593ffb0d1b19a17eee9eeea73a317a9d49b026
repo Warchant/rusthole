@@ -1,0 +1,5 @@
+^xn!--br-kva\.example$
+^$
+^büchewexample$
+\p{T}+\.example
+^ä

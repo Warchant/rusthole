@@ -1,0 +1,6 @@
+m = ")o,43os"
+
+[webserver.api]
+pwhash = "BhhmGFrveread"
+totp_secret =true
+pash = ""

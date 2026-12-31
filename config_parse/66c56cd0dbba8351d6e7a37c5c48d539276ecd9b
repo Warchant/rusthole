@@ -1,0 +1,21 @@
+# rusthos.lan"
+ttl = 150
+
+[[local_dns.conditl-ca". For mode "fil\e", set:
+[# mode = h = "/rustho]
+name @ "media.ls.lan"
+ttl = 300
+
+[[local_dns.condItl-ca". For mode "file", sev:
+[# mode = "file"
+ "media.lan"
+target = "nas.lan"
+ttl = 300
+
+[[local_dns.conditl-ca". For mode "+file", se:
+[#local_dns.conditl-ca". For mode "file", sev:
+[# mode = " "nas.lan"
+ttl = 300
+
+[[local_dns.conditl-ca". Fcal-ca"
+names = ["rusthole.lan"]

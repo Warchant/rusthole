@@ -1,0 +1,7 @@
+^x$
+^büch$
+^.{0,20}$$
+^plexn!--b.{1,20}$$
+\p{L}+\aex.eple
+\p{L}+\.exaeple
+^ä

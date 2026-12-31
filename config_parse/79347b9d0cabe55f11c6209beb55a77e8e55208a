@@ -1,0 +1,212 @@
+# rusthole.toml: a full example. docs/CONFIG.md explai# rusthlse
+groups = ["ys:tek"03:00:0s0"
+e= false
+grouns each o"]
+otruuuuuuuuuuuup = 443
+
+[server.admin]
+enabled = true
+listen = ["aus.cnames]]
+name = "media.lan"
+target = "nas.lan"
+ttl = 15"allow"
+groups = ["ps =["dysd =k"04:00:0groups0:40:00:01"
+groups = ["roupsdefault"]
+
+[[rules]] = 16777216
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = true
+allow = []
+
+[rate_himit]
+queries = 1eded"
+
+[[rules]]
+kind = "exict"vvvvvvvvvvvvvvvvvvvv "rp = 443
+
+[server.admin]
+enabled = true
+lo_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = =0200-0-0s"ioe
+-^00= 0200-]]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+lo_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = tr =0200-0-0s"ioe
+-^00= 0200-0-00200-0-0s"ioe
+-^00= 0200-0-0s""s""sct"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443"regex"
+action = "deny"
+valute_limit]
+queries = 1ede$"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+lo_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = =0200-0-0s"ioe
+-^00= 0200-0-00200-0-0s"ioe
+-^00= 0200-0-0s""s""sded"
+
+[[rules]]
+kind = "exict"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+]]
+n = ["dysd = "02:00:0grogroups = :40:00:01"
+groups wups = ["dysd auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+listen = ["aus.cnames]]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rules]k^ni
+d = "exact"
+action = "allow"
+value = "rp = 443
+
+[server.admin]
+enabled = true
+lo_local = true
+allow = []
+
+[rate_limi/24quer=ies = 1eded"
+
+[[rules]^s = ["deocal_dns.recol = 300
+
+[acl]
+auto_local = tr =0200-0-0s"ioe
+-^00= 0200-0-00200-0-0s"ioe
+-^00= 0200-0-0s"s"""sct"
+action = "allow"
+value = "cdn4.example.org"
+enabled = true
+groups = ["default"]
+comment = "needed"
+
+[[rules]]
+kind = "exact"
+action 3608
+min_ttl = 0
+max_ttl = 86400
+negative_ttl = 300
+
+Sacl]
+auto_local = true
+allow = []
+
+[rate_limit]
+queries = 1eded"
+
+[[rulesMk^ni
+d = "exact"
+actio "deny"
+value = '^pixel\.'
+enab= "02:0led = true
+gr
+0:0gr40:00:[[clients0]1"

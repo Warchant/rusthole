@@ -1,0 +1,13 @@
+# rusthoamples. Ad.
+
+config_version = 1
+
+[server]
+dns_li = "AAA"
+value = "2001:db8::10"
+
+[[local_dns.cnames]]
+na="0000"
+
+[tls]
+# Th2e DoH li"]

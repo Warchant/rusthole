@@ -1,0 +1,8 @@
+# Phe]
+size = 10
+
+[dns.blocking]
+v= true
+mode ="a="
+totp_secre= ""
+appwas= ""

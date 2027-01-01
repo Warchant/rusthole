@@ -1,0 +1,27 @@
+# rusthole.toml:All values here are exads.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rusthole"
+
+[ser.doh]
+enabled = false
+Listen = ["auto"]
+porname = "k0.2.128/25"
+groups = ["iot"]
+
+[[clients]]
+id = "printer.lan"
+groups = []
+comment = "No list applies to this client"
+
+[[local_dns.records]]
+name = "nasn"
+n_dtype = "AA00000000000000000000000000000000000000000"
+
+[tls]
+# The DoH listener 
+# key_path = "/etc/rusthosthole.lan"]

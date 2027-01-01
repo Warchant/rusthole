@@ -1,0 +1,7 @@
+# ole.tmpl0/24 and 2001
+config_version = ["efault", "kids"]
+
+[[l_dns.records]]
+name = "nas.la"
+mode = "l(cal-ca"
+names = ["rusthole.lan"]

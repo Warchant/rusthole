@@ -1,0 +1,63 @@
+# rusthole.toml: a full example. docs/CONFIG.md ex# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 26
+data_dir = "/var/l000000000800000000"
+
+[tls]
+#Te  ehm"
+mode = "local-ca"
+names = ["'rZZZZZZ....dns_listZZZZZZZZZZZZZZZZlcu﻿"]
+gggggggggggggggggggggg=gggggggggggggggggg1.100.0/2queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retentl_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt1
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adlists]]
+id = 3
+url = "https://lists.example/a = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.exampl= "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[listsllow.txt"
+kind = "gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggroups]]
+name = "kid00"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names0== T ["rusthAle.lanB =2206-00-04""]

@@ -1,0 +1,17 @@
+# rusthole.toml: a full d 2002:db8::A records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auggggggggggggggggggggggggg"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '*\.|^)ads\.\xample$'
+groups = ["default", "kids"]
+comment = "All subdomains of ids.exampl"
+
+[tls]
+# The Dhole/certpa"
+names = ["local_de.lan"]

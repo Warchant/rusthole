@@ -1,0 +1,10 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var''='#=''=/lib/rusthole"
+
+[server.doh]
+enabled2 = false
+''=''

@@ -1,1 +1,0 @@
-{"kind": "regex", "action": "deny", "pattern": "(|pstreams\\.)^ds10.blm$[:", "groups": [1]}

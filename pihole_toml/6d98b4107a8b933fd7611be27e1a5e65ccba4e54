@@ -1,0 +1,8 @@
+# Phe2
+size = 10
+
+[dns.blocking]
+v= true
+mode ="a="
+totp_secre= ""
+apwas= ""

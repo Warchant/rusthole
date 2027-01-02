@@ -1,0 +1,11 @@
+#c
+size = 18.68
+
+[dnsc]
+activel = 60
+
+[dhcp]
+a.ti= false
+
+[w]
+sie = 37.6

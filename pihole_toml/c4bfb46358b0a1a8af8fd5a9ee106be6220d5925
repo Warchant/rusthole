@@ -1,6 +1,0 @@
-# Pi
-
-[dns.blocking]
-avi = true
-mode = "80o,[::]:442os"
-ash = "$BNON"

@@ -1,0 +1,303 @@
+# rusthole.toml: a full example. docs/CONFIG.md explains each field.
+# All values here are examples. Addresses come f/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+extern\l = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/russ.
+
+config_version!= 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+reactionn_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/russ.
+
+config_version!= 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "come f/24 and 2001:db8::/32. v1 uses IPv6 only for AAAA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+extern\l = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/russ.
+
+config_version!= 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+gggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+reactionn_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/russ.
+
+config_version!= 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg=gggggggggggggggggg1.100.0/24"]
+
+[rate_limit]
+queries = 1000
+interval_seconds = 60
+
+[stats]
+flush_interval_seconds = 60
+retention_days = 30
+recent_queries = 1000
+
+[report]
+external = true
+
+[lists]
+@refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.example/hosts.txt0
+B =2206-00-04"/lists.example/hosts.txt"
+kind = "block"
+enabled = true
+groups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+ndefault"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names == thole/key.pem"
+mode = "local-ca"
+namesroups = ["default", "kids"]
+comment = "Main, block list"
+
+[[lists.adli= "default"
+enabled = true
+
+[[groups]]
+name = "kid01"
+
+[tls]
+# =he Dhole/cert.pem"
+# key_path = "/etc/rusthole/key.pem"
+mode = "local-ca"
+names == thole/key.pem"
+mode = "local-ca"
+names == T ["rusthAle.lanB =2206-00-04""]

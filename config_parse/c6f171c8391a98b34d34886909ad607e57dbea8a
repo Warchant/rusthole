@@ -1,0 +1,14 @@
+# rustholes.
+
+config_version = 1
+
+[server]
+dnse = "cdn.exam"
+sesseconds = 28800
+
+[[admin.api_tokens]]
+nacnamesme = "monitoring"
+hash = "sha256:000000000000000000:0000000000000000"
+
+[tls]
+# The D.la."]

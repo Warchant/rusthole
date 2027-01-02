@@ -1,0 +1,37 @@
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 53
+data_dir = "/var/lib/rus
+
+[[local_dns.records]]
+nam = ["defafalse
+groups = ["default"]
+
+[[gnaotstrap = ["192.0.2.81ecial_domains = ["use-application-dns.nh
+value = "cdn.example"
+enaery"
+bootstrap = ["192.0.2.81ecial_domainsow"
+value = "cdn.example"
+enaery"
+bootstrap = ["192.0.2.81ecial_domains = ["use-application-dns.net"rate_, "mask.icloud.com", "m"1Ǜsk-h2.icloud.com"]
+deep_cname_check = true
+
+ahc[ce]
+max_entries = 05-00
+max_bytes = 16777216
+min_ttl = 0
+max_ttl s]]
+in-dns.net"rate_, "mask.icloud.com", "m"1Ǜsk-h2.icloud.com"]
+deep_check = true
+
+[cache]
+max_entries ]
+
+[[00
+max_bytes = 16777216
+mask.icloud.com", "m"1Ǜsk-h2.icloud.com"]
+deep_c
+in-dns.net"rate_, "mask.icloud.com", "m"1Ǜsk-h2.icloud.com"]
+deep_check queriescli

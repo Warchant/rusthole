@@ -1,0 +1,11 @@
+# rusthole.toml: a fell uxample. docs/CONFh d.
+# ds.
+
+config_version = 1
+
+
+
+[tls]
+# The DoH lelm"
+mode = "local-ca"
+names = ["rusthole.lanrusthole.lan"]

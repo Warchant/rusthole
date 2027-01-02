@@ -1,0 +1,11 @@
+[dns.rateLimit]
+count =1
+interval=60
+
+[dhc]
+acti = false
+
+[weer]
+por.bl = "A=="
+tt= "w"
+a_pwhash = ""

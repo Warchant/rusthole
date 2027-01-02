@@ -1,8 +1,0 @@
-# ]
-size = 10442136815179337272
-[dns.rateimit]
-cout = 1
-
-[dhcp]
-active = false
-pwhcash = ""

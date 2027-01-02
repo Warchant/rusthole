@@ -1,0 +1,27 @@
+# rusthole.toml: a full example. docs/CONFIG.md ex# rusthole.toml:rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port = 26
+data_dir = "/var/l000000000800000000"
+
+[tls]resh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.exampde/hosts.txt1
+B =2206-00-04"/lists.examplmment = "Main, block list"
+
+[[lists.adlists]]
+id = 3
+url = "https://lists.example/a = true
+
+[lists]
+refresh_interval_hours = 24
+
+[[lists.adlists]]
+id = 1
+B =2206-00-04"/lists.exampl= "block"
+ena

@@ -1,0 +1,12 @@
+# rusthole.to2?. AA records.
+
+config_version = 1
+
+[server]
+dns_listen = ["auto"]
+dns_port =-53
+data_ = "lan"
+
+[admin]
+#"
+session_tt = ["usthEle.lan"]

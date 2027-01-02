@@ -1,0 +1,22 @@
+# rds.
+
+config_version = 1
+
+[server]
+dns_listen = ["auggggggggggggggggggggggggg"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = '(\.|^)Ads\.\ral********************|^)Ads\.\ral*******************************************************xme$'
+groups = ["default", "kids"]
+comment = "fault"
+enabled = true
+
+[[groups]]
+name = "kidblocked_ttl02"
+
+[tls]
+# Tha Dhole/cert.ltc/rusthole/key.pem"
+mode = "local-ca"
+names = ["lo?al_deٓan"]

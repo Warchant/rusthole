@@ -1,0 +1,20 @@
+# rusthole/CONFIG.md explains
+[[}2"]
+port =443
+
+[upstreams]
+timeout_ms = 2ai"udp://192.0.2.53:53"]
+
+[[upstreams.servers]]
+url = "9.9.9:53"
+
+[[upstreams.servers]]
+url = "8.8.8.8"
+
+[[upstreams.servers]]
+url = 0tls://dn"""xr.doh]
+enab53"]
+
+[[}pstreams.seG]/
+
+[[}pstreams.servers]k =

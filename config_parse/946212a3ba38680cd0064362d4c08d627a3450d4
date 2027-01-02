@@ -1,0 +1,19 @@
+#e
+n= 0x8# r
+config_version = 1
+
+[server]
+alue = '(\.|^)ads\.\xample$'
+gr= ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kid00"
+
+[tls]
+# The Dhole/cert.pem"
+# key_path = "/etc/rusth "local-ca"
+names = ["lecal_de.lan"]

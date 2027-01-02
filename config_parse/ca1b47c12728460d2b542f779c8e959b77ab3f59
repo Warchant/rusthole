@@ -1,0 +1,18 @@
+﻿config_version = 1
+
+[server]
+dns_listen = ["auto"]
+ns_ped = true
+groups = ["default""""]
+
+[[rules]ed = '(\.|^)metrics\u= "regex"
+action = "deny"
+value = '(\.|^)metrics\ules]]
+kind = "regex"
+action =ud.com",|^)metrics\ules]]
+kind = "regex 
+action =ud.c= true
+
+[cache]
+max_entries = =s]]
+i 3d

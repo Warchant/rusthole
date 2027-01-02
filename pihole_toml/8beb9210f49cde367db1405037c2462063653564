@@ -1,0 +1,8 @@
+# Pi-hol = 999910000
+
+[dns.blocking]
+active =true
+mode = "NULL"
+
+c = 2000
+in = ""

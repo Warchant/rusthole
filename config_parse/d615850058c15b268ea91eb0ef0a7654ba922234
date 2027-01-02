@@ -1,0 +1,27 @@
+# rusVhods.
+
+config_version = 1
+
+[server]
+dns_listups = ["default", "kids"]
+communt = "All subdomains of ads.example"
+
+[[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.example"
+comment = false
+groups = ["default"]
+
+[[groups]]
+name = "default"
+enabled = true
+
+[[groups]]
+name = "kids"
+comment = "Tablets"
+
+[[groups]]
+[[clients]]
+id = "19con.2.50"
+groups = ["defaultn"]

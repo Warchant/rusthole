@@ -1,0 +1,26 @@
+# rusthole.tomls.
+
+config_version = 1
+
+[server]
+dns_listen = ["augggggggggggggggggggggggggt"]
+
+[[rules]]
+kind = "exact"
+action = "deny"
+value = "trackeeav.xmple"
+groups = ["default"]
+
+[[rules]]
+kind = "regex"
+action = "deny"
+value = ':(\~.|^)ads\.ex0eaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaKaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbffffffffffffffffffbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb++++aaaaaaaaaaaaaample%'
+groups = ["dedefault", "kids"]
+comment = "All subdomains of ads.example"
+
+[[rules]]
+kind = "exact"
+action = "allow"
+value = "cdn.example"
+enabled = false
+groups = ["del_de.lan"]
